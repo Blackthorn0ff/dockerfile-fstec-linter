@@ -1,0 +1,18 @@
+file,base,tool,rule,line,severity,message
+alt/clean_app.Dockerfile,alt,hadolint,DL3008,3,warning,Pin versions in apt get install. Instead of `apt-get install <package>` use `apt-get install <package>=<version>`
+alt/clean_app.Dockerfile,alt,hadolint,DL3015,3,info,Avoid additional packages by specifying `--no-install-recommends`
+alt/clean_app.Dockerfile,alt,hadolint,DL3066,7,info,Non-numeric user-id may not be resolvable by host system
+alt/clean_service.Dockerfile,alt,hadolint,DL3008,3,warning,Pin versions in apt get install. Instead of `apt-get install <package>` use `apt-get install <package>=<version>`
+alt/clean_service.Dockerfile,alt,hadolint,DL3015,3,info,Avoid additional packages by specifying `--no-install-recommends`
+alt/clean_service.Dockerfile,alt,hadolint,DL3066,7,info,Non-numeric user-id may not be resolvable by host system
+debian/clean_multistage.Dockerfile,debian,hadolint,DL3066,10,info,Non-numeric user-id may not be resolvable by host system
+debian/clean_python.Dockerfile,debian,hadolint,DL3066,5,info,Non-numeric user-id may not be resolvable by host system
+debian/clean_web.Dockerfile,debian,hadolint,DL3066,7,info,Non-numeric user-id may not be resolvable by host system
+alt/clean_app.Dockerfile,alt,trivy,DS-0029,3,HIGH,'apt-get' missing '--no-install-recommends'
+alt/clean_service.Dockerfile,alt,trivy,DS-0029,3,HIGH,'apt-get' missing '--no-install-recommends'
+alt/clean_app.Dockerfile,alt,semgrep_custom,ru-from-without-digest,1,INFO,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа
+alt/clean_service.Dockerfile,alt,semgrep_custom,ru-from-without-digest,1,INFO,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа
+debian/clean_multistage.Dockerfile,debian,semgrep_custom,ru-from-without-digest,1,INFO,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа
+debian/clean_multistage.Dockerfile,debian,semgrep_custom,ru-from-without-digest,5,INFO,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа
+debian/clean_python.Dockerfile,debian,semgrep_custom,ru-from-without-digest,1,INFO,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа
+debian/clean_web.Dockerfile,debian,semgrep_custom,ru-from-without-digest,1,INFO,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа

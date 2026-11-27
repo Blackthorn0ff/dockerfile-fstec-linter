@@ -1,0 +1,6 @@
+Haskell Dockerfile Linter 2.15.1
+Version: 0.76.1
+1.183.0
+3.3.30
+Docker version 29.8.2, build 7fc2dff
+Python 3.15.2

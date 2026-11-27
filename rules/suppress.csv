@@ -1,0 +1,5 @@
+base,tool,rule,reason,active
+alt,hadolint,DL3015,"подтверждено в контейнере ALT Linux (evidence/02_alt_no_install_recommends.txt): apt-rpm не поддерживает флаг --no-install-recommends, сборка завершается с кодом 100",1
+alt,hadolint,DL3008,"подтверждено в контейнере ALT Linux (evidence/03_alt_version_format.txt): формат версии пакета в apt-rpm включает суффикс alt и метку ветки, синтаксис apt-dpkg неприменим",1
+alt,hadolint,DL3009,"подтверждено в контейнере ALT Linux (evidence/04_alt_apt_lists.txt): каталог /var/lib/apt/lists используется apt-rpm — истинное срабатывание (TP), не фильтруется",0
+alt,trivy,DS-0029,"подтверждено в контейнере ALT Linux (evidence/02_alt_no_install_recommends.txt): требование --no-install-recommends неприменимо к apt-rpm (аналог DL3015)",1

@@ -1,0 +1,18 @@
+alt/apt_basic.Dockerfile,alt,hadolint,DL3008,2,warning,Pin versions in apt get install. Instead of `apt-get install <package>` use `apt-get install <package>=<version>`
+alt/apt_basic.Dockerfile,alt,hadolint,DL3009,2,info,Delete the apt lists (/var/lib/apt/lists) after installing something
+alt/apt_basic.Dockerfile,alt,hadolint,DL3015,2,info,Avoid additional packages by specifying `--no-install-recommends`
+debian/apt_basic.Dockerfile,debian,hadolint,DL3008,2,warning,Pin versions in apt get install. Instead of `apt-get install <package>` use `apt-get install <package>=<version>`
+debian/apt_basic.Dockerfile,debian,hadolint,DL3009,2,info,Delete the apt lists (/var/lib/apt/lists) after installing something
+debian/apt_basic.Dockerfile,debian,hadolint,DL3015,2,info,Avoid additional packages by specifying `--no-install-recommends`
+alt/apt_basic.Dockerfile,alt,checkov,CKV_DOCKER_2,1,,Ensure that HEALTHCHECK instructions have been added to container images
+alt/apt_basic.Dockerfile,alt,checkov,CKV_DOCKER_3,1,,Ensure that a user for the container has been created
+debian/apt_basic.Dockerfile,debian,checkov,CKV_DOCKER_2,1,,Ensure that HEALTHCHECK instructions have been added to container images
+debian/apt_basic.Dockerfile,debian,checkov,CKV_DOCKER_3,1,,Ensure that a user for the container has been created
+alt/apt_basic.Dockerfile,alt,trivy,DS-0002,,HIGH,Image user should not be 'root'
+alt/apt_basic.Dockerfile,alt,trivy,DS-0026,,LOW,No HEALTHCHECK defined
+alt/apt_basic.Dockerfile,alt,trivy,DS-0029,2,HIGH,'apt-get' missing '--no-install-recommends'
+debian/apt_basic.Dockerfile,debian,trivy,DS-0002,,HIGH,Image user should not be 'root'
+debian/apt_basic.Dockerfile,debian,trivy,DS-0026,,LOW,No HEALTHCHECK defined
+debian/apt_basic.Dockerfile,debian,trivy,DS-0029,2,HIGH,'apt-get' missing '--no-install-recommends'
+alt/apt_basic.Dockerfile,alt,semgrep_custom,ru-from-without-digest,1,INFO,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа
+debian/apt_basic.Dockerfile,debian,semgrep_custom,ru-from-without-digest,1,INFO,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа

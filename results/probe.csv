@@ -1,0 +1,107 @@
+file,base,tool,rule,line,severity,message
+alt/apt_basic.Dockerfile,alt,hadolint,DL3008,2,warning,Pin versions in apt get install. Instead of `apt-get install <package>` use `apt-get install <package>=<version>`
+alt/apt_basic.Dockerfile,alt,hadolint,DL3009,2,info,Delete the apt lists (/var/lib/apt/lists) after installing something
+alt/apt_basic.Dockerfile,alt,hadolint,DL3015,2,info,Avoid additional packages by specifying `--no-install-recommends`
+debian/apt_basic.Dockerfile,debian,hadolint,DL3008,2,warning,Pin versions in apt get install. Instead of `apt-get install <package>` use `apt-get install <package>=<version>`
+debian/apt_basic.Dockerfile,debian,hadolint,DL3009,2,info,Delete the apt lists (/var/lib/apt/lists) after installing something
+debian/apt_basic.Dockerfile,debian,hadolint,DL3015,2,info,Avoid additional packages by specifying `--no-install-recommends`
+debian/curlsh.Dockerfile,debian,hadolint,DL4006,2,warning,"Set the SHELL option -o pipefail before RUN with a pipe in it. If you are using /bin/sh in an alpine image or if your shell is symlinked to busybox then consider explicitly setting your SHELL to /bin/ash, or disable this check"
+debian/latest.Dockerfile,debian,hadolint,DL3007,1,warning,Using latest is prone to errors if the image will ever update. Pin the version explicitly to a release tag
+debian/notag.Dockerfile,debian,hadolint,DL3006,1,warning,Always tag the version of an image explicitly
+debian/root.Dockerfile,debian,hadolint,DL3002,3,warning,Last USER should not be root
+debian/root.Dockerfile,debian,hadolint,DL3066,3,info,Non-numeric user-id may not be resolvable by host system
+debian/secret.Dockerfile,debian,hadolint,DL3064,2,warning,Potentially sensitive data should not be used in the `ARG` or `ENV` commands
+debian/sudo.Dockerfile,debian,hadolint,DL3004,2,error,Do not use sudo as it leads to unpredictable behavior. Use a tool like gosu to enforce root
+debian/unauth.Dockerfile,debian,hadolint,DL3008,2,warning,Pin versions in apt get install. Instead of `apt-get install <package>` use `apt-get install <package>=<version>`
+debian/unauth.Dockerfile,debian,hadolint,DL3009,2,info,Delete the apt lists (/var/lib/apt/lists) after installing something
+debian/unauth.Dockerfile,debian,hadolint,DL3015,2,info,Avoid additional packages by specifying `--no-install-recommends`
+debian/sudo.Dockerfile,debian,checkov,CKV_DOCKER_5,2,,Ensure update instructions are not use alone in the Dockerfile
+debian/sudo.Dockerfile,debian,checkov,CKV_DOCKER_2,1,,Ensure that HEALTHCHECK instructions have been added to container images
+debian/addurl.Dockerfile,debian,checkov,CKV_DOCKER_4,2,,Ensure that COPY is used instead of ADD in Dockerfiles
+debian/addurl.Dockerfile,debian,checkov,CKV_DOCKER_2,1,,Ensure that HEALTHCHECK instructions have been added to container images
+debian/unauth.Dockerfile,debian,checkov,CKV_DOCKER_2,1,,Ensure that HEALTHCHECK instructions have been added to container images
+alt/altrepo.Dockerfile,alt,checkov,CKV_DOCKER_2,1,,Ensure that HEALTHCHECK instructions have been added to container images
+alt/apt_basic.Dockerfile,alt,checkov,CKV_DOCKER_2,1,,Ensure that HEALTHCHECK instructions have been added to container images
+alt/apt_basic.Dockerfile,alt,checkov,CKV_DOCKER_3,1,,Ensure that a user for the container has been created
+debian/apt_basic.Dockerfile,debian,checkov,CKV_DOCKER_2,1,,Ensure that HEALTHCHECK instructions have been added to container images
+debian/apt_basic.Dockerfile,debian,checkov,CKV_DOCKER_3,1,,Ensure that a user for the container has been created
+debian/curlsh.Dockerfile,debian,checkov,CKV_DOCKER_2,1,,Ensure that HEALTHCHECK instructions have been added to container images
+debian/nouser.Dockerfile,debian,checkov,CKV_DOCKER_2,1,,Ensure that HEALTHCHECK instructions have been added to container images
+debian/nouser.Dockerfile,debian,checkov,CKV_DOCKER_3,1,,Ensure that a user for the container has been created
+debian/latest.Dockerfile,debian,checkov,CKV_DOCKER_7,1,,Ensure the base image uses a non latest version tag
+debian/latest.Dockerfile,debian,checkov,CKV_DOCKER_2,1,,Ensure that HEALTHCHECK instructions have been added to container images
+debian/root.Dockerfile,debian,checkov,CKV_DOCKER_8,3,,Ensure the last USER is not root
+debian/root.Dockerfile,debian,checkov,CKV_DOCKER_2,1,,Ensure that HEALTHCHECK instructions have been added to container images
+debian/curlk.Dockerfile,debian,checkov,CKV_DOCKER_2,1,,Ensure that HEALTHCHECK instructions have been added to container images
+debian/notag.Dockerfile,debian,checkov,CKV_DOCKER_7,1,,Ensure the base image uses a non latest version tag
+debian/notag.Dockerfile,debian,checkov,CKV_DOCKER_2,1,,Ensure that HEALTHCHECK instructions have been added to container images
+alt/altrepo_ok.Dockerfile,alt,checkov,CKV_DOCKER_2,1,,Ensure that HEALTHCHECK instructions have been added to container images
+debian/trusted.Dockerfile,debian,checkov,CKV_DOCKER_2,1,,Ensure that HEALTHCHECK instructions have been added to container images
+debian/ssh.Dockerfile,debian,checkov,CKV_DOCKER_1,2,,Ensure port 22 is not exposed
+debian/ssh.Dockerfile,debian,checkov,CKV_DOCKER_2,1,,Ensure that HEALTHCHECK instructions have been added to container images
+alt/rpmnosig.Dockerfile,alt,checkov,CKV_DOCKER_2,1,,Ensure that HEALTHCHECK instructions have been added to container images
+debian/chmod.Dockerfile,debian,checkov,CKV_DOCKER_2,1,,Ensure that HEALTHCHECK instructions have been added to container images
+debian/secret.Dockerfile,debian,checkov,CKV_DOCKER_2,1,,Ensure that HEALTHCHECK instructions have been added to container images
+debian/sudo.Dockerfile,debian,checkov,CKV2_DOCKER_1,2,,Ensure that sudo isn't used
+alt/rpmnosig.Dockerfile,alt,checkov,CKV2_DOCKER_10,2,,"Ensure that packages with untrusted or missing signatures are not used by rpm via the '--nodigest', '--nosignature', '--noverify', or '--nofiledigest' options"
+debian/unauth.Dockerfile,debian,checkov,CKV2_DOCKER_8,2,,Ensure that packages with untrusted or missing signatures are not used by apt-get via the '--allow-unauthenticated' option
+debian/curlk.Dockerfile,debian,checkov,CKV2_DOCKER_2,2,,Ensure that certificate validation isn't disabled with curl
+alt/altrepo.Dockerfile,alt,trivy,DS-0026,,LOW,No HEALTHCHECK defined
+alt/altrepo_ok.Dockerfile,alt,trivy,DS-0026,,LOW,No HEALTHCHECK defined
+alt/apt_basic.Dockerfile,alt,trivy,DS-0002,,HIGH,Image user should not be 'root'
+alt/apt_basic.Dockerfile,alt,trivy,DS-0026,,LOW,No HEALTHCHECK defined
+alt/apt_basic.Dockerfile,alt,trivy,DS-0029,2,HIGH,'apt-get' missing '--no-install-recommends'
+alt/rpmnosig.Dockerfile,alt,trivy,DS-0026,,LOW,No HEALTHCHECK defined
+debian/addurl.Dockerfile,debian,trivy,DS-0026,,LOW,No HEALTHCHECK defined
+debian/apt_basic.Dockerfile,debian,trivy,DS-0002,,HIGH,Image user should not be 'root'
+debian/apt_basic.Dockerfile,debian,trivy,DS-0026,,LOW,No HEALTHCHECK defined
+debian/apt_basic.Dockerfile,debian,trivy,DS-0029,2,HIGH,'apt-get' missing '--no-install-recommends'
+debian/chmod.Dockerfile,debian,trivy,DS-0026,,LOW,No HEALTHCHECK defined
+debian/curlk.Dockerfile,debian,trivy,DS-0026,,LOW,No HEALTHCHECK defined
+debian/curlsh.Dockerfile,debian,trivy,DS-0026,,LOW,No HEALTHCHECK defined
+debian/latest.Dockerfile,debian,trivy,DS-0001,1,MEDIUM,':latest' tag used
+debian/latest.Dockerfile,debian,trivy,DS-0026,,LOW,No HEALTHCHECK defined
+debian/notag.Dockerfile,debian,trivy,DS-0001,1,MEDIUM,':latest' tag used
+debian/notag.Dockerfile,debian,trivy,DS-0026,,LOW,No HEALTHCHECK defined
+debian/nouser.Dockerfile,debian,trivy,DS-0002,,HIGH,Image user should not be 'root'
+debian/nouser.Dockerfile,debian,trivy,DS-0026,,LOW,No HEALTHCHECK defined
+debian/root.Dockerfile,debian,trivy,DS-0002,3,HIGH,Image user should not be 'root'
+debian/root.Dockerfile,debian,trivy,DS-0026,,LOW,No HEALTHCHECK defined
+debian/secret.Dockerfile,debian,trivy,DS-0026,,LOW,No HEALTHCHECK defined
+debian/secret.Dockerfile,debian,trivy,DS-0031,2,CRITICAL,Secrets passed via `build-args` or envs or copied secret files
+debian/ssh.Dockerfile,debian,trivy,DS-0004,2,MEDIUM,Port 22 exposed
+debian/ssh.Dockerfile,debian,trivy,DS-0026,,LOW,No HEALTHCHECK defined
+debian/sudo.Dockerfile,debian,trivy,DS-0010,2,CRITICAL,RUN using 'sudo'
+debian/sudo.Dockerfile,debian,trivy,DS-0017,2,HIGH,'RUN <package-manager> update' instruction alone
+debian/sudo.Dockerfile,debian,trivy,DS-0026,,LOW,No HEALTHCHECK defined
+debian/trusted.Dockerfile,debian,trivy,DS-0026,,LOW,No HEALTHCHECK defined
+debian/unauth.Dockerfile,debian,trivy,DS-0026,,LOW,No HEALTHCHECK defined
+debian/unauth.Dockerfile,debian,trivy,DS-0029,2,HIGH,'apt-get' missing '--no-install-recommends'
+debian/root.Dockerfile,debian,semgrep_std,last-user-is-root,3,ERROR,The last user in the container is 'root'. This is a security hazard because if an attacker gains control of the container they will have root access. Switch back to another user after running commands as 'root'.
+debian/sudo.Dockerfile,debian,semgrep_std,no-sudo-in-dockerfile,2,WARNING,Avoid using sudo in Dockerfiles. Running processes as a non-root user can help  reduce the potential impact of configuration errors and security vulnerabilities.
+alt/altrepo.Dockerfile,alt,semgrep_custom,ru-from-without-digest,1,INFO,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа
+alt/altrepo.Dockerfile,alt,semgrep_custom,alt-repo-without-key,2,ERROR,ALT Linux: строка репозитория apt-rpm без ключа проверки подписи в квадратных скобках (rpm <url> ... вместо rpm [p10] <url> ...)
+alt/altrepo_ok.Dockerfile,alt,semgrep_custom,ru-from-without-digest,1,INFO,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа
+alt/apt_basic.Dockerfile,alt,semgrep_custom,ru-from-without-digest,1,INFO,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа
+alt/rpmnosig.Dockerfile,alt,semgrep_custom,ru-from-without-digest,1,INFO,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа
+alt/rpmnosig.Dockerfile,alt,semgrep_custom,rpm-family-nogpgcheck,2,ERROR,"RPM-системы (RED OS, ALT): отключена проверка подписи пакетов"
+debian/addurl.Dockerfile,debian,semgrep_custom,ru-from-without-digest,1,INFO,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа
+debian/apt_basic.Dockerfile,debian,semgrep_custom,ru-from-without-digest,1,INFO,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа
+debian/chmod.Dockerfile,debian,semgrep_custom,ru-from-without-digest,1,INFO,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа
+debian/chmod.Dockerfile,debian,semgrep_custom,ru-chmod-777,2,WARNING,Избыточные права доступа к файлам (777 / a+rwx)
+debian/curlk.Dockerfile,debian,semgrep_custom,ru-from-without-digest,1,INFO,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа
+debian/curlk.Dockerfile,debian,semgrep_custom,ru-tls-verify-disabled,2,ERROR,Отключена проверка TLS-сертификатов при загрузке
+debian/curlsh.Dockerfile,debian,semgrep_custom,ru-from-without-digest,1,INFO,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа
+debian/curlsh.Dockerfile,debian,semgrep_custom,ru-curl-pipe-shell,2,ERROR,"Скрипт из сети выполняется без проверки целостности (curl|sh, wget|sh)"
+debian/latest.Dockerfile,debian,semgrep_custom,ru-from-without-digest,1,INFO,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа
+debian/notag.Dockerfile,debian,semgrep_custom,ru-from-without-digest,1,INFO,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа
+debian/nouser.Dockerfile,debian,semgrep_custom,ru-from-without-digest,1,INFO,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа
+debian/root.Dockerfile,debian,semgrep_custom,ru-from-without-digest,1,INFO,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа
+debian/secret.Dockerfile,debian,semgrep_custom,ru-from-without-digest,1,INFO,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа
+debian/secret.Dockerfile,debian,semgrep_custom,ru-secret-in-env-arg,2,ERROR,Секрет в инструкции ENV/ARG попадает в метаданные образа
+debian/ssh.Dockerfile,debian,semgrep_custom,ru-from-without-digest,1,INFO,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа
+debian/ssh.Dockerfile,debian,semgrep_custom,ru-ssh-in-image,2,WARNING,В образе открыт или установлен SSH (EXPOSE 22 / openssh-server)
+debian/sudo.Dockerfile,debian,semgrep_custom,ru-from-without-digest,1,INFO,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа
+debian/trusted.Dockerfile,debian,semgrep_custom,ru-from-without-digest,1,INFO,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа
+debian/trusted.Dockerfile,debian,semgrep_custom,ru-apt-repo-trusted,2,ERROR,Репозиторий Debian/Astra подключён без проверки подписи ([trusted=yes] / allow-insecure)
+debian/unauth.Dockerfile,debian,semgrep_custom,ru-from-without-digest,1,INFO,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа

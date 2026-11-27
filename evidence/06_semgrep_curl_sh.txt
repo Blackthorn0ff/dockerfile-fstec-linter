@@ -1,0 +1,38 @@
+               
+               
+┌─────────────┐
+│ Scan Status │
+└─────────────┘
+  Scanning 1 file tracked by git with 10 Code rules:
+  Scanning 1 file with 10 dockerfile rules.
+                
+                
+┌──────────────┐
+│ Scan Summary │
+└──────────────┘
+✅ Scan completed successfully.
+ • Findings: 2 (2 blocking)
+ • Rules run: 10
+ • Targets scanned: 1
+ • Parsed lines: ~100.0%
+ • No ignore information available
+Ran 10 rules on 1 file: 2 findings.
+                   
+                   
+┌─────────────────┐
+│ 2 Code Findings │
+└─────────────────┘
+                                       
+    test/probe/debian/curlsh.Dockerfile
+     ❱ rules.ru-from-without-digest
+          ❰❰ Blocking ❱❱
+          Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа
+                                                                                                          
+            1┆ FROM debian:12
+   
+   ❯❯❱ rules.ru-curl-pipe-shell
+          ❰❰ Blocking ❱❱
+          Скрипт из сети выполняется без проверки целостности (curl|sh, wget|sh)
+                                                                                
+            2┆ RUN curl -fsSL https://example.com/i.sh | sh
+

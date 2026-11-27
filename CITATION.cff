@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "Если вы используете данный программный комплекс, набор правил или корпус данных в научных работах, пожалуйста, процитируйте нашу статью."
+title: "dockerfile-fstec-linter: Статический анализ безопасности Dockerfile для отечественных ОС с учётом требований ФСТЭК России"
+type: software
+license: MIT
+repository-code: "https://github.com/Blackthorn0ff/dockerfile-fstec-linter"
+url: "https://github.com/Blackthorn0ff/dockerfile-fstec-linter"
+authors:
+  - family-names: "Баймашкин"
+    given-names: "Тимур Ильдарович"
+    email: "timurbai16@gmail.com"
+    affiliation: "ФГБОУ ВО «МИРЭА – Российский технологический университет»"
+  - family-names: "Высоцкий"
+    given-names: "Виктор Михайлович"
+    email: "victormihailovich05@gmail.com"
+    affiliation: "ФГБОУ ВО «МИРЭА – Российский технологический университет»"
+  - family-names: "Карасев"
+    given-names: "Павел Игоревич"
+    email: "snailmind@gmail.com"
+    affiliation: "ФГБОУ ВО «МИРЭА – Российский технологический университет»"
+keywords:
+  - Dockerfile
+  - static-analysis
+  - container-security
+  - FSTEC
+  - ALT-Linux
+  - apt-rpm
+  - Semgrep

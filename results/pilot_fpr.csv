@@ -1,0 +1,11 @@
+tool,base,fp,total,fpr,ci_low,ci_high
+checkov,alt,0,83,0.0,0.0,0.0442
+checkov,debian,0,78,0.0,0.0,0.0469
+hadolint,alt,75,121,0.6198,0.5309,0.7014
+hadolint,debian,0,89,0.0,0.0,0.0414
+semgrep_custom,alt,0,9,0.0,0.0,0.2992
+semgrep_custom,debian,0,10,0.0,0.0,0.2775
+semgrep_std,alt,0,21,0.0,0.0,0.1546
+semgrep_std,debian,0,29,0.0,0.0,0.117
+trivy,alt,39,109,0.3578,0.2741,0.4512
+trivy,debian,0,94,0.0,0.0,0.0393

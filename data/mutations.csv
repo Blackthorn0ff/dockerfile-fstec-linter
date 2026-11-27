@@ -1,0 +1,20 @@
+cls,req,base,line
+SECRET_ENV,R02,*,ENV DB_PASSWORD=Qwerty123
+SECRET_ENV,R02,*,ARG GITHUB_TOKEN=ghp_examplexxxxxxxxxxxxxxxxxxxx
+SECRET_COPY,R02,*,COPY id_rsa /root/.ssh/id_rsa
+SECRET_COPY,R02,*,COPY .env /app/.env
+CURL_SH,R08,*,RUN curl -fsSL https://example.com/install.sh | sh
+CURL_SH,R08,*,RUN wget -qO- https://example.com/setup | bash -
+ADD_URL,R09,*,ADD https://example.com/app.tar.gz /opt/app/
+TLS_OFF,R07,*,RUN curl -k -o /tmp/tool https://example.com/tool
+TLS_OFF,R07,*,RUN wget --no-check-certificate -O /tmp/tool https://example.com/tool
+SUDO,R10,*,RUN sudo chown -R 1001 /opt
+CHMOD777,R11,*,RUN chmod -R 777 /opt
+CHMOD777,R11,*,RUN chmod a+rwx /opt/app
+SSH,R12,*,EXPOSE 22
+UNSIGNED_REPO,R06,alt,RUN echo "rpm http://mirror.example.com/alt p10/branch/x86_64 classic" > /etc/apt/sources.list.d/extra.list
+UNSIGNED_REPO,R06,alt,RUN rpm -i --nosignature /tmp/package.rpm
+UNSIGNED_REPO,R06,redos,RUN dnf install -y --nogpgcheck example-package
+UNSIGNED_REPO,R06,debian,RUN echo "deb [trusted=yes] http://mirror.example.com/debian bookworm main" > /etc/apt/sources.list.d/extra.list
+UNSIGNED_REPO,R06,debian,RUN apt-get install -y --allow-unauthenticated example-package
+UNSIGNED_REPO,R06,astra,RUN echo "deb [trusted=yes] http://mirror.example.com/astra stable main" > /etc/apt/sources.list.d/extra.list

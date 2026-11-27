@@ -1,0 +1,549 @@
+file,base,tool,rule,line,severity,message
+alt/real_alt_01.Dockerfile,alt,hadolint,SC3037,3,warning,"In POSIX sh, echo flags are undefined."
+alt/real_alt_01.Dockerfile,alt,hadolint,DL3008,4,warning,Pin versions in apt get install. Instead of `apt-get install <package>` use `apt-get install <package>=<version>`
+alt/real_alt_01.Dockerfile,alt,hadolint,DL3009,4,info,Delete the apt lists (/var/lib/apt/lists) after installing something
+alt/real_alt_01.Dockerfile,alt,hadolint,DL3015,4,info,Avoid additional packages by specifying `--no-install-recommends`
+alt/real_alt_01.Dockerfile,alt,hadolint,DL3066,6,info,Non-numeric user-id may not be resolvable by host system
+alt/real_alt_02.Dockerfile,alt,hadolint,DL3008,4,warning,Pin versions in apt get install. Instead of `apt-get install <package>` use `apt-get install <package>=<version>`
+alt/real_alt_02.Dockerfile,alt,hadolint,DL3009,4,info,Delete the apt lists (/var/lib/apt/lists) after installing something
+alt/real_alt_02.Dockerfile,alt,hadolint,DL3015,4,info,Avoid additional packages by specifying `--no-install-recommends`
+alt/real_alt_02.Dockerfile,alt,hadolint,DL3066,7,info,Non-numeric user-id may not be resolvable by host system
+alt/real_alt_03.Dockerfile,alt,hadolint,DL1000,8,error,"unexpected '{'
+expecting '#', '\', ADD, ARG, CMD, COPY, ENTRYPOINT, ENV, EXPOSE, FROM, HEALTHCHECK, LABEL, MAINTAINER, ONBUILD, RUN, SHELL, STOPSIGNAL, USER, VOLUME, WORKDIR, a pragma, at least one space, or end of input"
+alt/real_alt_04.Dockerfile,alt,hadolint,DL4000,5,error,MAINTAINER is deprecated
+alt/real_alt_04.Dockerfile,alt,hadolint,DL3009,7,info,Delete the apt lists (/var/lib/apt/lists) after installing something
+alt/real_alt_04.Dockerfile,alt,hadolint,SC3037,7,warning,"In POSIX sh, echo flags are undefined."
+alt/real_alt_04.Dockerfile,alt,hadolint,DL3015,7,info,Avoid additional packages by specifying `--no-install-recommends`
+alt/real_alt_04.Dockerfile,alt,hadolint,DL3008,7,warning,Pin versions in apt get install. Instead of `apt-get install <package>` use `apt-get install <package>=<version>`
+alt/real_alt_04.Dockerfile,alt,hadolint,DL3066,15,info,Non-numeric user-id may not be resolvable by host system
+alt/real_alt_04.Dockerfile,alt,hadolint,DL3025,16,warning,Use arguments JSON notation for CMD and ENTRYPOINT arguments
+alt/real_alt_05.Dockerfile,alt,hadolint,DL1000,14,error,"unexpected '{'
+expecting '#', '\', ADD, ARG, CMD, COPY, ENTRYPOINT, ENV, EXPOSE, FROM, HEALTHCHECK, LABEL, MAINTAINER, ONBUILD, RUN, SHELL, STOPSIGNAL, USER, VOLUME, WORKDIR, a pragma, at least one space, or end of input"
+alt/real_alt_06.Dockerfile,alt,hadolint,DL3066,34,info,Non-numeric user-id may not be resolvable by host system
+alt/real_alt_07.Dockerfile,alt,hadolint,DL3008,3,warning,Pin versions in apt get install. Instead of `apt-get install <package>` use `apt-get install <package>=<version>`
+alt/real_alt_07.Dockerfile,alt,hadolint,DL3015,3,info,Avoid additional packages by specifying `--no-install-recommends`
+alt/real_alt_07.Dockerfile,alt,hadolint,DL3009,3,info,Delete the apt lists (/var/lib/apt/lists) after installing something
+alt/real_alt_07.Dockerfile,alt,hadolint,DL3015,14,info,Avoid additional packages by specifying `--no-install-recommends`
+alt/real_alt_07.Dockerfile,alt,hadolint,DL3008,14,warning,Pin versions in apt get install. Instead of `apt-get install <package>` use `apt-get install <package>=<version>`
+alt/real_alt_07.Dockerfile,alt,hadolint,DL3009,14,info,Delete the apt lists (/var/lib/apt/lists) after installing something
+alt/real_alt_07.Dockerfile,alt,hadolint,DL3003,21,warning,Use WORKDIR to switch to a directory
+alt/real_alt_07.Dockerfile,alt,hadolint,DL3042,35,warning,Avoid use of cache directory with pip. Use `pip install --no-cache-dir <package>`
+alt/real_alt_07.Dockerfile,alt,hadolint,DL3059,36,info,Multiple consecutive `RUN` instructions. Consider consolidation.
+alt/real_alt_07.Dockerfile,alt,hadolint,DL3042,36,warning,Avoid use of cache directory with pip. Use `pip install --no-cache-dir <package>`
+alt/real_alt_07.Dockerfile,alt,hadolint,DL3066,38,info,Non-numeric user-id may not be resolvable by host system
+alt/real_alt_08.Dockerfile,alt,hadolint,DL3008,2,warning,Pin versions in apt get install. Instead of `apt-get install <package>` use `apt-get install <package>=<version>`
+alt/real_alt_08.Dockerfile,alt,hadolint,DL3009,2,info,Delete the apt lists (/var/lib/apt/lists) after installing something
+alt/real_alt_08.Dockerfile,alt,hadolint,DL3015,2,info,Avoid additional packages by specifying `--no-install-recommends`
+alt/real_alt_08.Dockerfile,alt,hadolint,DL3008,3,warning,Pin versions in apt get install. Instead of `apt-get install <package>` use `apt-get install <package>=<version>`
+alt/real_alt_08.Dockerfile,alt,hadolint,DL3015,3,info,Avoid additional packages by specifying `--no-install-recommends`
+alt/real_alt_08.Dockerfile,alt,hadolint,DL3059,4,info,Multiple consecutive `RUN` instructions. Consider consolidation.
+alt/real_alt_08.Dockerfile,alt,hadolint,DL3003,5,warning,Use WORKDIR to switch to a directory
+alt/real_alt_08.Dockerfile,alt,hadolint,SC2164,5,warning,Use 'cd ... || exit' or 'cd ... || return' in case cd fails.
+alt/real_alt_08.Dockerfile,alt,hadolint,DL3003,6,warning,Use WORKDIR to switch to a directory
+alt/real_alt_08.Dockerfile,alt,hadolint,DL3066,8,info,Non-numeric user-id may not be resolvable by host system
+alt/real_alt_09.Dockerfile,alt,hadolint,DL3066,6,info,Non-numeric user-id may not be resolvable by host system
+alt/real_alt_09.Dockerfile,alt,hadolint,DL3025,7,warning,Use arguments JSON notation for CMD and ENTRYPOINT arguments
+alt/real_alt_10.Dockerfile,alt,hadolint,DL1000,8,error,"unexpected '{'
+expecting '#', '\', ADD, ARG, CMD, COPY, ENTRYPOINT, ENV, EXPOSE, FROM, HEALTHCHECK, LABEL, MAINTAINER, ONBUILD, RUN, SHELL, STOPSIGNAL, USER, VOLUME, WORKDIR, a pragma, at least one space, or end of input"
+alt/real_alt_11.Dockerfile,alt,hadolint,DL3008,7,warning,Pin versions in apt get install. Instead of `apt-get install <package>` use `apt-get install <package>=<version>`
+alt/real_alt_11.Dockerfile,alt,hadolint,DL3015,7,info,Avoid additional packages by specifying `--no-install-recommends`
+alt/real_alt_11.Dockerfile,alt,hadolint,DL3009,7,info,Delete the apt lists (/var/lib/apt/lists) after installing something
+alt/real_alt_11.Dockerfile,alt,hadolint,DL3059,12,info,Multiple consecutive `RUN` instructions. Consider consolidation.
+alt/real_alt_11.Dockerfile,alt,hadolint,DL3059,13,info,Multiple consecutive `RUN` instructions. Consider consolidation.
+alt/real_alt_11.Dockerfile,alt,hadolint,DL3059,16,info,Multiple consecutive `RUN` instructions. Consider consolidation.
+alt/real_alt_11.Dockerfile,alt,hadolint,DL3001,17,info,"For some bash commands it makes no sense running them in a Docker container like `ssh`, `vim`, `shutdown`, `service`, `ps`, `free`, `top`, `kill`, `mount`, `ifconfig`"
+alt/real_alt_11.Dockerfile,alt,hadolint,DL3059,17,info,Multiple consecutive `RUN` instructions. Consider consolidation.
+alt/real_alt_11.Dockerfile,alt,hadolint,DL3059,18,info,Multiple consecutive `RUN` instructions. Consider consolidation.
+alt/real_alt_11.Dockerfile,alt,hadolint,DL3066,20,info,Non-numeric user-id may not be resolvable by host system
+alt/real_alt_11.Dockerfile,alt,hadolint,DL3059,25,info,Multiple consecutive `RUN` instructions. Consider consolidation.
+alt/real_alt_11.Dockerfile,alt,hadolint,DL3059,27,info,Multiple consecutive `RUN` instructions. Consider consolidation.
+alt/real_alt_11.Dockerfile,alt,hadolint,DL3059,28,info,Multiple consecutive `RUN` instructions. Consider consolidation.
+alt/real_alt_11.Dockerfile,alt,hadolint,DL3066,30,info,Non-numeric user-id may not be resolvable by host system
+alt/real_alt_11.Dockerfile,alt,hadolint,DL3066,35,info,Non-numeric user-id may not be resolvable by host system
+alt/real_alt_12.Dockerfile,alt,hadolint,DL3009,2,info,Delete the apt lists (/var/lib/apt/lists) after installing something
+alt/real_alt_12.Dockerfile,alt,hadolint,DL3066,4,info,Non-numeric user-id may not be resolvable by host system
+alt/real_alt_13.Dockerfile,alt,hadolint,DL3008,9,warning,Pin versions in apt get install. Instead of `apt-get install <package>` use `apt-get install <package>=<version>`
+alt/real_alt_13.Dockerfile,alt,hadolint,DL3009,9,info,Delete the apt lists (/var/lib/apt/lists) after installing something
+alt/real_alt_13.Dockerfile,alt,hadolint,DL3015,9,info,Avoid additional packages by specifying `--no-install-recommends`
+alt/real_alt_13.Dockerfile,alt,hadolint,DL3013,14,warning,Pin versions in pip. Instead of `pip install <package>` use `pip install <package>==<version>` or `pip install --requirement <requirements file>`
+alt/real_alt_13.Dockerfile,alt,hadolint,DL3042,14,warning,Avoid use of cache directory with pip. Use `pip install --no-cache-dir <package>`
+alt/real_alt_13.Dockerfile,alt,hadolint,DL3059,14,info,Multiple consecutive `RUN` instructions. Consider consolidation.
+alt/real_alt_13.Dockerfile,alt,hadolint,DL3059,15,info,Multiple consecutive `RUN` instructions. Consider consolidation.
+alt/real_alt_13.Dockerfile,alt,hadolint,DL3066,20,info,Non-numeric user-id may not be resolvable by host system
+alt/real_alt_14.Dockerfile,alt,hadolint,DL3009,4,info,Delete the apt lists (/var/lib/apt/lists) after installing something
+alt/real_alt_14.Dockerfile,alt,hadolint,DL3008,5,warning,Pin versions in apt get install. Instead of `apt-get install <package>` use `apt-get install <package>=<version>`
+alt/real_alt_14.Dockerfile,alt,hadolint,DL3015,5,info,Avoid additional packages by specifying `--no-install-recommends`
+alt/real_alt_14.Dockerfile,alt,hadolint,DL3008,9,warning,Pin versions in apt get install. Instead of `apt-get install <package>` use `apt-get install <package>=<version>`
+alt/real_alt_14.Dockerfile,alt,hadolint,DL3015,9,info,Avoid additional packages by specifying `--no-install-recommends`
+alt/real_alt_14.Dockerfile,alt,hadolint,DL3008,11,warning,Pin versions in apt get install. Instead of `apt-get install <package>` use `apt-get install <package>=<version>`
+alt/real_alt_14.Dockerfile,alt,hadolint,DL3015,11,info,Avoid additional packages by specifying `--no-install-recommends`
+alt/real_alt_14.Dockerfile,alt,hadolint,DL3059,11,info,Multiple consecutive `RUN` instructions. Consider consolidation.
+alt/real_alt_14.Dockerfile,alt,hadolint,DL3008,14,warning,Pin versions in apt get install. Instead of `apt-get install <package>` use `apt-get install <package>=<version>`
+alt/real_alt_14.Dockerfile,alt,hadolint,DL3015,14,info,Avoid additional packages by specifying `--no-install-recommends`
+alt/real_alt_14.Dockerfile,alt,hadolint,DL3059,14,info,Multiple consecutive `RUN` instructions. Consider consolidation.
+alt/real_alt_14.Dockerfile,alt,hadolint,DL3059,15,info,Multiple consecutive `RUN` instructions. Consider consolidation.
+alt/real_alt_14.Dockerfile,alt,hadolint,DL3066,21,info,Non-numeric user-id may not be resolvable by host system
+alt/real_alt_15.Dockerfile,alt,hadolint,DL3008,12,warning,Pin versions in apt get install. Instead of `apt-get install <package>` use `apt-get install <package>=<version>`
+alt/real_alt_15.Dockerfile,alt,hadolint,DL3015,12,info,Avoid additional packages by specifying `--no-install-recommends`
+alt/real_alt_15.Dockerfile,alt,hadolint,DL3020,15,error,Use COPY instead of ADD for files and folders
+alt/real_alt_15.Dockerfile,alt,hadolint,DL4006,19,warning,"Set the SHELL option -o pipefail before RUN with a pipe in it. If you are using /bin/sh in an alpine image or if your shell is symlinked to busybox then consider explicitly setting your SHELL to /bin/ash, or disable this check"
+alt/real_alt_15.Dockerfile,alt,hadolint,SC1083,19,warning,This } is literal. Check expression (missing ;/\n?) or quote it.
+alt/real_alt_15.Dockerfile,alt,hadolint,DL3015,33,info,Avoid additional packages by specifying `--no-install-recommends`
+alt/real_alt_15.Dockerfile,alt,hadolint,DL3009,33,info,Delete the apt lists (/var/lib/apt/lists) after installing something
+alt/real_alt_15.Dockerfile,alt,hadolint,DL3008,33,warning,Pin versions in apt get install. Instead of `apt-get install <package>` use `apt-get install <package>=<version>`
+alt/real_alt_15.Dockerfile,alt,hadolint,DL3003,35,warning,Use WORKDIR to switch to a directory
+alt/real_alt_15.Dockerfile,alt,hadolint,DL3066,53,info,Non-numeric user-id may not be resolvable by host system
+alt/real_alt_16.Dockerfile,alt,hadolint,DL3008,5,warning,Pin versions in apt get install. Instead of `apt-get install <package>` use `apt-get install <package>=<version>`
+alt/real_alt_16.Dockerfile,alt,hadolint,DL3015,5,info,Avoid additional packages by specifying `--no-install-recommends`
+alt/real_alt_16.Dockerfile,alt,hadolint,DL3066,40,info,Non-numeric user-id may not be resolvable by host system
+alt/real_alt_17.Dockerfile,alt,hadolint,DL4000,5,error,MAINTAINER is deprecated
+alt/real_alt_17.Dockerfile,alt,hadolint,DL3009,7,info,Delete the apt lists (/var/lib/apt/lists) after installing something
+alt/real_alt_17.Dockerfile,alt,hadolint,SC3037,7,warning,"In POSIX sh, echo flags are undefined."
+alt/real_alt_17.Dockerfile,alt,hadolint,DL3015,7,info,Avoid additional packages by specifying `--no-install-recommends`
+alt/real_alt_17.Dockerfile,alt,hadolint,DL3008,7,warning,Pin versions in apt get install. Instead of `apt-get install <package>` use `apt-get install <package>=<version>`
+alt/real_alt_17.Dockerfile,alt,hadolint,DL3066,15,info,Non-numeric user-id may not be resolvable by host system
+alt/real_alt_17.Dockerfile,alt,hadolint,DL3025,16,warning,Use arguments JSON notation for CMD and ENTRYPOINT arguments
+alt/real_alt_18.Dockerfile,alt,hadolint,DL3066,4,info,Non-numeric user-id may not be resolvable by host system
+alt/real_alt_19.Dockerfile,alt,hadolint,DL3009,7,info,Delete the apt lists (/var/lib/apt/lists) after installing something
+alt/real_alt_19.Dockerfile,alt,hadolint,DL3008,8,warning,Pin versions in apt get install. Instead of `apt-get install <package>` use `apt-get install <package>=<version>`
+alt/real_alt_19.Dockerfile,alt,hadolint,DL3015,8,info,Avoid additional packages by specifying `--no-install-recommends`
+alt/real_alt_19.Dockerfile,alt,hadolint,DL3059,8,info,Multiple consecutive `RUN` instructions. Consider consolidation.
+alt/real_alt_19.Dockerfile,alt,hadolint,DL3013,9,warning,Pin versions in pip. Instead of `pip install <package>` use `pip install <package>==<version>` or `pip install --requirement <requirements file>`
+alt/real_alt_19.Dockerfile,alt,hadolint,DL3059,9,info,Multiple consecutive `RUN` instructions. Consider consolidation.
+alt/real_alt_19.Dockerfile,alt,hadolint,DL3042,9,warning,Avoid use of cache directory with pip. Use `pip install --no-cache-dir <package>`
+alt/real_alt_19.Dockerfile,alt,hadolint,DL3059,11,info,Multiple consecutive `RUN` instructions. Consider consolidation.
+alt/real_alt_19.Dockerfile,alt,hadolint,DL3066,12,info,Non-numeric user-id may not be resolvable by host system
+alt/real_alt_20.Dockerfile,alt,hadolint,DL3036,4,warning,`zypper clean` missing after zypper use.
+alt/real_alt_20.Dockerfile,alt,hadolint,DL3037,4,warning,Specify version with `zypper install -y <package>=<version>`.
+alt/real_alt_20.Dockerfile,alt,hadolint,DL3059,4,info,Multiple consecutive `RUN` instructions. Consider consolidation.
+alt/real_alt_20.Dockerfile,alt,hadolint,DL3037,13,warning,Specify version with `zypper install -y <package>=<version>`.
+alt/real_alt_20.Dockerfile,alt,hadolint,DL4006,13,warning,"Set the SHELL option -o pipefail before RUN with a pipe in it. If you are using /bin/sh in an alpine image or if your shell is symlinked to busybox then consider explicitly setting your SHELL to /bin/ash, or disable this check"
+alt/real_alt_20.Dockerfile,alt,hadolint,DL3036,13,warning,`zypper clean` missing after zypper use.
+alt/real_alt_20.Dockerfile,alt,hadolint,SC2086,13,info,Double quote to prevent globbing and word splitting.
+alt/real_alt_20.Dockerfile,alt,hadolint,SC2086,14,info,Double quote to prevent globbing and word splitting.
+alt/real_alt_20.Dockerfile,alt,hadolint,DL3066,17,info,Non-numeric user-id may not be resolvable by host system
+alt/real_alt_21.Dockerfile,alt,hadolint,DL3062,4,warning,Pin versions in go. Instead of `go install <package>` use `go install <package>@<version>`
+alt/real_alt_21.Dockerfile,alt,hadolint,DL3015,16,info,Avoid additional packages by specifying `--no-install-recommends`
+alt/real_alt_21.Dockerfile,alt,hadolint,DL3008,16,warning,Pin versions in apt get install. Instead of `apt-get install <package>` use `apt-get install <package>=<version>`
+alt/real_alt_21.Dockerfile,alt,hadolint,SC2174,32,warning,"When used with -p, -m only applies to the deepest directory."
+alt/real_alt_21.Dockerfile,alt,hadolint,SC2015,46,info,Note that A && B || C is not if-then-else. C may run when A is true.
+alt/real_alt_21.Dockerfile,alt,hadolint,DL3059,57,info,Multiple consecutive `RUN` instructions. Consider consolidation.
+alt/real_alt_21.Dockerfile,alt,hadolint,DL3059,58,info,Multiple consecutive `RUN` instructions. Consider consolidation.
+alt/real_alt_21.Dockerfile,alt,hadolint,DL3008,62,warning,Pin versions in apt get install. Instead of `apt-get install <package>` use `apt-get install <package>=<version>`
+alt/real_alt_21.Dockerfile,alt,hadolint,DL3015,62,info,Avoid additional packages by specifying `--no-install-recommends`
+alt/real_alt_21.Dockerfile,alt,hadolint,DL3009,62,info,Delete the apt lists (/var/lib/apt/lists) after installing something
+alt/real_alt_21.Dockerfile,alt,hadolint,DL3066,83,info,Non-numeric user-id may not be resolvable by host system
+alt/real_alt_22.Dockerfile,alt,hadolint,DL1000,11,error,"unexpected '{'
+expecting '#', '\', ADD, ARG, CMD, COPY, ENTRYPOINT, ENV, EXPOSE, FROM, HEALTHCHECK, LABEL, MAINTAINER, ONBUILD, RUN, SHELL, STOPSIGNAL, USER, VOLUME, WORKDIR, a pragma, at least one space, or end of input"
+alt/real_alt_23.Dockerfile,alt,hadolint,DL3015,3,info,Avoid additional packages by specifying `--no-install-recommends`
+alt/real_alt_23.Dockerfile,alt,hadolint,DL3066,8,info,Non-numeric user-id may not be resolvable by host system
+alt/real_alt_24.Dockerfile,alt,hadolint,DL3008,4,warning,Pin versions in apt get install. Instead of `apt-get install <package>` use `apt-get install <package>=<version>`
+alt/real_alt_24.Dockerfile,alt,hadolint,DL3009,4,info,Delete the apt lists (/var/lib/apt/lists) after installing something
+alt/real_alt_24.Dockerfile,alt,hadolint,DL3015,4,info,Avoid additional packages by specifying `--no-install-recommends`
+alt/real_alt_24.Dockerfile,alt,hadolint,DL3066,11,info,Non-numeric user-id may not be resolvable by host system
+alt/real_alt_25.Dockerfile,alt,hadolint,DL3008,3,warning,Pin versions in apt get install. Instead of `apt-get install <package>` use `apt-get install <package>=<version>`
+alt/real_alt_25.Dockerfile,alt,hadolint,DL3015,3,info,Avoid additional packages by specifying `--no-install-recommends`
+alt/real_alt_25.Dockerfile,alt,hadolint,DL3066,20,info,Non-numeric user-id may not be resolvable by host system
+alt/real_alt_26.Dockerfile,alt,hadolint,DL3008,3,warning,Pin versions in apt get install. Instead of `apt-get install <package>` use `apt-get install <package>=<version>`
+alt/real_alt_26.Dockerfile,alt,hadolint,DL3015,3,info,Avoid additional packages by specifying `--no-install-recommends`
+alt/real_alt_26.Dockerfile,alt,hadolint,DL3066,10,info,Non-numeric user-id may not be resolvable by host system
+alt/real_alt_27.Dockerfile,alt,hadolint,DL3008,10,warning,Pin versions in apt get install. Instead of `apt-get install <package>` use `apt-get install <package>=<version>`
+alt/real_alt_27.Dockerfile,alt,hadolint,DL3014,10,warning,Use the `-y` switch to avoid manual input `apt-get -y install <package>`
+alt/real_alt_27.Dockerfile,alt,hadolint,DL4006,10,warning,"Set the SHELL option -o pipefail before RUN with a pipe in it. If you are using /bin/sh in an alpine image or if your shell is symlinked to busybox then consider explicitly setting your SHELL to /bin/ash, or disable this check"
+alt/real_alt_27.Dockerfile,alt,hadolint,DL3015,10,info,Avoid additional packages by specifying `--no-install-recommends`
+alt/real_alt_27.Dockerfile,alt,hadolint,DL3046,10,warning,`useradd` without flag `-l` and high UID will result in excessively large Image.
+alt/real_alt_27.Dockerfile,alt,hadolint,DL3066,42,info,Non-numeric user-id may not be resolvable by host system
+alt/real_alt_27.Dockerfile,alt,hadolint,DL3059,46,info,Multiple consecutive `RUN` instructions. Consider consolidation.
+alt/real_alt_27.Dockerfile,alt,hadolint,DL3008,50,warning,Pin versions in apt get install. Instead of `apt-get install <package>` use `apt-get install <package>=<version>`
+alt/real_alt_27.Dockerfile,alt,hadolint,DL3015,50,info,Avoid additional packages by specifying `--no-install-recommends`
+alt/real_alt_27.Dockerfile,alt,hadolint,DL4006,50,warning,"Set the SHELL option -o pipefail before RUN with a pipe in it. If you are using /bin/sh in an alpine image or if your shell is symlinked to busybox then consider explicitly setting your SHELL to /bin/ash, or disable this check"
+alt/real_alt_27.Dockerfile,alt,hadolint,DL3014,50,warning,Use the `-y` switch to avoid manual input `apt-get -y install <package>`
+alt/real_alt_27.Dockerfile,alt,hadolint,DL3009,50,info,Delete the apt lists (/var/lib/apt/lists) after installing something
+alt/real_alt_27.Dockerfile,alt,hadolint,DL3045,55,warning,`COPY` to a relative destination without `WORKDIR` set.
+alt/real_alt_27.Dockerfile,alt,hadolint,DL3066,60,info,Non-numeric user-id may not be resolvable by host system
+debian/real_debian_01.Dockerfile,debian,hadolint,DL3059,32,info,Multiple consecutive `RUN` instructions. Consider consolidation.
+debian/real_debian_01.Dockerfile,debian,hadolint,DL3066,33,info,Non-numeric user-id may not be resolvable by host system
+debian/real_debian_02.Dockerfile,debian,hadolint,DL3018,4,warning,Pin versions in apk add. Instead of `apk add <package>` use `apk add <package>=<version>`
+debian/real_debian_02.Dockerfile,debian,hadolint,DL3000,10,error,Use absolute WORKDIR
+debian/real_debian_02.Dockerfile,debian,hadolint,DL3066,29,info,Non-numeric user-id may not be resolvable by host system
+debian/real_debian_03.Dockerfile,debian,hadolint,DL3008,13,warning,Pin versions in apt get install. Instead of `apt-get install <package>` use `apt-get install <package>=<version>`
+debian/real_debian_03.Dockerfile,debian,hadolint,DL3066,23,info,Non-numeric user-id may not be resolvable by host system
+debian/real_debian_04.Dockerfile,debian,hadolint,DL1000,87,error,"unexpected ""RUN""
+expecting '#', '\', CMD, at least one space, or spaces"
+debian/real_debian_05.Dockerfile,debian,hadolint,DL3066,5,info,Non-numeric user-id may not be resolvable by host system
+debian/real_debian_06.Dockerfile,debian,hadolint,DL3008,16,warning,Pin versions in apt get install. Instead of `apt-get install <package>` use `apt-get install <package>=<version>`
+debian/real_debian_06.Dockerfile,debian,hadolint,DL3008,36,warning,Pin versions in apt get install. Instead of `apt-get install <package>` use `apt-get install <package>=<version>`
+debian/real_debian_06.Dockerfile,debian,hadolint,DL3066,47,info,Non-numeric user-id may not be resolvable by host system
+debian/real_debian_07.Dockerfile,debian,hadolint,DL3008,8,warning,Pin versions in apt get install. Instead of `apt-get install <package>` use `apt-get install <package>=<version>`
+debian/real_debian_07.Dockerfile,debian,hadolint,DL3059,24,info,Multiple consecutive `RUN` instructions. Consider consolidation.
+debian/real_debian_07.Dockerfile,debian,hadolint,DL3066,27,info,Non-numeric user-id may not be resolvable by host system
+debian/real_debian_08.Dockerfile,debian,hadolint,DL3027,9,warning,"Do not use apt as it is meant to be an end-user tool, use apt-get or apt-cache instead"
+debian/real_debian_08.Dockerfile,debian,hadolint,DL3027,37,warning,"Do not use apt as it is meant to be an end-user tool, use apt-get or apt-cache instead"
+debian/real_debian_09.Dockerfile,debian,hadolint,DL3008,2,warning,Pin versions in apt get install. Instead of `apt-get install <package>` use `apt-get install <package>=<version>`
+debian/real_debian_09.Dockerfile,debian,hadolint,DL3015,2,info,Avoid additional packages by specifying `--no-install-recommends`
+debian/real_debian_09.Dockerfile,debian,hadolint,DL3066,6,info,Non-numeric user-id may not be resolvable by host system
+debian/real_debian_10.Dockerfile,debian,hadolint,DL3066,37,info,Non-numeric user-id may not be resolvable by host system
+debian/real_debian_11.Dockerfile,debian,hadolint,DL3008,6,warning,Pin versions in apt get install. Instead of `apt-get install <package>` use `apt-get install <package>=<version>`
+debian/real_debian_11.Dockerfile,debian,hadolint,DL3064,13,warning,Potentially sensitive data should not be used in the `ARG` or `ENV` commands
+debian/real_debian_11.Dockerfile,debian,hadolint,DL3008,45,warning,Pin versions in apt get install. Instead of `apt-get install <package>` use `apt-get install <package>=<version>`
+debian/real_debian_11.Dockerfile,debian,hadolint,DL3066,53,info,Non-numeric user-id may not be resolvable by host system
+debian/real_debian_12.Dockerfile,debian,hadolint,DL1000,37,error,"unexpected 'R'
+expecting a new line followed by the next instruction"
+debian/real_debian_13.Dockerfile,debian,hadolint,DL3008,8,warning,Pin versions in apt get install. Instead of `apt-get install <package>` use `apt-get install <package>=<version>`
+debian/real_debian_13.Dockerfile,debian,hadolint,DL3008,30,warning,Pin versions in apt get install. Instead of `apt-get install <package>` use `apt-get install <package>=<version>`
+debian/real_debian_13.Dockerfile,debian,hadolint,DL3066,43,info,Non-numeric user-id may not be resolvable by host system
+debian/real_debian_14.Dockerfile,debian,hadolint,DL3008,26,warning,Pin versions in apt get install. Instead of `apt-get install <package>` use `apt-get install <package>=<version>`
+debian/real_debian_14.Dockerfile,debian,hadolint,SC3014,105,warning,"In POSIX sh, == in place of = is undefined."
+debian/real_debian_14.Dockerfile,debian,hadolint,DL4006,131,warning,"Set the SHELL option -o pipefail before RUN with a pipe in it. If you are using /bin/sh in an alpine image or if your shell is symlinked to busybox then consider explicitly setting your SHELL to /bin/ash, or disable this check"
+debian/real_debian_14.Dockerfile,debian,hadolint,DL3066,162,info,Non-numeric user-id may not be resolvable by host system
+debian/real_debian_15.Dockerfile,debian,hadolint,DL3008,5,warning,Pin versions in apt get install. Instead of `apt-get install <package>` use `apt-get install <package>=<version>`
+debian/real_debian_15.Dockerfile,debian,hadolint,DL3015,5,info,Avoid additional packages by specifying `--no-install-recommends`
+debian/real_debian_15.Dockerfile,debian,hadolint,DL3047,5,info,Avoid use of wget without progress bar. Use `wget --progress=dot:giga <url>`. Or consider using `-q` or `-nv` (shorthands for `--quiet` or `--no-verbose`).
+debian/real_debian_15.Dockerfile,debian,hadolint,DL3020,10,error,Use COPY instead of ADD for files and folders
+debian/real_debian_15.Dockerfile,debian,hadolint,DL3066,12,info,Non-numeric user-id may not be resolvable by host system
+debian/real_debian_16.Dockerfile,debian,hadolint,DL3007,1,warning,Using latest is prone to errors if the image will ever update. Pin the version explicitly to a release tag
+debian/real_debian_16.Dockerfile,debian,hadolint,DL3008,5,warning,Pin versions in apt get install. Instead of `apt-get install <package>` use `apt-get install <package>=<version>`
+debian/real_debian_16.Dockerfile,debian,hadolint,DL3015,5,info,Avoid additional packages by specifying `--no-install-recommends`
+debian/real_debian_16.Dockerfile,debian,hadolint,DL3066,12,info,Non-numeric user-id may not be resolvable by host system
+debian/real_debian_17.Dockerfile,debian,hadolint,DL3008,4,warning,Pin versions in apt get install. Instead of `apt-get install <package>` use `apt-get install <package>=<version>`
+debian/real_debian_17.Dockerfile,debian,hadolint,DL3015,4,info,Avoid additional packages by specifying `--no-install-recommends`
+debian/real_debian_17.Dockerfile,debian,hadolint,DL3042,18,warning,Avoid use of cache directory with pip. Use `pip install --no-cache-dir <package>`
+debian/real_debian_17.Dockerfile,debian,hadolint,DL3013,19,warning,Pin versions in pip. Instead of `pip install <package>` use `pip install <package>==<version>` or `pip install --requirement <requirements file>`
+debian/real_debian_17.Dockerfile,debian,hadolint,DL3059,19,info,Multiple consecutive `RUN` instructions. Consider consolidation.
+debian/real_debian_17.Dockerfile,debian,hadolint,DL3042,19,warning,Avoid use of cache directory with pip. Use `pip install --no-cache-dir <package>`
+debian/real_debian_17.Dockerfile,debian,hadolint,DL3013,20,warning,Pin versions in pip. Instead of `pip install <package>` use `pip install <package>==<version>` or `pip install --requirement <requirements file>`
+debian/real_debian_17.Dockerfile,debian,hadolint,DL3042,20,warning,Avoid use of cache directory with pip. Use `pip install --no-cache-dir <package>`
+debian/real_debian_17.Dockerfile,debian,hadolint,DL3059,20,info,Multiple consecutive `RUN` instructions. Consider consolidation.
+debian/real_debian_17.Dockerfile,debian,hadolint,DL3042,21,warning,Avoid use of cache directory with pip. Use `pip install --no-cache-dir <package>`
+debian/real_debian_17.Dockerfile,debian,hadolint,DL3059,21,info,Multiple consecutive `RUN` instructions. Consider consolidation.
+debian/real_debian_17.Dockerfile,debian,hadolint,DL3013,21,warning,Pin versions in pip. Instead of `pip install <package>` use `pip install <package>==<version>` or `pip install --requirement <requirements file>`
+debian/real_debian_17.Dockerfile,debian,hadolint,DL3066,37,info,Non-numeric user-id may not be resolvable by host system
+debian/real_debian_18.Dockerfile,debian,hadolint,DL3008,13,warning,Pin versions in apt get install. Instead of `apt-get install <package>` use `apt-get install <package>=<version>`
+debian/real_debian_18.Dockerfile,debian,hadolint,DL3015,13,info,Avoid additional packages by specifying `--no-install-recommends`
+debian/real_debian_18.Dockerfile,debian,hadolint,DL3003,18,warning,Use WORKDIR to switch to a directory
+debian/real_debian_18.Dockerfile,debian,hadolint,DL3047,18,info,Avoid use of wget without progress bar. Use `wget --progress=dot:giga <url>`. Or consider using `-q` or `-nv` (shorthands for `--quiet` or `--no-verbose`).
+debian/real_debian_18.Dockerfile,debian,hadolint,DL3059,44,info,Multiple consecutive `RUN` instructions. Consider consolidation.
+debian/real_debian_18.Dockerfile,debian,hadolint,DL3047,44,info,Avoid use of wget without progress bar. Use `wget --progress=dot:giga <url>`. Or consider using `-q` or `-nv` (shorthands for `--quiet` or `--no-verbose`).
+debian/real_debian_18.Dockerfile,debian,hadolint,DL3059,46,info,Multiple consecutive `RUN` instructions. Consider consolidation.
+debian/real_debian_18.Dockerfile,debian,hadolint,DL3003,49,warning,Use WORKDIR to switch to a directory
+debian/real_debian_18.Dockerfile,debian,hadolint,DL3067,63,warning,Do not copy an entire filesystem from another stage
+debian/real_debian_18.Dockerfile,debian,hadolint,DL3027,66,warning,"Do not use apt as it is meant to be an end-user tool, use apt-get or apt-cache instead"
+debian/real_debian_18.Dockerfile,debian,hadolint,DL3009,92,info,Delete the apt lists (/var/lib/apt/lists) after installing something
+debian/real_debian_18.Dockerfile,debian,hadolint,DL3027,92,warning,"Do not use apt as it is meant to be an end-user tool, use apt-get or apt-cache instead"
+debian/real_debian_18.Dockerfile,debian,hadolint,DL3059,96,info,Multiple consecutive `RUN` instructions. Consider consolidation.
+debian/real_debian_18.Dockerfile,debian,hadolint,DL3066,121,info,Non-numeric user-id may not be resolvable by host system
+debian/real_debian_19.Dockerfile,debian,hadolint,DL3066,16,info,Non-numeric user-id may not be resolvable by host system
+debian/real_debian_20.Dockerfile,debian,hadolint,DL3008,5,warning,Pin versions in apt get install. Instead of `apt-get install <package>` use `apt-get install <package>=<version>`
+debian/real_debian_20.Dockerfile,debian,hadolint,DL3009,5,info,Delete the apt lists (/var/lib/apt/lists) after installing something
+debian/real_debian_20.Dockerfile,debian,hadolint,DL3015,5,info,Avoid additional packages by specifying `--no-install-recommends`
+debian/real_debian_20.Dockerfile,debian,hadolint,DL3066,23,info,Non-numeric user-id may not be resolvable by host system
+debian/real_debian_21.Dockerfile,debian,hadolint,DL3008,3,warning,Pin versions in apt get install. Instead of `apt-get install <package>` use `apt-get install <package>=<version>`
+debian/real_debian_21.Dockerfile,debian,hadolint,DL3015,3,info,Avoid additional packages by specifying `--no-install-recommends`
+debian/real_debian_21.Dockerfile,debian,hadolint,DL3008,35,warning,Pin versions in apt get install. Instead of `apt-get install <package>` use `apt-get install <package>=<version>`
+debian/real_debian_21.Dockerfile,debian,hadolint,DL3066,55,info,Non-numeric user-id may not be resolvable by host system
+debian/real_debian_22.Dockerfile,debian,hadolint,DL3008,3,warning,Pin versions in apt get install. Instead of `apt-get install <package>` use `apt-get install <package>=<version>`
+debian/real_debian_22.Dockerfile,debian,hadolint,DL3015,3,info,Avoid additional packages by specifying `--no-install-recommends`
+debian/real_debian_22.Dockerfile,debian,hadolint,DL3003,7,warning,Use WORKDIR to switch to a directory
+debian/real_debian_22.Dockerfile,debian,hadolint,DL3047,7,info,Avoid use of wget without progress bar. Use `wget --progress=dot:giga <url>`. Or consider using `-q` or `-nv` (shorthands for `--quiet` or `--no-verbose`).
+debian/real_debian_22.Dockerfile,debian,hadolint,DL3015,14,info,Avoid additional packages by specifying `--no-install-recommends`
+debian/real_debian_22.Dockerfile,debian,hadolint,DL3008,14,warning,Pin versions in apt get install. Instead of `apt-get install <package>` use `apt-get install <package>=<version>`
+debian/real_debian_22.Dockerfile,debian,hadolint,DL3015,25,info,Avoid additional packages by specifying `--no-install-recommends`
+debian/real_debian_22.Dockerfile,debian,hadolint,DL3008,25,warning,Pin versions in apt get install. Instead of `apt-get install <package>` use `apt-get install <package>=<version>`
+debian/real_debian_22.Dockerfile,debian,hadolint,DL3047,31,info,Avoid use of wget without progress bar. Use `wget --progress=dot:giga <url>`. Or consider using `-q` or `-nv` (shorthands for `--quiet` or `--no-verbose`).
+debian/real_debian_22.Dockerfile,debian,hadolint,DL3066,40,info,Non-numeric user-id may not be resolvable by host system
+debian/real_debian_23.Dockerfile,debian,hadolint,DL1000,26,error,"unexpected '{'
+expecting '#', '\', ADD, ARG, CMD, COPY, ENTRYPOINT, ENV, EXPOSE, FROM, HEALTHCHECK, LABEL, MAINTAINER, ONBUILD, RUN, SHELL, STOPSIGNAL, USER, VOLUME, WORKDIR, a pragma, at least one space, or end of input"
+debian/real_debian_24.Dockerfile,debian,hadolint,DL3008,10,warning,Pin versions in apt get install. Instead of `apt-get install <package>` use `apt-get install <package>=<version>`
+debian/real_debian_24.Dockerfile,debian,hadolint,DL3059,25,info,Multiple consecutive `RUN` instructions. Consider consolidation.
+debian/real_debian_24.Dockerfile,debian,hadolint,DL3059,32,info,Multiple consecutive `RUN` instructions. Consider consolidation.
+debian/real_debian_24.Dockerfile,debian,hadolint,DL3008,36,warning,Pin versions in apt get install. Instead of `apt-get install <package>` use `apt-get install <package>=<version>`
+debian/real_debian_24.Dockerfile,debian,hadolint,DL3066,60,info,Non-numeric user-id may not be resolvable by host system
+debian/real_debian_25.Dockerfile,debian,hadolint,DL3008,23,warning,Pin versions in apt get install. Instead of `apt-get install <package>` use `apt-get install <package>=<version>`
+debian/real_debian_25.Dockerfile,debian,hadolint,DL3015,23,info,Avoid additional packages by specifying `--no-install-recommends`
+debian/real_debian_26.Dockerfile,debian,hadolint,SC2115,27,warning,"Use ""${var:?}"" to ensure this never expands to / ."
+debian/real_debian_26.Dockerfile,debian,hadolint,DL3066,33,info,Non-numeric user-id may not be resolvable by host system
+debian/real_debian_27.Dockerfile,debian,hadolint,DL3008,7,warning,Pin versions in apt get install. Instead of `apt-get install <package>` use `apt-get install <package>=<version>`
+debian/real_debian_27.Dockerfile,debian,hadolint,DL3013,32,warning,Pin versions in pip. Instead of `pip install <package>` use `pip install <package>==<version>` or `pip install --requirement <requirements file>`
+debian/real_debian_27.Dockerfile,debian,hadolint,DL3042,32,warning,Avoid use of cache directory with pip. Use `pip install --no-cache-dir <package>`
+debian/real_debian_27.Dockerfile,debian,hadolint,DL3066,66,info,Non-numeric user-id may not be resolvable by host system
+debian/real_debian_28.Dockerfile,debian,hadolint,DL3009,4,info,Delete the apt lists (/var/lib/apt/lists) after installing something
+debian/real_debian_28.Dockerfile,debian,hadolint,DL3008,6,warning,Pin versions in apt get install. Instead of `apt-get install <package>` use `apt-get install <package>=<version>`
+debian/real_debian_28.Dockerfile,debian,hadolint,DL3015,6,info,Avoid additional packages by specifying `--no-install-recommends`
+debian/real_debian_28.Dockerfile,debian,hadolint,DL3059,6,info,Multiple consecutive `RUN` instructions. Consider consolidation.
+debian/real_debian_28.Dockerfile,debian,hadolint,DL3059,9,info,Multiple consecutive `RUN` instructions. Consider consolidation.
+debian/real_debian_28.Dockerfile,debian,hadolint,DL3059,12,info,Multiple consecutive `RUN` instructions. Consider consolidation.
+debian/real_debian_28.Dockerfile,debian,hadolint,DL3066,14,info,Non-numeric user-id may not be resolvable by host system
+debian/real_debian_28.Dockerfile,debian,hadolint,DL3025,15,warning,Use arguments JSON notation for CMD and ENTRYPOINT arguments
+debian/real_debian_29.Dockerfile,debian,hadolint,DL3008,34,warning,Pin versions in apt get install. Instead of `apt-get install <package>` use `apt-get install <package>=<version>`
+debian/real_debian_29.Dockerfile,debian,hadolint,DL3008,75,warning,Pin versions in apt get install. Instead of `apt-get install <package>` use `apt-get install <package>=<version>`
+debian/real_debian_29.Dockerfile,debian,hadolint,DL3008,109,warning,Pin versions in apt get install. Instead of `apt-get install <package>` use `apt-get install <package>=<version>`
+debian/real_debian_29.Dockerfile,debian,hadolint,DL3008,115,warning,Pin versions in apt get install. Instead of `apt-get install <package>` use `apt-get install <package>=<version>`
+debian/real_debian_29.Dockerfile,debian,hadolint,DL3008,153,warning,Pin versions in apt get install. Instead of `apt-get install <package>` use `apt-get install <package>=<version>`
+debian/real_debian_29.Dockerfile,debian,hadolint,DL4006,153,warning,"Set the SHELL option -o pipefail before RUN with a pipe in it. If you are using /bin/sh in an alpine image or if your shell is symlinked to busybox then consider explicitly setting your SHELL to /bin/ash, or disable this check"
+debian/real_debian_29.Dockerfile,debian,hadolint,DL3066,179,info,Non-numeric user-id may not be resolvable by host system
+debian/real_debian_11.Dockerfile,debian,checkov,CKV_DOCKER_2,1,,Ensure that HEALTHCHECK instructions have been added to container images
+alt/real_alt_06.Dockerfile,alt,checkov,CKV_DOCKER_2,1,,Ensure that HEALTHCHECK instructions have been added to container images
+debian/real_debian_22.Dockerfile,debian,checkov,CKV_DOCKER_2,1,,Ensure that HEALTHCHECK instructions have been added to container images
+debian/real_debian_18.Dockerfile,debian,checkov,CKV_DOCKER_9,66,,Ensure that APT isn't used
+debian/real_debian_18.Dockerfile,debian,checkov,CKV_DOCKER_2,1,,Ensure that HEALTHCHECK instructions have been added to container images
+alt/real_alt_11.Dockerfile,alt,checkov,CKV_DOCKER_2,1,,Ensure that HEALTHCHECK instructions have been added to container images
+alt/real_alt_19.Dockerfile,alt,checkov,CKV_DOCKER_2,1,,Ensure that HEALTHCHECK instructions have been added to container images
+alt/real_alt_24.Dockerfile,alt,checkov,CKV_DOCKER_2,1,,Ensure that HEALTHCHECK instructions have been added to container images
+alt/real_alt_14.Dockerfile,alt,checkov,CKV_DOCKER_2,1,,Ensure that HEALTHCHECK instructions have been added to container images
+alt/real_alt_07.Dockerfile,alt,checkov,CKV_DOCKER_2,1,,Ensure that HEALTHCHECK instructions have been added to container images
+debian/real_debian_24.Dockerfile,debian,checkov,CKV_DOCKER_2,1,,Ensure that HEALTHCHECK instructions have been added to container images
+debian/real_debian_13.Dockerfile,debian,checkov,CKV_DOCKER_2,1,,Ensure that HEALTHCHECK instructions have been added to container images
+debian/real_debian_03.Dockerfile,debian,checkov,CKV_DOCKER_2,1,,Ensure that HEALTHCHECK instructions have been added to container images
+alt/real_alt_13.Dockerfile,alt,checkov,CKV_DOCKER_2,1,,Ensure that HEALTHCHECK instructions have been added to container images
+debian/real_debian_10.Dockerfile,debian,checkov,CKV_DOCKER_2,1,,Ensure that HEALTHCHECK instructions have been added to container images
+debian/real_debian_29.Dockerfile,debian,checkov,CKV_DOCKER_2,1,,Ensure that HEALTHCHECK instructions have been added to container images
+debian/real_debian_25.Dockerfile,debian,checkov,CKV_DOCKER_2,1,,Ensure that HEALTHCHECK instructions have been added to container images
+debian/real_debian_06.Dockerfile,debian,checkov,CKV_DOCKER_2,1,,Ensure that HEALTHCHECK instructions have been added to container images
+alt/real_alt_12.Dockerfile,alt,checkov,CKV_DOCKER_2,1,,Ensure that HEALTHCHECK instructions have been added to container images
+alt/real_alt_21.Dockerfile,alt,checkov,CKV_DOCKER_2,1,,Ensure that HEALTHCHECK instructions have been added to container images
+alt/real_alt_27.Dockerfile,alt,checkov,CKV_DOCKER_2,1,,Ensure that HEALTHCHECK instructions have been added to container images
+debian/real_debian_21.Dockerfile,debian,checkov,CKV_DOCKER_2,1,,Ensure that HEALTHCHECK instructions have been added to container images
+debian/real_debian_20.Dockerfile,debian,checkov,CKV_DOCKER_2,1,,Ensure that HEALTHCHECK instructions have been added to container images
+alt/real_alt_22.Dockerfile,alt,checkov,CKV_DOCKER_6,3,,Ensure that LABEL maintainer is used instead of MAINTAINER (deprecated)
+alt/real_alt_22.Dockerfile,alt,checkov,CKV_DOCKER_2,1,,Ensure that HEALTHCHECK instructions have been added to container images
+alt/real_alt_16.Dockerfile,alt,checkov,CKV_DOCKER_2,1,,Ensure that HEALTHCHECK instructions have been added to container images
+alt/real_alt_20.Dockerfile,alt,checkov,CKV_DOCKER_2,1,,Ensure that HEALTHCHECK instructions have been added to container images
+debian/real_debian_19.Dockerfile,debian,checkov,CKV_DOCKER_2,1,,Ensure that HEALTHCHECK instructions have been added to container images
+debian/real_debian_15.Dockerfile,debian,checkov,CKV_DOCKER_4,10,,Ensure that COPY is used instead of ADD in Dockerfiles
+debian/real_debian_15.Dockerfile,debian,checkov,CKV_DOCKER_2,1,,Ensure that HEALTHCHECK instructions have been added to container images
+debian/real_debian_07.Dockerfile,debian,checkov,CKV_DOCKER_2,1,,Ensure that HEALTHCHECK instructions have been added to container images
+alt/real_alt_26.Dockerfile,alt,checkov,CKV_DOCKER_2,1,,Ensure that HEALTHCHECK instructions have been added to container images
+alt/real_alt_18.Dockerfile,alt,checkov,CKV_DOCKER_2,1,,Ensure that HEALTHCHECK instructions have been added to container images
+debian/real_debian_08.Dockerfile,debian,checkov,CKV_DOCKER_9,9,,Ensure that APT isn't used
+debian/real_debian_08.Dockerfile,debian,checkov,CKV_DOCKER_2,1,,Ensure that HEALTHCHECK instructions have been added to container images
+debian/real_debian_14.Dockerfile,debian,checkov,CKV_DOCKER_2,1,,Ensure that HEALTHCHECK instructions have been added to container images
+alt/real_alt_25.Dockerfile,alt,checkov,CKV_DOCKER_2,1,,Ensure that HEALTHCHECK instructions have been added to container images
+alt/real_alt_17.Dockerfile,alt,checkov,CKV_DOCKER_6,5,,Ensure that LABEL maintainer is used instead of MAINTAINER (deprecated)
+alt/real_alt_17.Dockerfile,alt,checkov,CKV_DOCKER_2,1,,Ensure that HEALTHCHECK instructions have been added to container images
+alt/real_alt_01.Dockerfile,alt,checkov,CKV_DOCKER_2,1,,Ensure that HEALTHCHECK instructions have been added to container images
+debian/real_debian_12.Dockerfile,debian,checkov,CKV_DOCKER_2,1,,Ensure that HEALTHCHECK instructions have been added to container images
+alt/real_alt_23.Dockerfile,alt,checkov,CKV_DOCKER_2,1,,Ensure that HEALTHCHECK instructions have been added to container images
+debian/real_debian_27.Dockerfile,debian,checkov,CKV_DOCKER_2,1,,Ensure that HEALTHCHECK instructions have been added to container images
+alt/real_alt_10.Dockerfile,alt,checkov,CKV_DOCKER_6,3,,Ensure that LABEL maintainer is used instead of MAINTAINER (deprecated)
+alt/real_alt_10.Dockerfile,alt,checkov,CKV_DOCKER_2,1,,Ensure that HEALTHCHECK instructions have been added to container images
+debian/real_debian_05.Dockerfile,debian,checkov,CKV_DOCKER_2,1,,Ensure that HEALTHCHECK instructions have been added to container images
+alt/real_alt_04.Dockerfile,alt,checkov,CKV_DOCKER_6,5,,Ensure that LABEL maintainer is used instead of MAINTAINER (deprecated)
+alt/real_alt_04.Dockerfile,alt,checkov,CKV_DOCKER_2,1,,Ensure that HEALTHCHECK instructions have been added to container images
+alt/real_alt_02.Dockerfile,alt,checkov,CKV_DOCKER_2,1,,Ensure that HEALTHCHECK instructions have been added to container images
+alt/real_alt_05.Dockerfile,alt,checkov,CKV_DOCKER_6,3,,Ensure that LABEL maintainer is used instead of MAINTAINER (deprecated)
+alt/real_alt_05.Dockerfile,alt,checkov,CKV_DOCKER_2,1,,Ensure that HEALTHCHECK instructions have been added to container images
+debian/real_debian_28.Dockerfile,debian,checkov,CKV_DOCKER_2,1,,Ensure that HEALTHCHECK instructions have been added to container images
+alt/real_alt_08.Dockerfile,alt,checkov,CKV_DOCKER_9,2,,Ensure that APT isn't used
+alt/real_alt_08.Dockerfile,alt,checkov,CKV_DOCKER_2,1,,Ensure that HEALTHCHECK instructions have been added to container images
+debian/real_debian_02.Dockerfile,debian,checkov,CKV_DOCKER_10,10,,Ensure that WORKDIR values are absolute paths
+debian/real_debian_02.Dockerfile,debian,checkov,CKV_DOCKER_2,1,,Ensure that HEALTHCHECK instructions have been added to container images
+alt/real_alt_03.Dockerfile,alt,checkov,CKV_DOCKER_6,3,,Ensure that LABEL maintainer is used instead of MAINTAINER (deprecated)
+alt/real_alt_03.Dockerfile,alt,checkov,CKV_DOCKER_2,1,,Ensure that HEALTHCHECK instructions have been added to container images
+alt/real_alt_15.Dockerfile,alt,checkov,CKV_DOCKER_4,15,,Ensure that COPY is used instead of ADD in Dockerfiles
+alt/real_alt_15.Dockerfile,alt,checkov,CKV_DOCKER_2,1,,Ensure that HEALTHCHECK instructions have been added to container images
+debian/real_debian_16.Dockerfile,debian,checkov,CKV_DOCKER_7,1,,Ensure the base image uses a non latest version tag
+debian/real_debian_16.Dockerfile,debian,checkov,CKV_DOCKER_2,1,,Ensure that HEALTHCHECK instructions have been added to container images
+alt/real_alt_09.Dockerfile,alt,checkov,CKV_DOCKER_2,1,,Ensure that HEALTHCHECK instructions have been added to container images
+debian/real_debian_17.Dockerfile,debian,checkov,CKV_DOCKER_2,1,,Ensure that HEALTHCHECK instructions have been added to container images
+debian/real_debian_09.Dockerfile,debian,checkov,CKV_DOCKER_2,1,,Ensure that HEALTHCHECK instructions have been added to container images
+debian/real_debian_26.Dockerfile,debian,checkov,CKV_DOCKER_2,1,,Ensure that HEALTHCHECK instructions have been added to container images
+debian/real_debian_01.Dockerfile,debian,checkov,CKV_DOCKER_2,1,,Ensure that HEALTHCHECK instructions have been added to container images
+alt/real_alt_01.Dockerfile,alt,trivy,DS-0026,,LOW,No HEALTHCHECK defined
+alt/real_alt_01.Dockerfile,alt,trivy,DS-0029,4,HIGH,'apt-get' missing '--no-install-recommends'
+alt/real_alt_02.Dockerfile,alt,trivy,DS-0026,,LOW,No HEALTHCHECK defined
+alt/real_alt_02.Dockerfile,alt,trivy,DS-0029,4,HIGH,'apt-get' missing '--no-install-recommends'
+alt/real_alt_04.Dockerfile,alt,trivy,DS-0022,5,HIGH,Deprecated MAINTAINER used
+alt/real_alt_04.Dockerfile,alt,trivy,DS-0026,,LOW,No HEALTHCHECK defined
+alt/real_alt_04.Dockerfile,alt,trivy,DS-0029,7,HIGH,'apt-get' missing '--no-install-recommends'
+alt/real_alt_06.Dockerfile,alt,trivy,DS-0026,,LOW,No HEALTHCHECK defined
+alt/real_alt_06.Dockerfile,alt,trivy,DS-0029,22,HIGH,'apt-get' missing '--no-install-recommends'
+alt/real_alt_07.Dockerfile,alt,trivy,DS-0013,21,MEDIUM,'RUN cd ...' to change directory
+alt/real_alt_07.Dockerfile,alt,trivy,DS-0026,,LOW,No HEALTHCHECK defined
+alt/real_alt_07.Dockerfile,alt,trivy,DS-0029,14,HIGH,'apt-get' missing '--no-install-recommends'
+alt/real_alt_07.Dockerfile,alt,trivy,DS-0029,3,HIGH,'apt-get' missing '--no-install-recommends'
+alt/real_alt_08.Dockerfile,alt,trivy,DS-0013,5,MEDIUM,'RUN cd ...' to change directory
+alt/real_alt_08.Dockerfile,alt,trivy,DS-0013,6,MEDIUM,'RUN cd ...' to change directory
+alt/real_alt_08.Dockerfile,alt,trivy,DS-0026,,LOW,No HEALTHCHECK defined
+alt/real_alt_08.Dockerfile,alt,trivy,DS-0029,3,HIGH,'apt-get' missing '--no-install-recommends'
+alt/real_alt_08.Dockerfile,alt,trivy,DS-0029,2,HIGH,'apt-get' missing '--no-install-recommends'
+alt/real_alt_09.Dockerfile,alt,trivy,DS-0026,,LOW,No HEALTHCHECK defined
+alt/real_alt_11.Dockerfile,alt,trivy,DS-0026,,LOW,No HEALTHCHECK defined
+alt/real_alt_11.Dockerfile,alt,trivy,DS-0029,7,HIGH,'apt-get' missing '--no-install-recommends'
+alt/real_alt_12.Dockerfile,alt,trivy,DS-0017,2,HIGH,'RUN <package-manager> update' instruction alone
+alt/real_alt_12.Dockerfile,alt,trivy,DS-0026,,LOW,No HEALTHCHECK defined
+alt/real_alt_13.Dockerfile,alt,trivy,DS-0026,,LOW,No HEALTHCHECK defined
+alt/real_alt_13.Dockerfile,alt,trivy,DS-0029,9,HIGH,'apt-get' missing '--no-install-recommends'
+alt/real_alt_14.Dockerfile,alt,trivy,DS-0017,4,HIGH,'RUN <package-manager> update' instruction alone
+alt/real_alt_14.Dockerfile,alt,trivy,DS-0026,,LOW,No HEALTHCHECK defined
+alt/real_alt_14.Dockerfile,alt,trivy,DS-0029,11,HIGH,'apt-get' missing '--no-install-recommends'
+alt/real_alt_14.Dockerfile,alt,trivy,DS-0029,5,HIGH,'apt-get' missing '--no-install-recommends'
+alt/real_alt_14.Dockerfile,alt,trivy,DS-0029,9,HIGH,'apt-get' missing '--no-install-recommends'
+alt/real_alt_14.Dockerfile,alt,trivy,DS-0029,14,HIGH,'apt-get' missing '--no-install-recommends'
+alt/real_alt_15.Dockerfile,alt,trivy,DS-0005,15,LOW,ADD instead of COPY
+alt/real_alt_15.Dockerfile,alt,trivy,DS-0013,35,MEDIUM,'RUN cd ...' to change directory
+alt/real_alt_15.Dockerfile,alt,trivy,DS-0026,,LOW,No HEALTHCHECK defined
+alt/real_alt_15.Dockerfile,alt,trivy,DS-0029,12,HIGH,'apt-get' missing '--no-install-recommends'
+alt/real_alt_15.Dockerfile,alt,trivy,DS-0029,33,HIGH,'apt-get' missing '--no-install-recommends'
+alt/real_alt_16.Dockerfile,alt,trivy,DS-0026,,LOW,No HEALTHCHECK defined
+alt/real_alt_16.Dockerfile,alt,trivy,DS-0029,5,HIGH,'apt-get' missing '--no-install-recommends'
+alt/real_alt_17.Dockerfile,alt,trivy,DS-0022,5,HIGH,Deprecated MAINTAINER used
+alt/real_alt_17.Dockerfile,alt,trivy,DS-0026,,LOW,No HEALTHCHECK defined
+alt/real_alt_17.Dockerfile,alt,trivy,DS-0029,7,HIGH,'apt-get' missing '--no-install-recommends'
+alt/real_alt_18.Dockerfile,alt,trivy,DS-0026,,LOW,No HEALTHCHECK defined
+alt/real_alt_19.Dockerfile,alt,trivy,DS-0017,7,HIGH,'RUN <package-manager> update' instruction alone
+alt/real_alt_19.Dockerfile,alt,trivy,DS-0026,,LOW,No HEALTHCHECK defined
+alt/real_alt_19.Dockerfile,alt,trivy,DS-0029,8,HIGH,'apt-get' missing '--no-install-recommends'
+alt/real_alt_20.Dockerfile,alt,trivy,DS-0017,3,HIGH,'RUN <package-manager> update' instruction alone
+alt/real_alt_20.Dockerfile,alt,trivy,DS-0020,13,HIGH,'zypper clean' missing
+alt/real_alt_20.Dockerfile,alt,trivy,DS-0020,4,HIGH,'zypper clean' missing
+alt/real_alt_20.Dockerfile,alt,trivy,DS-0026,,LOW,No HEALTHCHECK defined
+alt/real_alt_21.Dockerfile,alt,trivy,DS-0017,14,HIGH,'RUN <package-manager> update' instruction alone
+alt/real_alt_21.Dockerfile,alt,trivy,DS-0026,,LOW,No HEALTHCHECK defined
+alt/real_alt_21.Dockerfile,alt,trivy,DS-0029,16,HIGH,'apt-get' missing '--no-install-recommends'
+alt/real_alt_21.Dockerfile,alt,trivy,DS-0029,62,HIGH,'apt-get' missing '--no-install-recommends'
+alt/real_alt_23.Dockerfile,alt,trivy,DS-0026,,LOW,No HEALTHCHECK defined
+alt/real_alt_23.Dockerfile,alt,trivy,DS-0029,3,HIGH,'apt-get' missing '--no-install-recommends'
+alt/real_alt_24.Dockerfile,alt,trivy,DS-0026,,LOW,No HEALTHCHECK defined
+alt/real_alt_24.Dockerfile,alt,trivy,DS-0029,4,HIGH,'apt-get' missing '--no-install-recommends'
+alt/real_alt_25.Dockerfile,alt,trivy,DS-0026,,LOW,No HEALTHCHECK defined
+alt/real_alt_25.Dockerfile,alt,trivy,DS-0029,3,HIGH,'apt-get' missing '--no-install-recommends'
+alt/real_alt_26.Dockerfile,alt,trivy,DS-0026,,LOW,No HEALTHCHECK defined
+alt/real_alt_26.Dockerfile,alt,trivy,DS-0029,3,HIGH,'apt-get' missing '--no-install-recommends'
+alt/real_alt_27.Dockerfile,alt,trivy,DS-0021,10,HIGH,'apt-get' missing '-y' to avoid manual input
+alt/real_alt_27.Dockerfile,alt,trivy,DS-0021,50,HIGH,'apt-get' missing '-y' to avoid manual input
+alt/real_alt_27.Dockerfile,alt,trivy,DS-0026,,LOW,No HEALTHCHECK defined
+alt/real_alt_27.Dockerfile,alt,trivy,DS-0029,10,HIGH,'apt-get' missing '--no-install-recommends'
+alt/real_alt_27.Dockerfile,alt,trivy,DS-0029,50,HIGH,'apt-get' missing '--no-install-recommends'
+debian/real_debian_01.Dockerfile,debian,trivy,DS-0026,,LOW,No HEALTHCHECK defined
+debian/real_debian_02.Dockerfile,debian,trivy,DS-0009,10,HIGH,WORKDIR path not absolute
+debian/real_debian_02.Dockerfile,debian,trivy,DS-0026,,LOW,No HEALTHCHECK defined
+debian/real_debian_03.Dockerfile,debian,trivy,DS-0026,,LOW,No HEALTHCHECK defined
+debian/real_debian_05.Dockerfile,debian,trivy,DS-0026,,LOW,No HEALTHCHECK defined
+debian/real_debian_06.Dockerfile,debian,trivy,DS-0026,,LOW,No HEALTHCHECK defined
+debian/real_debian_07.Dockerfile,debian,trivy,DS-0026,,LOW,No HEALTHCHECK defined
+debian/real_debian_08.Dockerfile,debian,trivy,DS-0026,,LOW,No HEALTHCHECK defined
+debian/real_debian_09.Dockerfile,debian,trivy,DS-0026,,LOW,No HEALTHCHECK defined
+debian/real_debian_09.Dockerfile,debian,trivy,DS-0029,2,HIGH,'apt-get' missing '--no-install-recommends'
+debian/real_debian_10.Dockerfile,debian,trivy,DS-0026,,LOW,No HEALTHCHECK defined
+debian/real_debian_11.Dockerfile,debian,trivy,DS-0026,,LOW,No HEALTHCHECK defined
+debian/real_debian_12.Dockerfile,debian,trivy,DS-0026,,LOW,No HEALTHCHECK defined
+debian/real_debian_13.Dockerfile,debian,trivy,DS-0026,,LOW,No HEALTHCHECK defined
+debian/real_debian_14.Dockerfile,debian,trivy,DS-0026,,LOW,No HEALTHCHECK defined
+debian/real_debian_15.Dockerfile,debian,trivy,DS-0005,10,LOW,ADD instead of COPY
+debian/real_debian_15.Dockerfile,debian,trivy,DS-0026,,LOW,No HEALTHCHECK defined
+debian/real_debian_15.Dockerfile,debian,trivy,DS-0029,5,HIGH,'apt-get' missing '--no-install-recommends'
+debian/real_debian_16.Dockerfile,debian,trivy,DS-0001,1,MEDIUM,':latest' tag used
+debian/real_debian_16.Dockerfile,debian,trivy,DS-0026,,LOW,No HEALTHCHECK defined
+debian/real_debian_16.Dockerfile,debian,trivy,DS-0029,5,HIGH,'apt-get' missing '--no-install-recommends'
+debian/real_debian_17.Dockerfile,debian,trivy,DS-0026,,LOW,No HEALTHCHECK defined
+debian/real_debian_17.Dockerfile,debian,trivy,DS-0029,4,HIGH,'apt-get' missing '--no-install-recommends'
+debian/real_debian_18.Dockerfile,debian,trivy,DS-0026,,LOW,No HEALTHCHECK defined
+debian/real_debian_18.Dockerfile,debian,trivy,DS-0029,13,HIGH,'apt-get' missing '--no-install-recommends'
+debian/real_debian_19.Dockerfile,debian,trivy,DS-0026,,LOW,No HEALTHCHECK defined
+debian/real_debian_20.Dockerfile,debian,trivy,DS-0026,,LOW,No HEALTHCHECK defined
+debian/real_debian_20.Dockerfile,debian,trivy,DS-0029,5,HIGH,'apt-get' missing '--no-install-recommends'
+debian/real_debian_21.Dockerfile,debian,trivy,DS-0026,,LOW,No HEALTHCHECK defined
+debian/real_debian_21.Dockerfile,debian,trivy,DS-0029,3,HIGH,'apt-get' missing '--no-install-recommends'
+debian/real_debian_22.Dockerfile,debian,trivy,DS-0013,7,MEDIUM,'RUN cd ...' to change directory
+debian/real_debian_22.Dockerfile,debian,trivy,DS-0026,,LOW,No HEALTHCHECK defined
+debian/real_debian_22.Dockerfile,debian,trivy,DS-0029,14,HIGH,'apt-get' missing '--no-install-recommends'
+debian/real_debian_22.Dockerfile,debian,trivy,DS-0029,25,HIGH,'apt-get' missing '--no-install-recommends'
+debian/real_debian_22.Dockerfile,debian,trivy,DS-0029,3,HIGH,'apt-get' missing '--no-install-recommends'
+debian/real_debian_24.Dockerfile,debian,trivy,DS-0026,,LOW,No HEALTHCHECK defined
+debian/real_debian_25.Dockerfile,debian,trivy,DS-0026,,LOW,No HEALTHCHECK defined
+debian/real_debian_25.Dockerfile,debian,trivy,DS-0029,23,HIGH,'apt-get' missing '--no-install-recommends'
+debian/real_debian_26.Dockerfile,debian,trivy,DS-0026,,LOW,No HEALTHCHECK defined
+debian/real_debian_27.Dockerfile,debian,trivy,DS-0026,,LOW,No HEALTHCHECK defined
+debian/real_debian_28.Dockerfile,debian,trivy,DS-0017,4,HIGH,'RUN <package-manager> update' instruction alone
+debian/real_debian_28.Dockerfile,debian,trivy,DS-0026,,LOW,No HEALTHCHECK defined
+debian/real_debian_28.Dockerfile,debian,trivy,DS-0029,6,HIGH,'apt-get' missing '--no-install-recommends'
+debian/real_debian_29.Dockerfile,debian,trivy,DS-0026,,LOW,No HEALTHCHECK defined
+alt/real_alt_01.Dockerfile,alt,semgrep_custom,ru-from-without-digest,1,INFO,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа
+alt/real_alt_01.Dockerfile,alt,semgrep_custom,alt-repo-without-key,3,ERROR,ALT Linux: строка репозитория apt-rpm без ключа проверки подписи в квадратных скобках (rpm <url> ... вместо rpm [p10] <url> ...)
+alt/real_alt_02.Dockerfile,alt,semgrep_custom,ru-from-without-digest,1,INFO,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа
+alt/real_alt_03.Dockerfile,alt,semgrep_custom,ru-from-without-digest,2,INFO,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа
+alt/real_alt_04.Dockerfile,alt,semgrep_custom,ru-from-without-digest,1,INFO,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа
+alt/real_alt_05.Dockerfile,alt,semgrep_custom,ru-from-without-digest,2,INFO,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа
+alt/real_alt_06.Dockerfile,alt,semgrep_custom,ru-from-without-digest,5,INFO,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа
+alt/real_alt_07.Dockerfile,alt,semgrep_custom,ru-from-without-digest,1,INFO,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа
+alt/real_alt_08.Dockerfile,alt,semgrep_custom,ru-from-without-digest,1,INFO,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа
+alt/real_alt_09.Dockerfile,alt,semgrep_custom,ru-from-without-digest,1,INFO,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа
+alt/real_alt_10.Dockerfile,alt,semgrep_custom,ru-from-without-digest,2,INFO,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа
+alt/real_alt_11.Dockerfile,alt,semgrep_custom,ru-from-without-digest,1,INFO,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа
+alt/real_alt_12.Dockerfile,alt,semgrep_custom,ru-from-without-digest,1,INFO,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа
+alt/real_alt_13.Dockerfile,alt,semgrep_custom,ru-from-without-digest,1,INFO,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа
+alt/real_alt_14.Dockerfile,alt,semgrep_custom,ru-from-without-digest,1,INFO,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа
+alt/real_alt_15.Dockerfile,alt,semgrep_custom,ru-from-without-digest,8,INFO,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа
+alt/real_alt_15.Dockerfile,alt,semgrep_custom,ru-from-without-digest,32,INFO,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа
+alt/real_alt_16.Dockerfile,alt,semgrep_custom,ru-from-without-digest,2,INFO,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа
+alt/real_alt_17.Dockerfile,alt,semgrep_custom,ru-from-without-digest,1,INFO,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа
+alt/real_alt_18.Dockerfile,alt,semgrep_custom,ru-from-without-digest,1,INFO,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа
+alt/real_alt_19.Dockerfile,alt,semgrep_custom,ru-from-without-digest,1,INFO,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа
+alt/real_alt_20.Dockerfile,alt,semgrep_custom,ru-from-without-digest,1,INFO,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа
+alt/real_alt_21.Dockerfile,alt,semgrep_custom,ru-from-without-digest,3,INFO,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа
+alt/real_alt_21.Dockerfile,alt,semgrep_custom,ru-from-without-digest,10,INFO,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа
+alt/real_alt_21.Dockerfile,alt,semgrep_custom,ru-from-without-digest,59,INFO,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа
+alt/real_alt_22.Dockerfile,alt,semgrep_custom,ru-from-without-digest,2,INFO,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа
+alt/real_alt_23.Dockerfile,alt,semgrep_custom,ru-from-without-digest,1,INFO,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа
+alt/real_alt_24.Dockerfile,alt,semgrep_custom,ru-from-without-digest,2,INFO,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа
+alt/real_alt_25.Dockerfile,alt,semgrep_custom,ru-from-without-digest,1,INFO,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа
+alt/real_alt_26.Dockerfile,alt,semgrep_custom,ru-from-without-digest,1,INFO,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа
+alt/real_alt_27.Dockerfile,alt,semgrep_custom,ru-from-without-digest,1,INFO,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа
+alt/real_alt_27.Dockerfile,alt,semgrep_custom,ru-from-without-digest,47,INFO,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа
+debian/real_debian_01.Dockerfile,debian,semgrep_custom,ru-from-without-digest,2,INFO,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа
+debian/real_debian_01.Dockerfile,debian,semgrep_custom,ru-from-without-digest,5,INFO,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа
+debian/real_debian_01.Dockerfile,debian,semgrep_custom,ru-from-without-digest,9,INFO,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа
+debian/real_debian_01.Dockerfile,debian,semgrep_custom,ru-from-without-digest,19,INFO,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа
+debian/real_debian_01.Dockerfile,debian,semgrep_custom,ru-from-without-digest,28,INFO,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа
+debian/real_debian_02.Dockerfile,debian,semgrep_custom,ru-from-without-digest,2,INFO,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа
+debian/real_debian_02.Dockerfile,debian,semgrep_custom,ru-from-without-digest,22,INFO,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа
+debian/real_debian_03.Dockerfile,debian,semgrep_custom,ru-from-without-digest,5,INFO,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа
+debian/real_debian_03.Dockerfile,debian,semgrep_custom,ru-from-without-digest,11,INFO,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа
+debian/real_debian_04.Dockerfile,debian,semgrep_custom,ru-from-without-digest,1,INFO,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа
+debian/real_debian_04.Dockerfile,debian,semgrep_custom,ru-from-without-digest,49,INFO,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа
+debian/real_debian_05.Dockerfile,debian,semgrep_custom,ru-from-without-digest,2,INFO,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа
+debian/real_debian_06.Dockerfile,debian,semgrep_custom,ru-from-without-digest,15,INFO,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа
+debian/real_debian_06.Dockerfile,debian,semgrep_custom,ru-from-without-digest,35,INFO,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа
+debian/real_debian_07.Dockerfile,debian,semgrep_custom,ru-from-without-digest,1,INFO,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа
+debian/real_debian_08.Dockerfile,debian,semgrep_custom,ru-from-without-digest,2,INFO,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа
+debian/real_debian_08.Dockerfile,debian,semgrep_custom,ru-from-without-digest,34,INFO,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа
+debian/real_debian_09.Dockerfile,debian,semgrep_custom,ru-from-without-digest,1,INFO,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа
+debian/real_debian_10.Dockerfile,debian,semgrep_custom,ru-from-without-digest,5,INFO,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа
+debian/real_debian_10.Dockerfile,debian,semgrep_custom,ru-from-without-digest,24,INFO,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа
+debian/real_debian_11.Dockerfile,debian,semgrep_custom,ru-from-without-digest,5,INFO,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа
+debian/real_debian_11.Dockerfile,debian,semgrep_custom,ru-from-without-digest,12,INFO,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа
+debian/real_debian_11.Dockerfile,debian,semgrep_custom,ru-from-without-digest,31,INFO,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа
+debian/real_debian_11.Dockerfile,debian,semgrep_custom,ru-from-without-digest,44,INFO,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа
+debian/real_debian_12.Dockerfile,debian,semgrep_custom,ru-from-without-digest,1,INFO,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа
+debian/real_debian_12.Dockerfile,debian,semgrep_custom,ru-from-without-digest,18,INFO,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа
+debian/real_debian_13.Dockerfile,debian,semgrep_custom,ru-from-without-digest,4,INFO,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа
+debian/real_debian_13.Dockerfile,debian,semgrep_custom,ru-from-without-digest,27,INFO,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа
+debian/real_debian_14.Dockerfile,debian,semgrep_custom,ru-from-without-digest,2,INFO,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа
+debian/real_debian_14.Dockerfile,debian,semgrep_custom,ru-from-without-digest,116,INFO,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа
+debian/real_debian_15.Dockerfile,debian,semgrep_custom,ru-from-without-digest,1,INFO,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа
+debian/real_debian_16.Dockerfile,debian,semgrep_custom,ru-from-without-digest,1,INFO,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа
+debian/real_debian_16.Dockerfile,debian,semgrep_custom,ru-from-without-digest,8,INFO,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа
+debian/real_debian_17.Dockerfile,debian,semgrep_custom,ru-from-without-digest,1,INFO,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа
+debian/real_debian_18.Dockerfile,debian,semgrep_custom,ru-from-without-digest,8,INFO,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа
+debian/real_debian_18.Dockerfile,debian,semgrep_custom,ru-from-without-digest,55,INFO,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа
+debian/real_debian_18.Dockerfile,debian,semgrep_custom,ru-from-without-digest,89,INFO,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа
+debian/real_debian_19.Dockerfile,debian,semgrep_custom,ru-from-without-digest,1,INFO,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа
+debian/real_debian_19.Dockerfile,debian,semgrep_custom,ru-from-without-digest,12,INFO,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа
+debian/real_debian_20.Dockerfile,debian,semgrep_custom,ru-from-without-digest,1,INFO,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа
+debian/real_debian_21.Dockerfile,debian,semgrep_custom,ru-from-without-digest,1,INFO,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа
+debian/real_debian_21.Dockerfile,debian,semgrep_custom,ru-from-without-digest,25,INFO,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа
+debian/real_debian_22.Dockerfile,debian,semgrep_custom,ru-from-without-digest,1,INFO,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа
+debian/real_debian_22.Dockerfile,debian,semgrep_custom,ru-from-without-digest,11,INFO,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа
+debian/real_debian_22.Dockerfile,debian,semgrep_custom,ru-from-without-digest,22,INFO,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа
+debian/real_debian_23.Dockerfile,debian,semgrep_custom,ru-from-without-digest,1,INFO,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа
+debian/real_debian_23.Dockerfile,debian,semgrep_custom,ru-from-without-digest,36,INFO,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа
+debian/real_debian_24.Dockerfile,debian,semgrep_custom,ru-from-without-digest,7,INFO,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа
+debian/real_debian_24.Dockerfile,debian,semgrep_custom,ru-from-without-digest,33,INFO,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа
+debian/real_debian_25.Dockerfile,debian,semgrep_custom,ru-from-without-digest,11,INFO,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа
+debian/real_debian_26.Dockerfile,debian,semgrep_custom,ru-from-without-digest,1,INFO,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа
+debian/real_debian_27.Dockerfile,debian,semgrep_custom,ru-from-without-digest,1,INFO,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа
+debian/real_debian_28.Dockerfile,debian,semgrep_custom,ru-from-without-digest,1,INFO,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа
+debian/real_debian_29.Dockerfile,debian,semgrep_custom,ru-from-without-digest,9,INFO,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа
+debian/real_debian_29.Dockerfile,debian,semgrep_custom,ru-from-without-digest,31,INFO,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа
+debian/real_debian_29.Dockerfile,debian,semgrep_custom,ru-from-without-digest,72,INFO,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа
+debian/real_debian_29.Dockerfile,debian,semgrep_custom,ru-from-without-digest,102,INFO,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа

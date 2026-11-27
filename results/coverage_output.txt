@@ -1,0 +1,67 @@
+=== Взвешенное покрытие Cov(L), формула (5) ===
+конфигурация                  покрыто     Cov  без весов
+checkov                         9/16    0.577      0.562
+hadolint                        5/16    0.308      0.312
+semgrep_std                     2/16    0.192      0.125
+trivy                           8/16    0.423      0.500
+все стандартные вместе         11/16    0.654      0.688
+стандартные + спец.            14/16    0.885      0.875
+
+Не покрыто стандартными линтерами (5): R04, R05, R08, R11, R16
+Не покрыто в расширенной конфигурации (2): R05, R16
+
+=== Минимальное покрытие, формула (6): стандартные правила ===
+Покрываемых требований: 11; правил-кандидатов: 31
+Оптимум (ЦЛП): 11 правил: checkov:CKV2_DOCKER_2, checkov:CKV2_DOCKER_8, semgrep_std:missing-user-entrypoint, trivy:DS-0001, trivy:DS-0004, trivy:DS-0005, trivy:DS-0010, trivy:DS-0017, trivy:DS-0026, trivy:DS-0029, trivy:DS-0031
+Жадный алгоритм (формула 7): 11 правил; отношение = 1.00 (n = 1, H(n) = 1.00)
+--- Бюджет k правил, формула (8): стандартные правила ---
+k =  1: Cov*(k) = 0.115  [trivy:DS-0004]
+k =  2: Cov*(k) = 0.231  [semgrep_std:missing-user-entrypoint, trivy:DS-0004]
+k =  3: Cov*(k) = 0.308  [semgrep_std:missing-user-entrypoint, trivy:DS-0004, trivy:DS-0010]
+k =  4: Cov*(k) = 0.385  [checkov:CKV2_DOCKER_2, semgrep_std:missing-user-entrypoint, trivy:DS-0004, trivy:DS-0010]
+k =  5: Cov*(k) = 0.423  [checkov:CKV2_DOCKER_2, semgrep_std:missing-user-entrypoint, trivy:DS-0004, trivy:DS-0010, trivy:DS-0017]
+k =  6: Cov*(k) = 0.462  [checkov:CKV2_DOCKER_2, semgrep_std:missing-user-entrypoint, trivy:DS-0004, trivy:DS-0010, trivy:DS-0017, trivy:DS-0026]
+k =  7: Cov*(k) = 0.500  [checkov:CKV2_DOCKER_2, semgrep_std:missing-user-entrypoint, trivy:DS-0004, trivy:DS-0010, trivy:DS-0017, trivy:DS-0026, trivy:DS-0029]
+k =  8: Cov*(k) = 0.538  [checkov:CKV2_DOCKER_2, semgrep_std:missing-user-entrypoint, trivy:DS-0004, trivy:DS-0005, trivy:DS-0010, trivy:DS-0017, trivy:DS-0026, trivy:DS-0029]
+k =  9: Cov*(k) = 0.577  [checkov:CKV2_DOCKER_2, checkov:CKV2_DOCKER_8, semgrep_std:missing-user-entrypoint, trivy:DS-0004, trivy:DS-0005, trivy:DS-0010, trivy:DS-0017, trivy:DS-0026, trivy:DS-0029]
+k = 10: Cov*(k) = 0.615  [checkov:CKV2_DOCKER_2, checkov:CKV2_DOCKER_8, semgrep_std:missing-user-entrypoint, trivy:DS-0001, trivy:DS-0004, trivy:DS-0005, trivy:DS-0010, trivy:DS-0026, trivy:DS-0029, trivy:DS-0031]
+k = 11: Cov*(k) = 0.654  [checkov:CKV2_DOCKER_2, checkov:CKV2_DOCKER_8, semgrep_std:missing-user-entrypoint, trivy:DS-0001, trivy:DS-0004, trivy:DS-0005, trivy:DS-0010, trivy:DS-0017, trivy:DS-0026, trivy:DS-0029, trivy:DS-0031]
+
+=== Минимальное покрытие, формула (6): стандартные + специализированные ===
+Покрываемых требований: 14; правил-кандидатов: 41
+Оптимум (ЦЛП): 14 правил: custom:ru-apt-repo-trusted, custom:ru-chmod-777, custom:ru-curl-pipe-shell, custom:ru-from-without-digest, custom:ru-tls-verify-disabled, semgrep_std:missing-user-entrypoint, trivy:DS-0001, trivy:DS-0004, trivy:DS-0005, trivy:DS-0010, trivy:DS-0017, trivy:DS-0026, trivy:DS-0029, trivy:DS-0031
+Жадный алгоритм (формула 7): 14 правил; отношение = 1.00 (n = 1, H(n) = 1.00)
+--- Бюджет k правил, формула (8): стандартные + специализированные ---
+k =  1: Cov*(k) = 0.115  [trivy:DS-0004]
+k =  2: Cov*(k) = 0.231  [custom:ru-curl-pipe-shell, trivy:DS-0004]
+k =  3: Cov*(k) = 0.346  [custom:ru-curl-pipe-shell, semgrep_std:missing-user-entrypoint, trivy:DS-0004]
+k =  4: Cov*(k) = 0.423  [custom:ru-chmod-777, custom:ru-curl-pipe-shell, semgrep_std:missing-user-entrypoint, trivy:DS-0004]
+k =  5: Cov*(k) = 0.500  [custom:ru-chmod-777, custom:ru-curl-pipe-shell, semgrep_std:missing-user-entrypoint, trivy:DS-0004, trivy:DS-0010]
+k =  6: Cov*(k) = 0.577  [custom:ru-chmod-777, custom:ru-curl-pipe-shell, custom:ru-tls-verify-disabled, semgrep_std:missing-user-entrypoint, trivy:DS-0004, trivy:DS-0010]
+k =  7: Cov*(k) = 0.615  [custom:ru-chmod-777, custom:ru-curl-pipe-shell, custom:ru-tls-verify-disabled, semgrep_std:missing-user-entrypoint, trivy:DS-0004, trivy:DS-0010, trivy:DS-0017]
+k =  8: Cov*(k) = 0.654  [custom:ru-chmod-777, custom:ru-curl-pipe-shell, custom:ru-tls-verify-disabled, semgrep_std:missing-user-entrypoint, trivy:DS-0004, trivy:DS-0010, trivy:DS-0017, trivy:DS-0026]
+k =  9: Cov*(k) = 0.692  [custom:ru-chmod-777, custom:ru-curl-pipe-shell, custom:ru-tls-verify-disabled, semgrep_std:missing-user-entrypoint, trivy:DS-0004, trivy:DS-0010, trivy:DS-0017, trivy:DS-0026, trivy:DS-0029]
+k = 10: Cov*(k) = 0.731  [custom:ru-chmod-777, custom:ru-curl-pipe-shell, custom:ru-tls-verify-disabled, semgrep_std:missing-user-entrypoint, trivy:DS-0004, trivy:DS-0005, trivy:DS-0010, trivy:DS-0017, trivy:DS-0026, trivy:DS-0029]
+k = 11: Cov*(k) = 0.769  [custom:ru-apt-repo-trusted, custom:ru-chmod-777, custom:ru-curl-pipe-shell, custom:ru-tls-verify-disabled, semgrep_std:missing-user-entrypoint, trivy:DS-0004, trivy:DS-0005, trivy:DS-0010, trivy:DS-0017, trivy:DS-0026, trivy:DS-0029]
+k = 12: Cov*(k) = 0.808  [custom:ru-apt-repo-trusted, custom:ru-chmod-777, custom:ru-curl-pipe-shell, custom:ru-from-without-digest, custom:ru-tls-verify-disabled, semgrep_std:missing-user-entrypoint, trivy:DS-0004, trivy:DS-0005, trivy:DS-0010, trivy:DS-0017, trivy:DS-0026, trivy:DS-0029]
+k = 13: Cov*(k) = 0.846  [custom:ru-apt-repo-trusted, custom:ru-chmod-777, custom:ru-curl-pipe-shell, custom:ru-from-without-digest, custom:ru-tls-verify-disabled, semgrep_std:missing-user-entrypoint, trivy:DS-0001, trivy:DS-0004, trivy:DS-0005, trivy:DS-0010, trivy:DS-0026, trivy:DS-0029, trivy:DS-0031]
+k = 14: Cov*(k) = 0.885  [custom:ru-apt-repo-trusted, custom:ru-chmod-777, custom:ru-curl-pipe-shell, custom:ru-from-without-digest, custom:ru-tls-verify-disabled, semgrep_std:missing-user-entrypoint, trivy:DS-0001, trivy:DS-0004, trivy:DS-0005, trivy:DS-0010, trivy:DS-0017, trivy:DS-0026, trivy:DS-0029, trivy:DS-0031]
+
+=== Формальные понятия, формула (9): контекст «требования × линтеры» ===
+  линтеры {∅}  <->  требования {R01, R02, R03, R04, R05, R06, R07, R08, R09, R10, R11, R12, R13, R14, R15, R16}
+  линтеры {checkov}  <->  требования {R01, R03, R06, R07, R09, R10, R12, R14, R15}
+  линтеры {trivy}  <->  требования {R02, R03, R09, R10, R12, R13, R14, R15}
+  линтеры {custom}  <->  требования {R02, R04, R06, R07, R08, R11, R12}
+  линтеры {checkov, trivy}  <->  требования {R03, R09, R10, R12, R14, R15}
+  линтеры {hadolint}  <->  требования {R01, R02, R03, R10, R13}
+  линтеры {hadolint, trivy}  <->  требования {R02, R03, R10, R13}
+  линтеры {checkov, custom}  <->  требования {R06, R07, R12}
+  линтеры {checkov, hadolint}  <->  требования {R01, R03, R10}
+  линтеры {checkov, hadolint, semgrep_std}  <->  требования {R01, R10}
+  линтеры {checkov, hadolint, trivy}  <->  требования {R03, R10}
+  линтеры {custom, trivy}  <->  требования {R02, R12}
+  линтеры {checkov, custom, trivy}  <->  требования {R12}
+  линтеры {checkov, hadolint, semgrep_std, trivy}  <->  требования {R10}
+  линтеры {custom, hadolint, trivy}  <->  требования {R02}
+  линтеры {checkov, custom, hadolint, semgrep_std, trivy}  <->  требования {∅}
+Понятий: 16. Диаграмма Хассе сохранена: results/fca_lattice.dot

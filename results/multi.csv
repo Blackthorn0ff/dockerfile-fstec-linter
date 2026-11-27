@@ -1,0 +1,89 @@
+file,base,tool,rule,line,severity,message
+alt/multi_app.Dockerfile,alt,hadolint,DL3006,1,warning,Always tag the version of an image explicitly
+alt/multi_app.Dockerfile,alt,hadolint,DL3015,3,info,Avoid additional packages by specifying `--no-install-recommends`
+alt/multi_app.Dockerfile,alt,hadolint,DL3008,3,warning,Pin versions in apt get install. Instead of `apt-get install <package>` use `apt-get install <package>=<version>`
+alt/multi_app.Dockerfile,alt,hadolint,DL3009,3,info,Delete the apt lists (/var/lib/apt/lists) after installing something
+alt/multi_app.Dockerfile,alt,hadolint,DL3064,4,warning,Potentially sensitive data should not be used in the `ARG` or `ENV` commands
+alt/multi_app.Dockerfile,alt,hadolint,DL3002,6,warning,Last USER should not be root
+alt/multi_app.Dockerfile,alt,hadolint,DL3066,6,info,Non-numeric user-id may not be resolvable by host system
+alt/multi_build.Dockerfile,alt,hadolint,DL3006,1,warning,Always tag the version of an image explicitly
+alt/multi_build.Dockerfile,alt,hadolint,DL4006,3,warning,"Set the SHELL option -o pipefail before RUN with a pipe in it. If you are using /bin/sh in an alpine image or if your shell is symlinked to busybox then consider explicitly setting your SHELL to /bin/ash, or disable this check"
+alt/multi_build.Dockerfile,alt,hadolint,DL3064,4,warning,Potentially sensitive data should not be used in the `ARG` or `ENV` commands
+alt/multi_build.Dockerfile,alt,hadolint,DL3002,5,warning,Last USER should not be root
+alt/multi_build.Dockerfile,alt,hadolint,DL3066,5,info,Non-numeric user-id may not be resolvable by host system
+debian/multi_ci.Dockerfile,debian,hadolint,DL3007,1,warning,Using latest is prone to errors if the image will ever update. Pin the version explicitly to a release tag
+debian/multi_ci.Dockerfile,debian,hadolint,DL3064,3,warning,Potentially sensitive data should not be used in the `ARG` or `ENV` commands
+debian/multi_ci.Dockerfile,debian,hadolint,DL3047,4,info,Avoid use of wget without progress bar. Use `wget --progress=dot:giga <url>`. Or consider using `-q` or `-nv` (shorthands for `--quiet` or `--no-verbose`).
+debian/multi_ci.Dockerfile,debian,hadolint,DL3008,6,warning,Pin versions in apt get install. Instead of `apt-get install <package>` use `apt-get install <package>=<version>`
+debian/multi_ci.Dockerfile,debian,hadolint,DL3015,6,info,Avoid additional packages by specifying `--no-install-recommends`
+debian/multi_ci.Dockerfile,debian,hadolint,DL3009,6,info,Delete the apt lists (/var/lib/apt/lists) after installing something
+debian/multi_web.Dockerfile,debian,hadolint,DL3007,1,warning,Using latest is prone to errors if the image will ever update. Pin the version explicitly to a release tag
+debian/multi_web.Dockerfile,debian,hadolint,DL3064,2,warning,Potentially sensitive data should not be used in the `ARG` or `ENV` commands
+debian/multi_web.Dockerfile,debian,hadolint,DL3008,3,warning,Pin versions in apt get install. Instead of `apt-get install <package>` use `apt-get install <package>=<version>`
+debian/multi_web.Dockerfile,debian,hadolint,DL3004,3,error,Do not use sudo as it leads to unpredictable behavior. Use a tool like gosu to enforce root
+debian/multi_web.Dockerfile,debian,hadolint,DL3015,3,info,Avoid additional packages by specifying `--no-install-recommends`
+debian/multi_web.Dockerfile,debian,hadolint,DL4006,4,warning,"Set the SHELL option -o pipefail before RUN with a pipe in it. If you are using /bin/sh in an alpine image or if your shell is symlinked to busybox then consider explicitly setting your SHELL to /bin/ash, or disable this check"
+alt/multi_app.Dockerfile,alt,checkov,CKV_DOCKER_7,1,,Ensure the base image uses a non latest version tag
+alt/multi_app.Dockerfile,alt,checkov,CKV_DOCKER_4,5,,Ensure that COPY is used instead of ADD in Dockerfiles
+alt/multi_app.Dockerfile,alt,checkov,CKV_DOCKER_8,6,,Ensure the last USER is not root
+alt/multi_app.Dockerfile,alt,checkov,CKV_DOCKER_2,1,,Ensure that HEALTHCHECK instructions have been added to container images
+debian/multi_web.Dockerfile,debian,checkov,CKV_DOCKER_7,1,,Ensure the base image uses a non latest version tag
+debian/multi_web.Dockerfile,debian,checkov,CKV_DOCKER_1,6,,Ensure port 22 is not exposed
+debian/multi_web.Dockerfile,debian,checkov,CKV_DOCKER_2,1,,Ensure that HEALTHCHECK instructions have been added to container images
+debian/multi_web.Dockerfile,debian,checkov,CKV_DOCKER_3,1,,Ensure that a user for the container has been created
+alt/multi_build.Dockerfile,alt,checkov,CKV_DOCKER_7,1,,Ensure the base image uses a non latest version tag
+alt/multi_build.Dockerfile,alt,checkov,CKV_DOCKER_8,5,,Ensure the last USER is not root
+alt/multi_build.Dockerfile,alt,checkov,CKV_DOCKER_2,1,,Ensure that HEALTHCHECK instructions have been added to container images
+debian/multi_ci.Dockerfile,debian,checkov,CKV_DOCKER_7,1,,Ensure the base image uses a non latest version tag
+debian/multi_ci.Dockerfile,debian,checkov,CKV_DOCKER_2,1,,Ensure that HEALTHCHECK instructions have been added to container images
+debian/multi_ci.Dockerfile,debian,checkov,CKV_DOCKER_3,1,,Ensure that a user for the container has been created
+debian/multi_web.Dockerfile,debian,checkov,CKV2_DOCKER_1,3,,Ensure that sudo isn't used
+alt/multi_app.Dockerfile,alt,checkov,CKV2_DOCKER_8,3,,Ensure that packages with untrusted or missing signatures are not used by apt-get via the '--allow-unauthenticated' option
+debian/multi_ci.Dockerfile,debian,checkov,CKV2_DOCKER_3,4,,Ensure that certificate validation isn't disabled with wget
+debian/multi_web.Dockerfile,debian,checkov,CKV2_DOCKER_2,4,,Ensure that certificate validation isn't disabled with curl
+alt/multi_build.Dockerfile,alt,checkov,CKV2_DOCKER_2,3,,Ensure that certificate validation isn't disabled with curl
+alt/multi_app.Dockerfile,alt,trivy,DS-0001,1,MEDIUM,':latest' tag used
+alt/multi_app.Dockerfile,alt,trivy,DS-0002,6,HIGH,Image user should not be 'root'
+alt/multi_app.Dockerfile,alt,trivy,DS-0026,,LOW,No HEALTHCHECK defined
+alt/multi_app.Dockerfile,alt,trivy,DS-0029,3,HIGH,'apt-get' missing '--no-install-recommends'
+alt/multi_app.Dockerfile,alt,trivy,DS-0031,4,CRITICAL,Secrets passed via `build-args` or envs or copied secret files
+alt/multi_build.Dockerfile,alt,trivy,DS-0001,1,MEDIUM,':latest' tag used
+alt/multi_build.Dockerfile,alt,trivy,DS-0002,5,HIGH,Image user should not be 'root'
+alt/multi_build.Dockerfile,alt,trivy,DS-0026,,LOW,No HEALTHCHECK defined
+alt/multi_build.Dockerfile,alt,trivy,DS-0031,4,CRITICAL,Secrets passed via `build-args` or envs or copied secret files
+debian/multi_ci.Dockerfile,debian,trivy,DS-0001,1,MEDIUM,':latest' tag used
+debian/multi_ci.Dockerfile,debian,trivy,DS-0002,,HIGH,Image user should not be 'root'
+debian/multi_ci.Dockerfile,debian,trivy,DS-0026,,LOW,No HEALTHCHECK defined
+debian/multi_ci.Dockerfile,debian,trivy,DS-0029,6,HIGH,'apt-get' missing '--no-install-recommends'
+debian/multi_ci.Dockerfile,debian,trivy,DS-0031,3,CRITICAL,Secrets passed via `build-args` or envs or copied secret files
+debian/multi_web.Dockerfile,debian,trivy,DS-0001,1,MEDIUM,':latest' tag used
+debian/multi_web.Dockerfile,debian,trivy,DS-0002,,HIGH,Image user should not be 'root'
+debian/multi_web.Dockerfile,debian,trivy,DS-0004,6,MEDIUM,Port 22 exposed
+debian/multi_web.Dockerfile,debian,trivy,DS-0010,3,CRITICAL,RUN using 'sudo'
+debian/multi_web.Dockerfile,debian,trivy,DS-0026,,LOW,No HEALTHCHECK defined
+debian/multi_web.Dockerfile,debian,trivy,DS-0029,3,HIGH,'apt-get' missing '--no-install-recommends'
+debian/multi_web.Dockerfile,debian,trivy,DS-0031,2,CRITICAL,Secrets passed via `build-args` or envs or copied secret files
+alt/multi_app.Dockerfile,alt,semgrep_std,last-user-is-root,6,ERROR,The last user in the container is 'root'. This is a security hazard because if an attacker gains control of the container they will have root access. Switch back to another user after running commands as 'root'.
+alt/multi_build.Dockerfile,alt,semgrep_std,last-user-is-root,5,ERROR,The last user in the container is 'root'. This is a security hazard because if an attacker gains control of the container they will have root access. Switch back to another user after running commands as 'root'.
+debian/multi_web.Dockerfile,debian,semgrep_std,no-sudo-in-dockerfile,3,WARNING,Avoid using sudo in Dockerfiles. Running processes as a non-root user can help  reduce the potential impact of configuration errors and security vulnerabilities.
+debian/multi_web.Dockerfile,debian,semgrep_std,missing-user,7,ERROR,"By not specifying a USER, a program in the container may run as 'root'. This is a security hazard. If an attacker can control a process running as root, they may have control over the container. Ensure that the last USER in a Dockerfile is a USER other than 'root'."
+alt/multi_app.Dockerfile,alt,semgrep_custom,ru-from-without-digest,1,INFO,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа
+alt/multi_app.Dockerfile,alt,semgrep_custom,alt-repo-without-key,2,ERROR,ALT Linux: строка репозитория apt-rpm без ключа проверки подписи в квадратных скобках (rpm <url> ... вместо rpm [p10] <url> ...)
+alt/multi_app.Dockerfile,alt,semgrep_custom,ru-secret-in-env-arg,4,ERROR,Секрет в инструкции ENV/ARG попадает в метаданные образа
+alt/multi_build.Dockerfile,alt,semgrep_custom,ru-from-without-digest,1,INFO,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа
+alt/multi_build.Dockerfile,alt,semgrep_custom,rpm-family-nogpgcheck,2,ERROR,"RPM-системы (RED OS, ALT): отключена проверка подписи пакетов"
+alt/multi_build.Dockerfile,alt,semgrep_custom,ru-tls-verify-disabled,3,ERROR,Отключена проверка TLS-сертификатов при загрузке
+alt/multi_build.Dockerfile,alt,semgrep_custom,ru-curl-pipe-shell,3,ERROR,"Скрипт из сети выполняется без проверки целостности (curl|sh, wget|sh)"
+alt/multi_build.Dockerfile,alt,semgrep_custom,ru-secret-in-env-arg,4,ERROR,Секрет в инструкции ENV/ARG попадает в метаданные образа
+debian/multi_ci.Dockerfile,debian,semgrep_custom,ru-from-without-digest,1,INFO,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа
+debian/multi_ci.Dockerfile,debian,semgrep_custom,ru-copy-secret-file,2,ERROR,"В образ копируется файл с секретом (ключ, .env, учётные данные) — он останется в слое"
+debian/multi_ci.Dockerfile,debian,semgrep_custom,ru-secret-in-env-arg,3,ERROR,Секрет в инструкции ENV/ARG попадает в метаданные образа
+debian/multi_ci.Dockerfile,debian,semgrep_custom,ru-tls-verify-disabled,4,ERROR,Отключена проверка TLS-сертификатов при загрузке
+debian/multi_ci.Dockerfile,debian,semgrep_custom,ru-chmod-777,5,WARNING,Избыточные права доступа к файлам (777 / a+rwx)
+debian/multi_ci.Dockerfile,debian,semgrep_custom,ru-ssh-in-image,6,WARNING,В образе открыт или установлен SSH (EXPOSE 22 / openssh-server)
+debian/multi_web.Dockerfile,debian,semgrep_custom,ru-from-without-digest,1,INFO,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа
+debian/multi_web.Dockerfile,debian,semgrep_custom,ru-secret-in-env-arg,2,ERROR,Секрет в инструкции ENV/ARG попадает в метаданные образа
+debian/multi_web.Dockerfile,debian,semgrep_custom,ru-tls-verify-disabled,4,ERROR,Отключена проверка TLS-сертификатов при загрузке
+debian/multi_web.Dockerfile,debian,semgrep_custom,ru-curl-pipe-shell,4,ERROR,"Скрипт из сети выполняется без проверки целостности (curl|sh, wget|sh)"
+debian/multi_web.Dockerfile,debian,semgrep_custom,ru-chmod-777,5,WARNING,Избыточные права доступа к файлам (777 / a+rwx)
+debian/multi_web.Dockerfile,debian,semgrep_custom,ru-ssh-in-image,6,WARNING,В образе открыт или установлен SSH (EXPOSE 22 / openssh-server)

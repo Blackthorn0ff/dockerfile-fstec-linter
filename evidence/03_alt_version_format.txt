@@ -1,0 +1,6 @@
+curl:
+  Installed: (none)
+  Candidate: 8.12.0-alt3:p10+434157.200.2.1@1790864007
+  Version Table:
+     8.12.0-alt3:p10+434157.200.2.1@1790864007 0
+        500 http://ftp.altlinux.org p10/branch/aarch64/classic pkglist

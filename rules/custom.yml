@@ -1,0 +1,84 @@
+# Специализированные правила Semgrep для статического анализа безопасности Dockerfile
+# с учётом отечественных базовых ОС (ALT Linux / apt-rpm, Astra Linux, РЕД ОС)
+# и модели требований безопасности ФСТЭК России (R01–R16).
+#
+# Запуск:
+#   semgrep --config rules/custom.yml --metrics=off <путь_к_Dockerfile_или_каталогу>
+
+rules:
+  - id: ru-curl-pipe-shell
+    languages: [dockerfile]
+    severity: ERROR
+    message: "Скрипт из сети выполняется без проверки целостности (curl|sh, wget|sh)"
+    metadata: {req: R08, cls: CURL_SH}
+    pattern-regex: '(curl|wget)\b[^\n|]*\|\s*(sudo\s+)?(ba|z|da)?sh\b'
+
+  - id: ru-chmod-777
+    languages: [dockerfile]
+    severity: WARNING
+    message: "Избыточные права доступа к файлам (777 / a+rwx)"
+    metadata: {req: R11, cls: CHMOD777}
+    pattern-regex: 'chmod\s+(-[A-Za-z]+\s+)*(0?777|a\+rwx|ugo\+rwx)\b'
+
+  - id: ru-apt-repo-trusted
+    languages: [dockerfile]
+    severity: ERROR
+    message: "Репозиторий Debian/Astra подключён без проверки подписи ([trusted=yes] / allow-insecure)"
+    metadata: {req: R06, cls: UNSIGNED_REPO}
+    pattern-regex: '\[\s*[^\]]*trusted\s*=\s*yes[^\]]*\]|--allow-insecure-repositories|AllowUnauthenticated\s*"?\s*(true|1)'
+
+  - id: alt-repo-without-key
+    languages: [dockerfile]
+    severity: ERROR
+    message: "ALT Linux: строка репозитория apt-rpm без ключа проверки подписи в квадратных скобках (rpm <url> ... вместо rpm [p10] <url> ...)"
+    metadata: {req: R06, cls: UNSIGNED_REPO, distro: "ALT Linux (apt-rpm)"}
+    patterns:
+      - pattern-inside: |
+          FROM $IMG
+          ...
+      - metavariable-regex:
+          metavariable: $IMG
+          regex: '(?i)^(.*/)?(alt(:.*)?|.*altlinux.*)$'
+      - pattern-regex: '(^|[\s"''])rpm\s+(https?|ftp|file):'
+
+  - id: rpm-family-nogpgcheck
+    languages: [dockerfile]
+    severity: ERROR
+    message: "RPM-системы (РЕД ОС, ALT Linux): отключена проверка подписи пакетов"
+    metadata: {req: R06, cls: UNSIGNED_REPO}
+    pattern-regex: '--nogpgcheck|gpgcheck\s*=\s*0|--nosignature|--nodigest'
+
+  - id: ru-tls-verify-disabled
+    languages: [dockerfile]
+    severity: ERROR
+    message: "Отключена проверка TLS-сертификатов при загрузке"
+    metadata: {req: R07, cls: TLS_OFF}
+    pattern-regex: '\bcurl\b[^\n]*\s(-k|--insecure)\b|\bwget\b[^\n]*--no-check-certificate|--trusted-host|sslVerify\s+false|GIT_SSL_NO_VERIFY|NODE_TLS_REJECT_UNAUTHORIZED\s*=?\s*0'
+
+  - id: ru-secret-in-env-arg
+    languages: [dockerfile]
+    severity: ERROR
+    message: "Секрет в инструкции ENV/ARG попадает в метаданные образа"
+    metadata: {req: R02, cls: SECRET_ENV}
+    pattern-regex: '(?mi)^\s*(ENV|ARG)\s+\w*(PASS(WORD|WD)?|SECRET|TOKEN|API_?KEY|PRIVATE_?KEY|CREDENTIALS?)\w*(\s*=\s*|\s+)\S+'
+
+  - id: ru-copy-secret-file
+    languages: [dockerfile]
+    severity: ERROR
+    message: "В образ копируется файл с секретом (ключ, .env, учётные данные) — он сохранится в слое"
+    metadata: {req: R02, cls: SECRET_COPY}
+    pattern-regex: '(?mi)^\s*(COPY|ADD)\s+[^\n]*(id_rsa|id_ed25519|id_ecdsa|\.pem\b|\.key\b|\.env\b|\.npmrc|\.pypirc|\.netrc|credentials)'
+
+  - id: ru-from-without-digest
+    languages: [dockerfile]
+    severity: INFO
+    message: "Базовый образ не закреплён по дайджесту (@sha256:...) — нет криптографического контроля целостности базового образа"
+    metadata: {req: R04, cls: NO_DIGEST}
+    pattern-regex: '(?mi)^\s*FROM\s+(--platform=\S+\s+)?(?!scratch\b)(?![^\s]*@sha256:)[^\s$]+'
+
+  - id: ru-ssh-in-image
+    languages: [dockerfile]
+    severity: WARNING
+    message: "В образе открыт порт 22 или установлен демон SSH (EXPOSE 22 / openssh-server)"
+    metadata: {req: R12, cls: SSH}
+    pattern-regex: '(?mi)^\s*EXPOSE\s+[^\n]*\b22\b|openssh-server'

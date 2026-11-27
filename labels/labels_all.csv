@@ -1,0 +1,965 @@
+id,file,base,tool,rule,line,message,verdict,comment
+684,debian/007_nipe.Dockerfile,debian,trivy,DS-0002,,Image user should not be 'root',TP,root (R01)
+736,debian/026_imggen.Dockerfile,debian,trivy,DS-0026,,No HEALTHCHECK defined,TP,нет HEALTHCHECK (R14)
+929,debian/022_musescore4_jack_docker.Dockerfile,debian,semgrep_custom,ru-chmod-777,95,Избыточные права доступа к файлам (777 / a+rwx),TP,chmod 777 (R11)
+839,alt/014_alt_buildovich.Dockerfile,alt,semgrep_custom,ru-from-without-digest,1,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа,SKIP,R04 информационное срабатывает на всех вне основной оценки
+50,alt/014_alt_buildovich.Dockerfile,alt,hadolint,DL3001,17,"For some bash commands it makes no sense running them in a Docker container like `ssh`, `vim`, `shutdown`, `service`, `ps`, `free`, `top`, `kill`, `mount`, `ifconfig`",SKIP,команды ssh/vim в контейнере (эксплуатационное)
+550,debian/024_wasmstore.Dockerfile,debian,checkov,CKV2_DOCKER_1,13,Ensure that sudo isn't used,TP,sudo (R10)
+741,debian/029_idsvr_docker_11_5_2_debian_slim.Dockerfile,debian,trivy,DS-0026,,No HEALTHCHECK defined,TP,нет HEALTHCHECK (R14)
+5,alt/002_daas_utils_daas_project_templates.Dockerfile,alt,hadolint,DL1000,13,"unexpected '{'
+expecting '#', '\', ADD, ARG, CMD, COPY, ENTRYPOINT, ENV, EXPOSE, FROM, HEALTHCHECK, LABEL, MAINTAINER, ONBUILD, RUN, SHELL, STOPSIGNAL, USER, VOLUME, WORKDIR, a pragma, at least one space, or end of input",SKIP,ошибка парсинга шаблона (не Dockerfile-дефект)
+846,alt/020_testgres.Dockerfile,alt,semgrep_custom,ru-ssh-in-image,11,В образе открыт или установлен SSH (EXPOSE 22 / openssh-server),TP,SSH в образе (R12)
+571,alt/010_quakelive_local_ratings_tests.Dockerfile,alt,trivy,DS-0029,14,'apt-get' missing '--no-install-recommends',FP,--no-install-recommends неприменим на apt-rpm (листинг 2)
+830,alt/006_flexemu_docker_cmake_altlinux.Dockerfile,alt,semgrep_custom,ru-from-without-digest,2,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа,SKIP,R04 информационное срабатывает на всех вне основной оценки
+232,debian/015_openrowingmonitor_esp32s3_zephyros.Dockerfile,debian,hadolint,DL3064,20,Potentially sensitive data should not be used in the `ARG` or `ENV` commands,TP,секрет в ENV/ARG (R02)
+60,alt/016_docker_openuds_openuds_tunnel.Dockerfile,alt,hadolint,DL3007,1,Using latest is prone to errors if the image will ever update. Pin the version explicitly to a release tag,TP,тег latest (R03)
+745,debian/031_arma3server.Dockerfile,debian,trivy,DS-0002,,Image user should not be 'root',TP,root (R01)
+901,debian/010_gtfsort.Dockerfile,debian,semgrep_custom,ru-from-without-digest,24,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа,SKIP,R04 информационное срабатывает на всех вне основной оценки
+169,alt/033_runawfe_free_installer_docker.Dockerfile,alt,hadolint,DL3015,3,Avoid additional packages by specifying `--no-install-recommends`,FP,флаг --no-install-recommends не поддерживается (листинг 2)
+869,alt/031_testgres_os_ops.Dockerfile,alt,semgrep_custom,ru-ssh-in-image,34,В образе открыт или установлен SSH (EXPOSE 22 / openssh-server),TP,SSH в образе (R12)
+361,debian/035_docker_debian_repository.Dockerfile,debian,hadolint,DL3059,32,Multiple consecutive `RUN` instructions. Consider consolidation.,SKIP,стиль (объединение RUN) вне требований
+413,alt/027_virtualization_images_virt_handler_debug_dlv_dockerfile.Dockerfile,alt,checkov,CKV_DOCKER_3,1,Ensure that a user for the container has been created,TP,нет USER (R01)
+359,debian/035_docker_debian_repository.Dockerfile,debian,hadolint,DL3059,27,Multiple consecutive `RUN` instructions. Consider consolidation.,SKIP,стиль (объединение RUN) вне требований
+802,debian/010_gtfsort.Dockerfile,debian,semgrep_std,missing-user,37,"By not specifying a USER, a program in the container may run as 'root'. This is a security hazard. If an attacker can control a process running as root, they may have control over the container. Ensure that the last USER in a Dockerfile is a USER other than 'root'.",TP,нет USER (R01)
+144,alt/027_virtualization_images_virt_handler_debug_dlv_dockerfile.Dockerfile,alt,hadolint,DL3008,16,Pin versions in apt get install. Instead of `apt-get install <package>` use `apt-get install <package>=<version>`,FP,apt-rpm: иной формат версии (листинг 3)
+456,alt/004_daas_utils_daas_project_templates.Dockerfile,alt,checkov,CKV_DOCKER_2,1,Ensure that HEALTHCHECK instructions have been added to container images,TP,нет HEALTHCHECK (R14)
+863,alt/029_runawfe_free_installer_docker.Dockerfile,alt,semgrep_custom,ru-from-without-digest,1,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа,SKIP,R04 информационное срабатывает на всех вне основной оценки
+718,debian/020_odict.Dockerfile,debian,trivy,DS-0002,,Image user should not be 'root',TP,root (R01)
+657,alt/033_runawfe_free_installer_docker.Dockerfile,alt,trivy,DS-0029,3,'apt-get' missing '--no-install-recommends',FP,--no-install-recommends неприменим на apt-rpm (листинг 2)
+637,alt/027_virtualization_images_virt_handler_debug_dlv_dockerfile.Dockerfile,alt,trivy,DS-0002,,Image user should not be 'root',TP,root (R01)
+833,alt/008_daas_utils_daas_project_templates.Dockerfile,alt,semgrep_custom,ru-from-without-digest,2,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа,SKIP,R04 информационное срабатывает на всех вне основной оценки
+936,debian/025_pd_agent.Dockerfile,debian,semgrep_custom,ru-from-without-digest,25,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа,SKIP,R04 информационное срабатывает на всех вне основной оценки
+815,debian/024_wasmstore.Dockerfile,debian,semgrep_std,no-sudo-in-dockerfile,12,Avoid using sudo in Dockerfiles. Running processes as a non-root user can help  reduce the potential impact of configuration errors and security vulnerabilities.,TP,sudo (R10)
+453,alt/007_daas_utils_daas_project_templates.Dockerfile,alt,checkov,CKV_DOCKER_2,1,Ensure that HEALTHCHECK instructions have been added to container images,TP,нет HEALTHCHECK (R14)
+801,debian/010_gtfsort.Dockerfile,debian,semgrep_std,missing-user-entrypoint,36,"By not specifying a USER, a program in the container may run as 'root'. This is a security hazard. If an attacker can control a process running as root, they may have control over the container. Ensure that the last USER in a Dockerfile is a USER other than 'root'.",TP,нет USER перед ENTRYPOINT (R01)
+631,alt/025_technostrelka_pobeda_backend_gateway_service.Dockerfile,alt,trivy,DS-0029,8,'apt-get' missing '--no-install-recommends',FP,--no-install-recommends неприменим на apt-rpm (листинг 2)
+803,debian/014_lua_ci.Dockerfile,debian,semgrep_std,missing-user-entrypoint,161,"By not specifying a USER, a program in the container may run as 'root'. This is a security hazard. If an attacker can control a process running as root, they may have control over the container. Ensure that the last USER in a Dockerfile is a USER other than 'root'.",TP,нет USER перед ENTRYPOINT (R01)
+710,debian/017_askgod.Dockerfile,debian,trivy,DS-0029,5,'apt-get' missing '--no-install-recommends',TP,--no-install-recommends применимо (R13)
+504,debian/020_odict.Dockerfile,debian,checkov,CKV_DOCKER_7,16,Ensure the base image uses a non latest version tag,TP,latest/без тега (R03)
+591,alt/016_docker_openuds_openuds_tunnel.Dockerfile,alt,trivy,DS-0029,7,'apt-get' missing '--no-install-recommends',FP,--no-install-recommends неприменим на apt-rpm (листинг 2)
+242,debian/016_docker_repair_binacle_data_sources_318269097_dockerfile.Dockerfile,debian,hadolint,DL3015,5,Avoid additional packages by specifying `--no-install-recommends`,TP,--no-install-recommends применимо (R13)
+566,alt/009_cmake_template_docker_alt_dockerfile.Dockerfile,alt,trivy,DS-0002,,Image user should not be 'root',TP,root (R01)
+74,alt/018_bulkconftool.Dockerfile,alt,hadolint,DL3015,9,Avoid additional packages by specifying `--no-install-recommends`,FP,флаг --no-install-recommends не поддерживается (листинг 2)
+263,debian/019_mosquitto_go_auth_oauth2.Dockerfile,debian,hadolint,DL3003,18,Use WORKDIR to switch to a directory,SKIP,WORKDIR вместо cd (стиль)
+295,debian/024_wasmstore.Dockerfile,debian,hadolint,DL3025,33,Use arguments JSON notation for CMD and ENTRYPOINT arguments,SKIP,JSON-форма CMD/ENTRYPOINT (стиль)
+794,debian/002_espy.Dockerfile,debian,semgrep_std,missing-user-entrypoint,28,"By not specifying a USER, a program in the container may run as 'root'. This is a security hazard. If an attacker can control a process running as root, they may have control over the container. Ensure that the last USER in a Dockerfile is a USER other than 'root'.",TP,нет USER перед ENTRYPOINT (R01)
+8,alt/003_dev_playbooks_alt_wrk_molecule_default.Dockerfile,alt,hadolint,DL3015,4,Avoid additional packages by specifying `--no-install-recommends`,FP,флаг --no-install-recommends не поддерживается (листинг 2)
+889,debian/003_denondj_eaas_server.Dockerfile,debian,semgrep_custom,ru-from-without-digest,5,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа,SKIP,R04 информационное срабатывает на всех вне основной оценки
+200,alt/036_ldview_qt_docker.Dockerfile,alt,hadolint,DL3007,1,Using latest is prone to errors if the image will ever update. Pin the version explicitly to a release tag,TP,тег latest (R03)
+312,debian/028_kids_prep.Dockerfile,debian,hadolint,DL3059,32,Multiple consecutive `RUN` instructions. Consider consolidation.,SKIP,стиль (объединение RUN) вне требований
+270,debian/019_mosquitto_go_auth_oauth2.Dockerfile,debian,hadolint,DL3027,66,"Do not use apt as it is meant to be an end-user tool, use apt-get or apt-cache instead",SKIP,apt вместо apt-get (стиль)
+208,debian/004_sandopolis.Dockerfile,debian,hadolint,DL3008,10,Pin versions in apt get install. Instead of `apt-get install <package>` use `apt-get install <package>=<version>`,TP,закрепление версии применимо (R13)
+496,debian/032_docker_repair_binacle_data_sources_252766867_dockerfile.Dockerfile,debian,checkov,CKV_DOCKER_3,1,Ensure that a user for the container has been created,TP,нет USER (R01)
+650,alt/031_testgres_os_ops.Dockerfile,alt,trivy,DS-0029,25,'apt-get' missing '--no-install-recommends',FP,--no-install-recommends неприменим на apt-rpm (листинг 2)
+949,debian/034_aligned_layer_docker_foundry_dockerfile.Dockerfile,debian,semgrep_custom,ru-curl-pipe-shell,10,"Скрипт из сети выполняется без проверки целостности (curl|sh, wget|sh)",TP,curl|sh (R08)
+96,alt/020_testgres.Dockerfile,alt,hadolint,DL3009,27,Delete the apt lists (/var/lib/apt/lists) after installing something,TP,удалить apt lists применимо (листинг 5)
+870,alt/032_runawfe_free_installer_docker.Dockerfile,alt,semgrep_custom,ru-from-without-digest,1,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа,SKIP,R04 информационное срабатывает на всех вне основной оценки
+255,debian/018_openmrs_contrib_omop_etl_core.Dockerfile,debian,hadolint,DL3013,20,Pin versions in pip. Instead of `pip install <package>` use `pip install <package>==<version>` or `pip install --requirement <requirements file>`,TP,закрепление версий pip (R13/целостность)
+207,debian/003_denondj_eaas_server.Dockerfile,debian,hadolint,DL3008,13,Pin versions in apt get install. Instead of `apt-get install <package>` use `apt-get install <package>=<version>`,TP,закрепление версии применимо (R13)
+688,debian/009_base16_builder_go.Dockerfile,debian,trivy,DS-0026,,No HEALTHCHECK defined,TP,нет HEALTHCHECK (R14)
+369,debian/035_docker_debian_repository.Dockerfile,debian,hadolint,DL3020,48,Use COPY instead of ADD for files and folders,TP,ADD вместо COPY (R09)
+782,alt/020_testgres.Dockerfile,alt,semgrep_std,missing-user-entrypoint,113,"By not specifying a USER, a program in the container may run as 'root'. This is a security hazard. If an attacker can control a process running as root, they may have control over the container. Ensure that the last USER in a Dockerfile is a USER other than 'root'.",TP,нет USER перед ENTRYPOINT (R01)
+768,debian/035_docker_debian_repository.Dockerfile,debian,trivy,DS-0005,48,ADD instead of COPY,TP,ADD вместо COPY (R09)
+422,alt/020_testgres.Dockerfile,alt,checkov,CKV_DOCKER_3,1,Ensure that a user for the container has been created,TP,нет USER (R01)
+101,alt/020_testgres.Dockerfile,alt,hadolint,DL3006,62,Always tag the version of an image explicitly,TP,образ без тега (R03)
+367,debian/035_docker_debian_repository.Dockerfile,debian,hadolint,DL3020,42,Use COPY instead of ADD for files and folders,TP,ADD вместо COPY (R09)
+267,debian/019_mosquitto_go_auth_oauth2.Dockerfile,debian,hadolint,DL3059,46,Multiple consecutive `RUN` instructions. Consider consolidation.,SKIP,стиль (объединение RUN) вне требований
+148,alt/027_virtualization_images_virt_handler_debug_dlv_dockerfile.Dockerfile,alt,hadolint,DL3059,58,Multiple consecutive `RUN` instructions. Consider consolidation.,SKIP,стиль (объединение RUN) вне требований
+258,debian/018_openmrs_contrib_omop_etl_core.Dockerfile,debian,hadolint,DL3042,21,Avoid use of cache directory with pip. Use `pip install --no-cache-dir <package>`,TP,кэш pip не очищен (R13)
+773,alt/005_flexberry.Dockerfile,alt,semgrep_std,missing-user,14,"By not specifying a USER, a program in the container may run as 'root'. This is a security hazard. If an attacker can control a process running as root, they may have control over the container. Ensure that the last USER in a Dockerfile is a USER other than 'root'.",TP,нет USER (R01)
+612,alt/020_testgres.Dockerfile,alt,trivy,DS-0029,64,'apt-get' missing '--no-install-recommends',FP,--no-install-recommends неприменим на apt-rpm (листинг 2)
+573,alt/011_smas.Dockerfile,alt,trivy,DS-0002,,Image user should not be 'root',TP,root (R01)
+14,alt/005_flexberry.Dockerfile,alt,hadolint,DL3008,7,Pin versions in apt get install. Instead of `apt-get install <package>` use `apt-get install <package>=<version>`,FP,apt-rpm: иной формат версии (листинг 3)
+677,debian/003_denondj_eaas_server.Dockerfile,debian,trivy,DS-0002,,Image user should not be 'root',TP,root (R01)
+296,debian/025_pd_agent.Dockerfile,debian,hadolint,DL3008,3,Pin versions in apt get install. Instead of `apt-get install <package>` use `apt-get install <package>=<version>`,TP,закрепление версии применимо (R13)
+332,debian/032_docker_repair_binacle_data_sources_252766867_dockerfile.Dockerfile,debian,hadolint,DL3059,26,Multiple consecutive `RUN` instructions. Consider consolidation.,SKIP,стиль (объединение RUN) вне требований
+576,alt/011_smas.Dockerfile,alt,trivy,DS-0026,,No HEALTHCHECK defined,TP,нет HEALTHCHECK (R14)
+835,alt/010_quakelive_local_ratings_tests.Dockerfile,alt,semgrep_custom,ru-from-without-digest,1,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа,SKIP,R04 информационное срабатывает на всех вне основной оценки
+636,alt/026_python_altinstall_alt1.Dockerfile,alt,trivy,DS-0026,,No HEALTHCHECK defined,TP,нет HEALTHCHECK (R14)
+535,debian/007_nipe.Dockerfile,debian,checkov,CKV_DOCKER_2,1,Ensure that HEALTHCHECK instructions have been added to container images,TP,нет HEALTHCHECK (R14)
+544,debian/009_base16_builder_go.Dockerfile,debian,checkov,CKV_DOCKER_3,1,Ensure that a user for the container has been created,TP,нет USER (R01)
+737,debian/026_imggen.Dockerfile,debian,trivy,DS-0029,14,'apt-get' missing '--no-install-recommends',TP,--no-install-recommends применимо (R13)
+108,alt/021_unsafeopenssl_docker_alt_sisyphus.Dockerfile,alt,hadolint,DL3008,12,Pin versions in apt get install. Instead of `apt-get install <package>` use `apt-get install <package>=<version>`,FP,apt-rpm: иной формат версии (листинг 3)
+363,debian/035_docker_debian_repository.Dockerfile,debian,hadolint,DL4006,36,"Set the SHELL option -o pipefail before RUN with a pipe in it. If you are using /bin/sh in an alpine image or if your shell is symlinked to busybox then consider explicitly setting your SHELL to /bin/ash, or disable this check",SKIP,стиль (pipefail) вне требований
+916,debian/015_openrowingmonitor_esp32s3_zephyros.Dockerfile,debian,semgrep_custom,ru-ssh-in-image,69,В образе открыт или установлен SSH (EXPOSE 22 / openssh-server),TP,SSH в образе (R12)
+933,debian/024_wasmstore.Dockerfile,debian,semgrep_custom,ru-curl-pipe-shell,8,"Скрипт из сети выполняется без проверки целостности (curl|sh, wget|sh)",TP,curl|sh (R08)
+59,alt/015_salt_ci_containers_mirrors_altlinux_10_dockerfile.Dockerfile,alt,hadolint,DL3009,2,Delete the apt lists (/var/lib/apt/lists) after installing something,TP,удалить apt lists применимо (листинг 5)
+170,alt/034_management_errata.Dockerfile,alt,hadolint,DL3008,10,Pin versions in apt get install. Instead of `apt-get install <package>` use `apt-get install <package>=<version>`,FP,apt-rpm: иной формат версии (листинг 3)
+418,alt/015_salt_ci_containers_mirrors_altlinux_10_dockerfile.Dockerfile,alt,checkov,CKV_DOCKER_3,1,Ensure that a user for the container has been created,TP,нет USER (R01)
+899,debian/009_base16_builder_go.Dockerfile,debian,semgrep_custom,ru-from-without-digest,1,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа,SKIP,R04 информационное срабатывает на всех вне основной оценки
+392,alt/005_flexberry.Dockerfile,alt,checkov,CKV_DOCKER_2,1,Ensure that HEALTHCHECK instructions have been added to container images,TP,нет HEALTHCHECK (R14)
+57,alt/014_alt_buildovich.Dockerfile,alt,hadolint,DL3066,30,Non-numeric user-id may not be resolvable by host system,SKIP,стиль (числовой UID) вне требований
+849,alt/020_testgres.Dockerfile,alt,semgrep_custom,ru-from-without-digest,62,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа,SKIP,R04 информационное срабатывает на всех вне основной оценки
+719,debian/020_odict.Dockerfile,debian,trivy,DS-0026,,No HEALTHCHECK defined,TP,нет HEALTHCHECK (R14)
+434,alt/014_alt_buildovich.Dockerfile,alt,checkov,CKV_DOCKER_2,1,Ensure that HEALTHCHECK instructions have been added to container images,TP,нет HEALTHCHECK (R14)
+699,debian/015_openrowingmonitor_esp32s3_zephyros.Dockerfile,debian,trivy,DS-0013,111,'RUN cd ...' to change directory,SKIP,RUN cd вместо WORKDIR (стиль)
+360,debian/035_docker_debian_repository.Dockerfile,debian,hadolint,DL3020,28,Use COPY instead of ADD for files and folders,TP,ADD вместо COPY (R09)
+122,alt/023_flexberry.Dockerfile,alt,hadolint,DL3015,7,Avoid additional packages by specifying `--no-install-recommends`,FP,флаг --no-install-recommends не поддерживается (листинг 2)
+145,alt/027_virtualization_images_virt_handler_debug_dlv_dockerfile.Dockerfile,alt,hadolint,SC2174,32,"When used with -p, -m only applies to the deepest directory.",SKIP,ShellCheck mkdir -m (стиль)
+533,alt/017_docker_openuds_openuds_server.Dockerfile,alt,checkov,CKV_DOCKER_2,1,Ensure that HEALTHCHECK instructions have been added to container images,TP,нет HEALTHCHECK (R14)
+551,alt/006_flexemu_docker_cmake_altlinux.Dockerfile,alt,checkov,CKV2_DOCKER_1,6,Ensure that sudo isn't used,TP,sudo (R10)
+538,debian/016_docker_repair_binacle_data_sources_318269097_dockerfile.Dockerfile,debian,checkov,CKV_DOCKER_2,1,Ensure that HEALTHCHECK instructions have been added to container images,TP,нет HEALTHCHECK (R14)
+337,debian/033_vaquero.Dockerfile,debian,hadolint,DL3015,6,Avoid additional packages by specifying `--no-install-recommends`,TP,--no-install-recommends применимо (R13)
+386,alt/023_flexberry.Dockerfile,alt,checkov,CKV_DOCKER_2,1,Ensure that HEALTHCHECK instructions have been added to container images,TP,нет HEALTHCHECK (R14)
+712,debian/018_openmrs_contrib_omop_etl_core.Dockerfile,debian,trivy,DS-0026,,No HEALTHCHECK defined,TP,нет HEALTHCHECK (R14)
+812,debian/023_ows_hackathlon.Dockerfile,debian,semgrep_std,missing-user-entrypoint,22,"By not specifying a USER, a program in the container may run as 'root'. This is a security hazard. If an attacker can control a process running as root, they may have control over the container. Ensure that the last USER in a Dockerfile is a USER other than 'root'.",TP,нет USER перед ENTRYPOINT (R01)
+351,debian/035_docker_debian_repository.Dockerfile,debian,hadolint,DL3059,10,Multiple consecutive `RUN` instructions. Consider consolidation.,SKIP,стиль (объединение RUN) вне требований
+322,debian/032_docker_repair_binacle_data_sources_252766867_dockerfile.Dockerfile,debian,hadolint,DL3009,4,Delete the apt lists (/var/lib/apt/lists) after installing something,TP,удалить apt lists применимо (листинг 5)
+697,debian/015_openrowingmonitor_esp32s3_zephyros.Dockerfile,debian,trivy,DS-0002,,Image user should not be 'root',TP,root (R01)
+234,debian/015_openrowingmonitor_esp32s3_zephyros.Dockerfile,debian,hadolint,DL3009,48,Delete the apt lists (/var/lib/apt/lists) after installing something,TP,удалить apt lists применимо (листинг 5)
+708,debian/017_askgod.Dockerfile,debian,trivy,DS-0002,,Image user should not be 'root',TP,root (R01)
+198,alt/035_testgres.Dockerfile,alt,hadolint,DL3059,82,Multiple consecutive `RUN` instructions. Consider consolidation.,SKIP,стиль (объединение RUN) вне требований
+132,alt/025_technostrelka_pobeda_backend_gateway_service.Dockerfile,alt,hadolint,DL3059,11,Multiple consecutive `RUN` instructions. Consider consolidation.,SKIP,стиль (объединение RUN) вне требований
+764,debian/035_docker_debian_repository.Dockerfile,debian,trivy,DS-0005,43,ADD instead of COPY,TP,ADD вместо COPY (R09)
+855,alt/023_flexberry.Dockerfile,alt,semgrep_custom,ru-from-without-digest,1,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа,SKIP,R04 информационное срабатывает на всех вне основной оценки
+672,alt/036_ldview_qt_docker.Dockerfile,alt,trivy,DS-0026,,No HEALTHCHECK defined,TP,нет HEALTHCHECK (R14)
+893,debian/005_cnspec_content_validation_scans_fixtures_iac_variants_mondoo_dockerfile_security_mondoo_docker_security_no_sensitive_bind_mount_sources_fail_etc_source.Dockerfile,debian,semgrep_custom,ru-from-without-digest,2,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа,SKIP,R04 информационное срабатывает на всех вне основной оценки
+319,debian/031_arma3server.Dockerfile,debian,hadolint,DL3013,32,Pin versions in pip. Instead of `pip install <package>` use `pip install <package>==<version>` or `pip install --requirement <requirements file>`,TP,закрепление версий pip (R13/целостность)
+618,alt/021_unsafeopenssl_docker_alt_sisyphus.Dockerfile,alt,trivy,DS-0029,12,'apt-get' missing '--no-install-recommends',FP,--no-install-recommends неприменим на apt-rpm (листинг 2)
+310,debian/028_kids_prep.Dockerfile,debian,hadolint,DL3008,10,Pin versions in apt get install. Instead of `apt-get install <package>` use `apt-get install <package>=<version>`,TP,закрепление версии применимо (R13)
+908,debian/013_scrobblr.Dockerfile,debian,semgrep_custom,ru-from-without-digest,4,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа,SKIP,R04 информационное срабатывает на всех вне основной оценки
+503,alt/003_dev_playbooks_alt_wrk_molecule_default.Dockerfile,alt,checkov,CKV_DOCKER_3,1,Ensure that a user for the container has been created,TP,нет USER (R01)
+662,alt/034_management_errata.Dockerfile,alt,trivy,DS-0029,50,'apt-get' missing '--no-install-recommends',FP,--no-install-recommends неприменим на apt-rpm (листинг 2)
+670,alt/036_ldview_qt_docker.Dockerfile,alt,trivy,DS-0002,,Image user should not be 'root',TP,root (R01)
+35,alt/011_smas.Dockerfile,alt,hadolint,DL3015,2,Avoid additional packages by specifying `--no-install-recommends`,FP,флаг --no-install-recommends не поддерживается (листинг 2)
+227,debian/013_scrobblr.Dockerfile,debian,hadolint,DL3066,43,Non-numeric user-id may not be resolvable by host system,SKIP,стиль (числовой UID) вне требований
+402,alt/001_actions_alt_linux.Dockerfile,alt,checkov,CKV_DOCKER_2,1,Ensure that HEALTHCHECK instructions have been added to container images,TP,нет HEALTHCHECK (R14)
+483,debian/035_docker_debian_repository.Dockerfile,debian,checkov,CKV_DOCKER_4,41,Ensure that COPY is used instead of ADD in Dockerfiles,TP,ADD вместо COPY (R09)
+722,debian/022_musescore4_jack_docker.Dockerfile,debian,trivy,DS-0002,,Image user should not be 'root',TP,root (R01)
+526,alt/036_ldview_qt_docker.Dockerfile,alt,checkov,CKV_DOCKER_4,4,Ensure that COPY is used instead of ADD in Dockerfiles,TP,ADD вместо COPY (R09)
+539,alt/016_docker_openuds_openuds_tunnel.Dockerfile,alt,checkov,CKV_DOCKER_7,1,Ensure the base image uses a non latest version tag,TP,latest/без тега (R03)
+378,alt/024_parent_bundles_linux_altlinux.Dockerfile,alt,checkov,CKV_DOCKER_2,1,Ensure that HEALTHCHECK instructions have been added to container images,TP,нет HEALTHCHECK (R14)
+726,debian/023_ows_hackathlon.Dockerfile,debian,trivy,DS-0029,5,'apt-get' missing '--no-install-recommends',TP,--no-install-recommends применимо (R13)
+158,alt/031_testgres_os_ops.Dockerfile,alt,hadolint,DL3015,6,Avoid additional packages by specifying `--no-install-recommends`,FP,флаг --no-install-recommends не поддерживается (листинг 2)
+181,alt/034_management_errata.Dockerfile,alt,hadolint,DL3009,50,Delete the apt lists (/var/lib/apt/lists) after installing something,TP,удалить apt lists применимо (листинг 5)
+95,alt/020_testgres.Dockerfile,alt,hadolint,DL3015,27,Avoid additional packages by specifying `--no-install-recommends`,FP,флаг --no-install-recommends не поддерживается (листинг 2)
+286,debian/024_wasmstore.Dockerfile,debian,hadolint,DL3004,12,Do not use sudo as it leads to unpredictable behavior. Use a tool like gosu to enforce root,TP,sudo (R10)
+20,alt/007_daas_utils_daas_project_templates.Dockerfile,alt,hadolint,DL1000,12,"unexpected '{'
+expecting '#', '\', ADD, ARG, CMD, COPY, ENTRYPOINT, ENV, EXPOSE, FROM, HEALTHCHECK, LABEL, MAINTAINER, ONBUILD, RUN, SHELL, STOPSIGNAL, USER, VOLUME, WORKDIR, a pragma, at least one space, or end of input",SKIP,ошибка парсинга шаблона (не Dockerfile-дефект)
+156,alt/030_admx_lint.Dockerfile,alt,hadolint,DL3015,4,Avoid additional packages by specifying `--no-install-recommends`,FP,флаг --no-install-recommends не поддерживается (листинг 2)
+69,alt/017_docker_openuds_openuds_server.Dockerfile,alt,hadolint,DL3009,7,Delete the apt lists (/var/lib/apt/lists) after installing something,TP,удалить apt lists применимо (листинг 5)
+884,debian/001_chamsae.Dockerfile,debian,semgrep_custom,ru-from-without-digest,9,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа,SKIP,R04 информационное срабатывает на всех вне основной оценки
+559,alt/003_dev_playbooks_alt_wrk_molecule_default.Dockerfile,alt,trivy,DS-0029,4,'apt-get' missing '--no-install-recommends',FP,--no-install-recommends неприменим на apt-rpm (листинг 2)
+395,alt/013_daas_utils_daas_project_templates.Dockerfile,alt,checkov,CKV_DOCKER_2,1,Ensure that HEALTHCHECK instructions have been added to container images,TP,нет HEALTHCHECK (R14)
+789,alt/031_testgres_os_ops.Dockerfile,alt,semgrep_std,missing-user-entrypoint,66,"By not specifying a USER, a program in the container may run as 'root'. This is a security hazard. If an attacker can control a process running as root, they may have control over the container. Ensure that the last USER in a Dockerfile is a USER other than 'root'.",TP,нет USER перед ENTRYPOINT (R01)
+54,alt/014_alt_buildovich.Dockerfile,alt,hadolint,DL3059,25,Multiple consecutive `RUN` instructions. Consider consolidation.,SKIP,стиль (объединение RUN) вне требований
+474,debian/014_lua_ci.Dockerfile,debian,checkov,CKV_DOCKER_2,1,Ensure that HEALTHCHECK instructions have been added to container images,TP,нет HEALTHCHECK (R14)
+397,debian/011_umaxica_apps_cdk.Dockerfile,debian,checkov,CKV_DOCKER_2,1,Ensure that HEALTHCHECK instructions have been added to container images,TP,нет HEALTHCHECK (R14)
+482,debian/035_docker_debian_repository.Dockerfile,debian,checkov,CKV_DOCKER_4,40,Ensure that COPY is used instead of ADD in Dockerfiles,TP,ADD вместо COPY (R09)
+24,alt/010_quakelive_local_ratings_tests.Dockerfile,alt,hadolint,DL3009,3,Delete the apt lists (/var/lib/apt/lists) after installing something,TP,удалить apt lists применимо (листинг 5)
+866,alt/031_testgres_os_ops.Dockerfile,alt,semgrep_custom,ru-ssh-in-image,10,В образе открыт или установлен SSH (EXPOSE 22 / openssh-server),TP,SSH в образе (R12)
+429,alt/028_daas_utils_daas_project_templates.Dockerfile,alt,checkov,CKV_DOCKER_3,1,Ensure that a user for the container has been created,TP,нет USER (R01)
+317,debian/030_docker_gunicorn.Dockerfile,debian,hadolint,SC2115,27,"Use ""${var:?}"" to ensure this never expands to / .",SKIP,ShellCheck rm переменная (стиль)
+368,debian/035_docker_debian_repository.Dockerfile,debian,hadolint,DL3020,43,Use COPY instead of ADD for files and folders,TP,ADD вместо COPY (R09)
+247,debian/017_askgod.Dockerfile,debian,hadolint,DL3008,5,Pin versions in apt get install. Instead of `apt-get install <package>` use `apt-get install <package>=<version>`,TP,закрепление версии применимо (R13)
+217,debian/008_ntpd_rs.Dockerfile,debian,hadolint,DL3027,9,"Do not use apt as it is meant to be an end-user tool, use apt-get or apt-cache instead",SKIP,apt вместо apt-get (стиль)
+338,debian/033_vaquero.Dockerfile,debian,hadolint,DL3059,6,Multiple consecutive `RUN` instructions. Consider consolidation.,SKIP,стиль (объединение RUN) вне требований
+743,debian/030_docker_gunicorn.Dockerfile,debian,trivy,DS-0002,,Image user should not be 'root',TP,root (R01)
+458,alt/009_cmake_template_docker_alt_dockerfile.Dockerfile,alt,checkov,CKV_DOCKER_2,1,Ensure that HEALTHCHECK instructions have been added to container images,TP,нет HEALTHCHECK (R14)
+480,debian/035_docker_debian_repository.Dockerfile,debian,checkov,CKV_DOCKER_4,28,Ensure that COPY is used instead of ADD in Dockerfiles,TP,ADD вместо COPY (R09)
+26,alt/010_quakelive_local_ratings_tests.Dockerfile,alt,hadolint,DL3008,14,Pin versions in apt get install. Instead of `apt-get install <package>` use `apt-get install <package>=<version>`,FP,apt-rpm: иной формат версии (листинг 3)
+862,alt/028_daas_utils_daas_project_templates.Dockerfile,alt,semgrep_custom,ru-from-without-digest,2,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа,SKIP,R04 информационное срабатывает на всех вне основной оценки
+177,alt/034_management_errata.Dockerfile,alt,hadolint,DL3008,50,Pin versions in apt get install. Instead of `apt-get install <package>` use `apt-get install <package>=<version>`,FP,apt-rpm: иной формат версии (листинг 3)
+490,alt/034_management_errata.Dockerfile,alt,checkov,CKV_DOCKER_2,1,Ensure that HEALTHCHECK instructions have been added to container images,TP,нет HEALTHCHECK (R14)
+220,debian/009_base16_builder_go.Dockerfile,debian,hadolint,DL3015,2,Avoid additional packages by specifying `--no-install-recommends`,TP,--no-install-recommends применимо (R13)
+560,alt/005_flexberry.Dockerfile,alt,trivy,DS-0002,,Image user should not be 'root',TP,root (R01)
+209,debian/004_sandopolis.Dockerfile,debian,hadolint,DL4006,19,"Set the SHELL option -o pipefail before RUN with a pipe in it. If you are using /bin/sh in an alpine image or if your shell is symlinked to busybox then consider explicitly setting your SHELL to /bin/ash, or disable this check",SKIP,стиль (pipefail) вне требований
+294,debian/024_wasmstore.Dockerfile,debian,hadolint,DL3066,29,Non-numeric user-id may not be resolvable by host system,SKIP,стиль (числовой UID) вне требований
+778,alt/016_docker_openuds_openuds_tunnel.Dockerfile,alt,semgrep_std,missing-user-entrypoint,24,"By not specifying a USER, a program in the container may run as 'root'. This is a security hazard. If an attacker can control a process running as root, they may have control over the container. Ensure that the last USER in a Dockerfile is a USER other than 'root'.",TP,нет USER перед ENTRYPOINT (R01)
+689,debian/009_base16_builder_go.Dockerfile,debian,trivy,DS-0029,2,'apt-get' missing '--no-install-recommends',TP,--no-install-recommends применимо (R13)
+557,alt/003_dev_playbooks_alt_wrk_molecule_default.Dockerfile,alt,trivy,DS-0002,,Image user should not be 'root',TP,root (R01)
+78,alt/018_bulkconftool.Dockerfile,alt,hadolint,DL3059,15,Multiple consecutive `RUN` instructions. Consider consolidation.,SKIP,стиль (объединение RUN) вне требований
+324,debian/032_docker_repair_binacle_data_sources_252766867_dockerfile.Dockerfile,debian,hadolint,DL3015,4,Avoid additional packages by specifying `--no-install-recommends`,TP,--no-install-recommends применимо (R13)
+285,debian/024_wasmstore.Dockerfile,debian,hadolint,DL4006,8,"Set the SHELL option -o pipefail before RUN with a pipe in it. If you are using /bin/sh in an alpine image or if your shell is symlinked to busybox then consider explicitly setting your SHELL to /bin/ash, or disable this check",SKIP,стиль (pipefail) вне требований
+68,alt/017_docker_openuds_openuds_server.Dockerfile,alt,hadolint,DL3015,7,Avoid additional packages by specifying `--no-install-recommends`,FP,флаг --no-install-recommends не поддерживается (листинг 2)
+244,debian/016_docker_repair_binacle_data_sources_318269097_dockerfile.Dockerfile,debian,hadolint,DL3020,10,Use COPY instead of ADD for files and folders,TP,ADD вместо COPY (R09)
+777,alt/014_alt_buildovich.Dockerfile,alt,semgrep_std,last-user-is-root,30,The last user in the container is 'root'. This is a security hazard because if an attacker gains control of the container they will have root access. Switch back to another user after running commands as 'root'.,TP,root (R01)
+155,alt/030_admx_lint.Dockerfile,alt,hadolint,DL3009,4,Delete the apt lists (/var/lib/apt/lists) after installing something,TP,удалить apt lists применимо (листинг 5)
+706,debian/016_docker_repair_binacle_data_sources_318269097_dockerfile.Dockerfile,debian,trivy,DS-0029,5,'apt-get' missing '--no-install-recommends',TP,--no-install-recommends применимо (R13)
+635,alt/026_python_altinstall_alt1.Dockerfile,alt,trivy,DS-0020,4,'zypper clean' missing,TP,кэш zypper не очищен (R13)
+671,alt/036_ldview_qt_docker.Dockerfile,alt,trivy,DS-0005,4,ADD instead of COPY,TP,ADD вместо COPY (R09)
+826,alt/002_daas_utils_daas_project_templates.Dockerfile,alt,semgrep_custom,ru-ssh-in-image,6,В образе открыт или установлен SSH (EXPOSE 22 / openssh-server),TP,SSH в образе (R12)
+707,debian/017_askgod.Dockerfile,debian,trivy,DS-0001,1,':latest' tag used,TP,latest (R03)
+473,alt/006_flexemu_docker_cmake_altlinux.Dockerfile,alt,checkov,CKV_DOCKER_2,1,Ensure that HEALTHCHECK instructions have been added to container images,TP,нет HEALTHCHECK (R14)
+371,debian/036_odek_docker.Dockerfile,debian,hadolint,DL3008,75,Pin versions in apt get install. Instead of `apt-get install <package>` use `apt-get install <package>=<version>`,TP,закрепление версии применимо (R13)
+272,debian/019_mosquitto_go_auth_oauth2.Dockerfile,debian,hadolint,DL3027,92,"Do not use apt as it is meant to be an end-user tool, use apt-get or apt-cache instead",SKIP,apt вместо apt-get (стиль)
+416,alt/015_salt_ci_containers_mirrors_altlinux_10_dockerfile.Dockerfile,alt,checkov,CKV_DOCKER_5,2,Ensure update instructions are not use alone in the Dockerfile,TP,apt update отдельно (R15)
+448,alt/033_runawfe_free_installer_docker.Dockerfile,alt,checkov,CKV_DOCKER_2,1,Ensure that HEALTHCHECK instructions have been added to container images,TP,нет HEALTHCHECK (R14)
+601,alt/019_build_kernel_altlinux.Dockerfile,alt,trivy,DS-0002,,Image user should not be 'root',TP,root (R01)
+308,debian/026_imggen.Dockerfile,debian,hadolint,DL3047,31,Avoid use of wget without progress bar. Use `wget --progress=dot:giga <url>`. Or consider using `-q` or `-nv` (shorthands for `--quiet` or `--no-verbose`).,SKIP,стиль (wget progress) вне требований
+463,debian/006_geniuz.Dockerfile,debian,checkov,CKV_DOCKER_3,1,Ensure that a user for the container has been created,TP,нет USER (R01)
+343,debian/034_aligned_layer_docker_foundry_dockerfile.Dockerfile,debian,hadolint,DL3027,5,"Do not use apt as it is meant to be an end-user tool, use apt-get or apt-cache instead",SKIP,apt вместо apt-get (стиль)
+924,debian/019_mosquitto_go_auth_oauth2.Dockerfile,debian,semgrep_custom,ru-from-without-digest,89,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа,SKIP,R04 информационное срабатывает на всех вне основной оценки
+772,debian/036_odek_docker.Dockerfile,debian,trivy,DS-0026,,No HEALTHCHECK defined,TP,нет HEALTHCHECK (R14)
+300,debian/026_imggen.Dockerfile,debian,hadolint,DL3008,3,Pin versions in apt get install. Instead of `apt-get install <package>` use `apt-get install <package>=<version>`,TP,закрепление версии применимо (R13)
+346,debian/034_aligned_layer_docker_foundry_dockerfile.Dockerfile,debian,hadolint,DL3059,7,Multiple consecutive `RUN` instructions. Consider consolidation.,SKIP,стиль (объединение RUN) вне требований
+715,debian/019_mosquitto_go_auth_oauth2.Dockerfile,debian,trivy,DS-0026,,No HEALTHCHECK defined,TP,нет HEALTHCHECK (R14)
+679,debian/004_sandopolis.Dockerfile,debian,trivy,DS-0002,,Image user should not be 'root',TP,root (R01)
+240,debian/015_openrowingmonitor_esp32s3_zephyros.Dockerfile,debian,hadolint,DL3003,149,Use WORKDIR to switch to a directory,SKIP,WORKDIR вместо cd (стиль)
+104,alt/020_testgres.Dockerfile,alt,hadolint,DL3006,73,Always tag the version of an image explicitly,TP,образ без тега (R03)
+110,alt/021_unsafeopenssl_docker_alt_sisyphus.Dockerfile,alt,hadolint,DL3020,15,Use COPY instead of ADD for files and folders,TP,ADD вместо COPY (R09)
+487,debian/035_docker_debian_repository.Dockerfile,debian,checkov,CKV_DOCKER_1,54,Ensure port 22 is not exposed,TP,порт 22 (R12)
+100,alt/020_testgres.Dockerfile,alt,hadolint,DL3059,59,Multiple consecutive `RUN` instructions. Consider consolidation.,SKIP,стиль (объединение RUN) вне требований
+357,debian/035_docker_debian_repository.Dockerfile,debian,hadolint,DL3059,21,Multiple consecutive `RUN` instructions. Consider consolidation.,SKIP,стиль (объединение RUN) вне требований
+600,alt/018_bulkconftool.Dockerfile,alt,trivy,DS-0029,9,'apt-get' missing '--no-install-recommends',FP,--no-install-recommends неприменим на apt-rpm (листинг 2)
+135,alt/026_python_altinstall_alt1.Dockerfile,alt,hadolint,DL3037,4,Specify version with `zypper install -y <package>=<version>`.,TP,закрепление версий zypper (R13/целостность)
+944,debian/029_idsvr_docker_11_5_2_debian_slim.Dockerfile,debian,semgrep_custom,ru-from-without-digest,11,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа,SKIP,R04 информационное срабатывает на всех вне основной оценки
+460,debian/024_wasmstore.Dockerfile,debian,checkov,CKV_DOCKER_7,1,Ensure the base image uses a non latest version tag,TP,latest/без тега (R03)
+251,debian/018_openmrs_contrib_omop_etl_core.Dockerfile,debian,hadolint,DL3042,18,Avoid use of cache directory with pip. Use `pip install --no-cache-dir <package>`,TP,кэш pip не очищен (R13)
+511,debian/005_cnspec_content_validation_scans_fixtures_iac_variants_mondoo_dockerfile_security_mondoo_docker_security_no_sensitive_bind_mount_sources_fail_etc_source.Dockerfile,debian,checkov,CKV_DOCKER_3,1,Ensure that a user for the container has been created,TP,нет USER (R01)
+159,alt/031_testgres_os_ops.Dockerfile,alt,hadolint,DL3008,6,Pin versions in apt get install. Instead of `apt-get install <package>` use `apt-get install <package>=<version>`,FP,apt-rpm: иной формат версии (листинг 3)
+245,debian/016_docker_repair_binacle_data_sources_318269097_dockerfile.Dockerfile,debian,hadolint,DL3066,12,Non-numeric user-id may not be resolvable by host system,SKIP,стиль (числовой UID) вне требований
+344,debian/034_aligned_layer_docker_foundry_dockerfile.Dockerfile,debian,hadolint,DL3059,6,Multiple consecutive `RUN` instructions. Consider consolidation.,SKIP,стиль (объединение RUN) вне требований
+180,alt/034_management_errata.Dockerfile,alt,hadolint,DL3014,50,Use the `-y` switch to avoid manual input `apt-get -y install <package>`,SKIP,apt-get -y (стиль)
+243,debian/016_docker_repair_binacle_data_sources_318269097_dockerfile.Dockerfile,debian,hadolint,DL3047,5,Avoid use of wget without progress bar. Use `wget --progress=dot:giga <url>`. Or consider using `-q` or `-nv` (shorthands for `--quiet` or `--no-verbose`).,SKIP,стиль (wget progress) вне требований
+301,debian/026_imggen.Dockerfile,debian,hadolint,DL3015,3,Avoid additional packages by specifying `--no-install-recommends`,TP,--no-install-recommends применимо (R13)
+844,alt/019_build_kernel_altlinux.Dockerfile,alt,semgrep_custom,ru-from-without-digest,1,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа,SKIP,R04 информационное срабатывает на всех вне основной оценки
+268,debian/019_mosquitto_go_auth_oauth2.Dockerfile,debian,hadolint,DL3003,49,Use WORKDIR to switch to a directory,SKIP,WORKDIR вместо cd (стиль)
+730,debian/024_wasmstore.Dockerfile,debian,trivy,DS-0026,,No HEALTHCHECK defined,TP,нет HEALTHCHECK (R14)
+543,debian/009_base16_builder_go.Dockerfile,debian,checkov,CKV_DOCKER_2,1,Ensure that HEALTHCHECK instructions have been added to container images,TP,нет HEALTHCHECK (R14)
+290,debian/024_wasmstore.Dockerfile,debian,hadolint,DL3059,17,Multiple consecutive `RUN` instructions. Consider consolidation.,SKIP,стиль (объединение RUN) вне требований
+902,debian/011_umaxica_apps_cdk.Dockerfile,debian,semgrep_custom,ru-from-without-digest,5,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа,SKIP,R04 информационное срабатывает на всех вне основной оценки
+51,alt/014_alt_buildovich.Dockerfile,alt,hadolint,DL3059,17,Multiple consecutive `RUN` instructions. Consider consolidation.,SKIP,стиль (объединение RUN) вне требований
+634,alt/026_python_altinstall_alt1.Dockerfile,alt,trivy,DS-0020,13,'zypper clean' missing,TP,кэш zypper не очищен (R13)
+187,alt/035_testgres.Dockerfile,alt,hadolint,DL3015,28,Avoid additional packages by specifying `--no-install-recommends`,FP,флаг --no-install-recommends не поддерживается (листинг 2)
+531,alt/017_docker_openuds_openuds_server.Dockerfile,alt,checkov,CKV_DOCKER_7,1,Ensure the base image uses a non latest version tag,TP,latest/без тега (R03)
+752,debian/033_vaquero.Dockerfile,debian,trivy,DS-0017,4,'RUN <package-manager> update' instruction alone,TP,apt update отдельно (R15)
+185,alt/035_testgres.Dockerfile,alt,hadolint,DL3015,7,Avoid additional packages by specifying `--no-install-recommends`,FP,флаг --no-install-recommends не поддерживается (листинг 2)
+426,debian/017_askgod.Dockerfile,debian,checkov,CKV_DOCKER_3,1,Ensure that a user for the container has been created,TP,нет USER (R01)
+441,alt/008_daas_utils_daas_project_templates.Dockerfile,alt,checkov,CKV_DOCKER_2,1,Ensure that HEALTHCHECK instructions have been added to container images,TP,нет HEALTHCHECK (R14)
+832,alt/007_daas_utils_daas_project_templates.Dockerfile,alt,semgrep_custom,ru-ssh-in-image,5,В образе открыт или установлен SSH (EXPOSE 22 / openssh-server),TP,SSH в образе (R12)
+387,alt/023_flexberry.Dockerfile,alt,checkov,CKV_DOCKER_3,1,Ensure that a user for the container has been created,TP,нет USER (R01)
+545,alt/035_testgres.Dockerfile,alt,checkov,CKV2_DOCKER_1,7,Ensure that sudo isn't used,TP,sudo (R10)
+53,alt/014_alt_buildovich.Dockerfile,alt,hadolint,DL3066,20,Non-numeric user-id may not be resolvable by host system,SKIP,стиль (числовой UID) вне требований
+381,debian/023_ows_hackathlon.Dockerfile,debian,checkov,CKV_DOCKER_3,1,Ensure that a user for the container has been created,TP,нет USER (R01)
+940,debian/027_web_frameworks_zig.Dockerfile,debian,semgrep_custom,ru-from-without-digest,1,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа,SKIP,R04 информационное срабатывает на всех вне основной оценки
+820,debian/031_arma3server.Dockerfile,debian,semgrep_std,missing-user,65,"By not specifying a USER, a program in the container may run as 'root'. This is a security hazard. If an attacker can control a process running as root, they may have control over the container. Ensure that the last USER in a Dockerfile is a USER other than 'root'.",TP,нет USER (R01)
+774,alt/009_cmake_template_docker_alt_dockerfile.Dockerfile,alt,semgrep_std,missing-user-entrypoint,33,"By not specifying a USER, a program in the container may run as 'root'. This is a security hazard. If an attacker can control a process running as root, they may have control over the container. Ensure that the last USER in a Dockerfile is a USER other than 'root'.",TP,нет USER перед ENTRYPOINT (R01)
+430,debian/008_ntpd_rs.Dockerfile,debian,checkov,CKV_DOCKER_9,9,Ensure that APT isn't used,SKIP,apt вместо apt-get (стиль)
+147,alt/027_virtualization_images_virt_handler_debug_dlv_dockerfile.Dockerfile,alt,hadolint,DL3059,57,Multiple consecutive `RUN` instructions. Consider consolidation.,SKIP,стиль (объединение RUN) вне требований
+825,alt/002_daas_utils_daas_project_templates.Dockerfile,alt,semgrep_custom,ru-from-without-digest,2,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа,SKIP,R04 информационное срабатывает на всех вне основной оценки
+799,debian/007_nipe.Dockerfile,debian,semgrep_std,missing-user-entrypoint,26,"By not specifying a USER, a program in the container may run as 'root'. This is a security hazard. If an attacker can control a process running as root, they may have control over the container. Ensure that the last USER in a Dockerfile is a USER other than 'root'.",TP,нет USER перед ENTRYPOINT (R01)
+201,alt/036_ldview_qt_docker.Dockerfile,alt,hadolint,DL3020,4,Use COPY instead of ADD for files and folders,TP,ADD вместо COPY (R09)
+620,alt/022_energy_rms_rms_web.Dockerfile,alt,trivy,DS-0002,,Image user should not be 'root',TP,root (R01)
+452,alt/007_daas_utils_daas_project_templates.Dockerfile,alt,checkov,CKV_DOCKER_6,3,Ensure that LABEL maintainer is used instead of MAINTAINER (deprecated),SKIP,деприкация MAINTAINER (стиль)
+829,alt/005_flexberry.Dockerfile,alt,semgrep_custom,ru-from-without-digest,1,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа,SKIP,R04 информационное срабатывает на всех вне основной оценки
+479,debian/035_docker_debian_repository.Dockerfile,debian,checkov,CKV_DOCKER_4,25,Ensure that COPY is used instead of ADD in Dockerfiles,TP,ADD вместо COPY (R09)
+90,alt/019_build_kernel_altlinux.Dockerfile,alt,hadolint,DL3059,15,Multiple consecutive `RUN` instructions. Consider consolidation.,SKIP,стиль (объединение RUN) вне требований
+451,debian/021_slu.Dockerfile,debian,checkov,CKV_DOCKER_3,1,Ensure that a user for the container has been created,TP,нет USER (R01)
+945,debian/030_docker_gunicorn.Dockerfile,debian,semgrep_custom,ru-from-without-digest,1,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа,SKIP,R04 информационное срабатывает на всех вне основной оценки
+114,alt/021_unsafeopenssl_docker_alt_sisyphus.Dockerfile,alt,hadolint,DL3009,33,Delete the apt lists (/var/lib/apt/lists) after installing something,TP,удалить apt lists применимо (листинг 5)
+827,alt/003_dev_playbooks_alt_wrk_molecule_default.Dockerfile,alt,semgrep_custom,ru-from-without-digest,1,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа,SKIP,R04 информационное срабатывает на всех вне основной оценки
+1,alt/001_actions_alt_linux.Dockerfile,alt,hadolint,SC3037,3,"In POSIX sh, echo flags are undefined.",SKIP,ShellCheck echo флаги (стиль)
+83,alt/019_build_kernel_altlinux.Dockerfile,alt,hadolint,DL3015,9,Avoid additional packages by specifying `--no-install-recommends`,FP,флаг --no-install-recommends не поддерживается (листинг 2)
+136,alt/026_python_altinstall_alt1.Dockerfile,alt,hadolint,DL3059,4,Multiple consecutive `RUN` instructions. Consider consolidation.,SKIP,стиль (объединение RUN) вне требований
+872,alt/034_management_errata.Dockerfile,alt,semgrep_custom,ru-from-without-digest,1,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа,SKIP,R04 информационное срабатывает на всех вне основной оценки
+438,alt/031_testgres_os_ops.Dockerfile,alt,checkov,CKV_DOCKER_2,1,Ensure that HEALTHCHECK instructions have been added to container images,TP,нет HEALTHCHECK (R14)
+574,alt/011_smas.Dockerfile,alt,trivy,DS-0013,5,'RUN cd ...' to change directory,SKIP,RUN cd вместо WORKDIR (стиль)
+277,debian/020_odict.Dockerfile,debian,hadolint,DL3007,16,Using latest is prone to errors if the image will ever update. Pin the version explicitly to a release tag,TP,тег latest (R03)
+224,debian/012_yozefu.Dockerfile,debian,hadolint,DL1000,37,"unexpected 'R'
+expecting a new line followed by the next instruction",SKIP,ошибка парсинга шаблона (не Dockerfile-дефект)
+281,debian/023_ows_hackathlon.Dockerfile,debian,hadolint,DL3009,5,Delete the apt lists (/var/lib/apt/lists) after installing something,TP,удалить apt lists применимо (листинг 5)
+823,alt/001_actions_alt_linux.Dockerfile,alt,semgrep_custom,ru-from-without-digest,1,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа,SKIP,R04 информационное срабатывает на всех вне основной оценки
+382,alt/021_unsafeopenssl_docker_alt_sisyphus.Dockerfile,alt,checkov,CKV_DOCKER_4,15,Ensure that COPY is used instead of ADD in Dockerfiles,TP,ADD вместо COPY (R09)
+491,alt/025_technostrelka_pobeda_backend_gateway_service.Dockerfile,alt,checkov,CKV_DOCKER_2,1,Ensure that HEALTHCHECK instructions have been added to container images,TP,нет HEALTHCHECK (R14)
+70,alt/017_docker_openuds_openuds_server.Dockerfile,alt,hadolint,DL3015,30,Avoid additional packages by specifying `--no-install-recommends`,FP,флаг --no-install-recommends не поддерживается (листинг 2)
+750,debian/032_docker_repair_binacle_data_sources_252766867_dockerfile.Dockerfile,debian,trivy,DS-0029,4,'apt-get' missing '--no-install-recommends',TP,--no-install-recommends применимо (R13)
+7,alt/003_dev_playbooks_alt_wrk_molecule_default.Dockerfile,alt,hadolint,DL3009,4,Delete the apt lists (/var/lib/apt/lists) after installing something,TP,удалить apt lists применимо (листинг 5)
+611,alt/020_testgres.Dockerfile,alt,trivy,DS-0029,27,'apt-get' missing '--no-install-recommends',FP,--no-install-recommends неприменим на apt-rpm (листинг 2)
+410,alt/035_testgres.Dockerfile,alt,checkov,CKV_DOCKER_2,1,Ensure that HEALTHCHECK instructions have been added to container images,TP,нет HEALTHCHECK (R14)
+56,alt/014_alt_buildovich.Dockerfile,alt,hadolint,DL3059,28,Multiple consecutive `RUN` instructions. Consider consolidation.,SKIP,стиль (объединение RUN) вне требований
+613,alt/020_testgres.Dockerfile,alt,trivy,DS-0029,7,'apt-get' missing '--no-install-recommends',FP,--no-install-recommends неприменим на apt-rpm (листинг 2)
+633,alt/026_python_altinstall_alt1.Dockerfile,alt,trivy,DS-0017,3,'RUN <package-manager> update' instruction alone,TP,apt update отдельно (R15)
+864,alt/030_admx_lint.Dockerfile,alt,semgrep_custom,ru-from-without-digest,2,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа,SKIP,R04 информационное срабатывает на всех вне основной оценки
+674,debian/002_espy.Dockerfile,debian,trivy,DS-0002,,Image user should not be 'root',TP,root (R01)
+63,alt/016_docker_openuds_openuds_tunnel.Dockerfile,alt,hadolint,DL3015,7,Avoid additional packages by specifying `--no-install-recommends`,FP,флаг --no-install-recommends не поддерживается (листинг 2)
+216,debian/007_nipe.Dockerfile,debian,hadolint,DL3059,24,Multiple consecutive `RUN` instructions. Consider consolidation.,SKIP,стиль (объединение RUN) вне требований
+652,alt/032_runawfe_free_installer_docker.Dockerfile,alt,trivy,DS-0002,,Image user should not be 'root',TP,root (R01)
+183,alt/035_testgres.Dockerfile,alt,hadolint,DL3008,7,Pin versions in apt get install. Instead of `apt-get install <package>` use `apt-get install <package>=<version>`,FP,apt-rpm: иной формат версии (листинг 3)
+626,alt/023_flexberry.Dockerfile,alt,trivy,DS-0029,7,'apt-get' missing '--no-install-recommends',FP,--no-install-recommends неприменим на apt-rpm (листинг 2)
+784,alt/021_unsafeopenssl_docker_alt_sisyphus.Dockerfile,alt,semgrep_std,missing-user,52,"By not specifying a USER, a program in the container may run as 'root'. This is a security hazard. If an attacker can control a process running as root, they may have control over the container. Ensure that the last USER in a Dockerfile is a USER other than 'root'.",TP,нет USER (R01)
+516,debian/025_pd_agent.Dockerfile,debian,checkov,CKV_DOCKER_2,1,Ensure that HEALTHCHECK instructions have been added to container images,TP,нет HEALTHCHECK (R14)
+372,debian/036_odek_docker.Dockerfile,debian,hadolint,DL3008,109,Pin versions in apt get install. Instead of `apt-get install <package>` use `apt-get install <package>=<version>`,TP,закрепление версии применимо (R13)
+140,alt/026_python_altinstall_alt1.Dockerfile,alt,hadolint,DL4006,13,"Set the SHELL option -o pipefail before RUN with a pipe in it. If you are using /bin/sh in an alpine image or if your shell is symlinked to busybox then consider explicitly setting your SHELL to /bin/ash, or disable this check",SKIP,стиль (pipefail) вне требований
+896,debian/007_nipe.Dockerfile,debian,semgrep_custom,ru-from-without-digest,1,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа,SKIP,R04 информационное срабатывает на всех вне основной оценки
+420,alt/020_testgres.Dockerfile,alt,checkov,CKV_DOCKER_1,75,Ensure port 22 is not exposed,TP,порт 22 (R12)
+76,alt/018_bulkconftool.Dockerfile,alt,hadolint,DL3042,14,Avoid use of cache directory with pip. Use `pip install --no-cache-dir <package>`,TP,кэш pip не очищен (R13)
+146,alt/027_virtualization_images_virt_handler_debug_dlv_dockerfile.Dockerfile,alt,hadolint,SC2015,46,Note that A && B || C is not if-then-else. C may run when A is true.,SKIP,ShellCheck A&&B||C (стиль)
+913,debian/015_openrowingmonitor_esp32s3_zephyros.Dockerfile,debian,semgrep_custom,ru-from-without-digest,17,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа,SKIP,R04 информационное срабатывает на всех вне основной оценки
+439,alt/031_testgres_os_ops.Dockerfile,alt,checkov,CKV_DOCKER_3,1,Ensure that a user for the container has been created,TP,нет USER (R01)
+678,debian/003_denondj_eaas_server.Dockerfile,debian,trivy,DS-0026,,No HEALTHCHECK defined,TP,нет HEALTHCHECK (R14)
+499,debian/002_espy.Dockerfile,debian,checkov,CKV_DOCKER_10,10,Ensure that WORKDIR values are absolute paths,SKIP,абсолютный WORKDIR (стиль)
+16,alt/006_flexemu_docker_cmake_altlinux.Dockerfile,alt,hadolint,DL3008,6,Pin versions in apt get install. Instead of `apt-get install <package>` use `apt-get install <package>=<version>`,FP,apt-rpm: иной формат версии (листинг 3)
+609,alt/020_testgres.Dockerfile,alt,trivy,DS-0004,75,Port 22 exposed,TP,порт 22 (R12)
+307,debian/026_imggen.Dockerfile,debian,hadolint,DL3008,25,Pin versions in apt get install. Instead of `apt-get install <package>` use `apt-get install <package>=<version>`,TP,закрепление версии применимо (R13)
+848,alt/020_testgres.Dockerfile,alt,semgrep_custom,ru-from-without-digest,43,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа,SKIP,R04 информационное срабатывает на всех вне основной оценки
+98,alt/020_testgres.Dockerfile,alt,hadolint,DL3059,51,Multiple consecutive `RUN` instructions. Consider consolidation.,SKIP,стиль (объединение RUN) вне требований
+930,debian/023_ows_hackathlon.Dockerfile,debian,semgrep_custom,ru-from-without-digest,1,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа,SKIP,R04 информационное срабатывает на всех вне основной оценки
+569,alt/010_quakelive_local_ratings_tests.Dockerfile,alt,trivy,DS-0013,21,'RUN cd ...' to change directory,SKIP,RUN cd вместо WORKDIR (стиль)
+339,debian/033_vaquero.Dockerfile,debian,hadolint,DL3059,9,Multiple consecutive `RUN` instructions. Consider consolidation.,SKIP,стиль (объединение RUN) вне требований
+128,alt/025_technostrelka_pobeda_backend_gateway_service.Dockerfile,alt,hadolint,DL3059,8,Multiple consecutive `RUN` instructions. Consider consolidation.,SKIP,стиль (объединение RUN) вне требований
+143,alt/027_virtualization_images_virt_handler_debug_dlv_dockerfile.Dockerfile,alt,hadolint,DL3015,16,Avoid additional packages by specifying `--no-install-recommends`,FP,флаг --no-install-recommends не поддерживается (листинг 2)
+152,alt/028_daas_utils_daas_project_templates.Dockerfile,alt,hadolint,DL1000,11,"unexpected '{'
+expecting '#', '\', ADD, ARG, CMD, COPY, ENTRYPOINT, ENV, EXPOSE, FROM, HEALTHCHECK, LABEL, MAINTAINER, ONBUILD, RUN, SHELL, STOPSIGNAL, USER, VOLUME, WORKDIR, a pragma, at least one space, or end of input",SKIP,ошибка парсинга шаблона (не Dockerfile-дефект)
+698,debian/015_openrowingmonitor_esp32s3_zephyros.Dockerfile,debian,trivy,DS-0004,102,Port 22 exposed,TP,порт 22 (R12)
+210,debian/004_sandopolis.Dockerfile,debian,hadolint,SC2016,76,"Expressions don't expand in single quotes, use double quotes for that.",SKIP,ShellCheck одинарные кавычки (стиль)
+661,alt/034_management_errata.Dockerfile,alt,trivy,DS-0029,10,'apt-get' missing '--no-install-recommends',FP,--no-install-recommends неприменим на apt-rpm (листинг 2)
+423,debian/036_odek_docker.Dockerfile,debian,checkov,CKV_DOCKER_2,1,Ensure that HEALTHCHECK instructions have been added to container images,TP,нет HEALTHCHECK (R14)
+62,alt/016_docker_openuds_openuds_tunnel.Dockerfile,alt,hadolint,DL3008,7,Pin versions in apt get install. Instead of `apt-get install <package>` use `apt-get install <package>=<version>`,FP,apt-rpm: иной формат версии (листинг 3)
+109,alt/021_unsafeopenssl_docker_alt_sisyphus.Dockerfile,alt,hadolint,DL3015,12,Avoid additional packages by specifying `--no-install-recommends`,FP,флаг --no-install-recommends не поддерживается (листинг 2)
+250,debian/018_openmrs_contrib_omop_etl_core.Dockerfile,debian,hadolint,DL3015,4,Avoid additional packages by specifying `--no-install-recommends`,TP,--no-install-recommends применимо (R13)
+468,alt/012_squidfw_docker.Dockerfile,alt,checkov,CKV_DOCKER_3,1,Ensure that a user for the container has been created,TP,нет USER (R01)
+838,alt/013_daas_utils_daas_project_templates.Dockerfile,alt,semgrep_custom,ru-from-without-digest,2,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа,SKIP,R04 информационное срабатывает на всех вне основной оценки
+167,alt/032_runawfe_free_installer_docker.Dockerfile,alt,hadolint,DL3015,3,Avoid additional packages by specifying `--no-install-recommends`,FP,флаг --no-install-recommends не поддерживается (листинг 2)
+514,debian/034_aligned_layer_docker_foundry_dockerfile.Dockerfile,debian,checkov,CKV_DOCKER_2,1,Ensure that HEALTHCHECK instructions have been added to container images,TP,нет HEALTHCHECK (R14)
+394,alt/013_daas_utils_daas_project_templates.Dockerfile,alt,checkov,CKV_DOCKER_6,3,Ensure that LABEL maintainer is used instead of MAINTAINER (deprecated),SKIP,деприкация MAINTAINER (стиль)
+436,alt/031_testgres_os_ops.Dockerfile,alt,checkov,CKV_DOCKER_7,33,Ensure the base image uses a non latest version tag,TP,latest/без тега (R03)
+196,alt/035_testgres.Dockerfile,alt,hadolint,DL3006,74,Always tag the version of an image explicitly,TP,образ без тега (R03)
+882,debian/001_chamsae.Dockerfile,debian,semgrep_custom,ru-from-without-digest,2,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа,SKIP,R04 информационное срабатывает на всех вне основной оценки
+906,debian/012_yozefu.Dockerfile,debian,semgrep_custom,ru-from-without-digest,1,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа,SKIP,R04 информационное срабатывает на всех вне основной оценки
+649,alt/031_testgres_os_ops.Dockerfile,alt,trivy,DS-0026,,No HEALTHCHECK defined,TP,нет HEALTHCHECK (R14)
+749,debian/032_docker_repair_binacle_data_sources_252766867_dockerfile.Dockerfile,debian,trivy,DS-0026,,No HEALTHCHECK defined,TP,нет HEALTHCHECK (R14)
+653,alt/032_runawfe_free_installer_docker.Dockerfile,alt,trivy,DS-0026,,No HEALTHCHECK defined,TP,нет HEALTHCHECK (R14)
+625,alt/023_flexberry.Dockerfile,alt,trivy,DS-0026,,No HEALTHCHECK defined,TP,нет HEALTHCHECK (R14)
+478,debian/035_docker_debian_repository.Dockerfile,debian,checkov,CKV_DOCKER_7,1,Ensure the base image uses a non latest version tag,TP,latest/без тега (R03)
+131,alt/025_technostrelka_pobeda_backend_gateway_service.Dockerfile,alt,hadolint,DL3042,9,Avoid use of cache directory with pip. Use `pip install --no-cache-dir <package>`,TP,кэш pip не очищен (R13)
+845,alt/020_testgres.Dockerfile,alt,semgrep_custom,ru-from-without-digest,5,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа,SKIP,R04 информационное срабатывает на всех вне основной оценки
+269,debian/019_mosquitto_go_auth_oauth2.Dockerfile,debian,hadolint,DL3067,63,Do not copy an entire filesystem from another stage,SKIP,копирование всей ФС из стадии (стиль)
+21,alt/008_daas_utils_daas_project_templates.Dockerfile,alt,hadolint,DL1000,14,"unexpected '{'
+expecting '#', '\', ADD, ARG, CMD, COPY, ENTRYPOINT, ENV, EXPOSE, FROM, HEALTHCHECK, LABEL, MAINTAINER, ONBUILD, RUN, SHELL, STOPSIGNAL, USER, VOLUME, WORKDIR, a pragma, at least one space, or end of input",SKIP,ошибка парсинга шаблона (не Dockerfile-дефект)
+735,debian/026_imggen.Dockerfile,debian,trivy,DS-0013,7,'RUN cd ...' to change directory,SKIP,RUN cd вместо WORKDIR (стиль)
+614,alt/021_unsafeopenssl_docker_alt_sisyphus.Dockerfile,alt,trivy,DS-0002,,Image user should not be 'root',TP,root (R01)
+810,debian/020_odict.Dockerfile,debian,semgrep_std,missing-user,25,"By not specifying a USER, a program in the container may run as 'root'. This is a security hazard. If an attacker can control a process running as root, they may have control over the container. Ensure that the last USER in a Dockerfile is a USER other than 'root'.",TP,нет USER (R01)
+197,alt/035_testgres.Dockerfile,alt,hadolint,DL3059,79,Multiple consecutive `RUN` instructions. Consider consolidation.,SKIP,стиль (объединение RUN) вне требований
+179,alt/034_management_errata.Dockerfile,alt,hadolint,DL4006,50,"Set the SHELL option -o pipefail before RUN with a pipe in it. If you are using /bin/sh in an alpine image or if your shell is symlinked to busybox then consider explicitly setting your SHELL to /bin/ash, or disable this check",SKIP,стиль (pipefail) вне требований
+327,debian/032_docker_repair_binacle_data_sources_252766867_dockerfile.Dockerfile,debian,hadolint,DL3059,20,Multiple consecutive `RUN` instructions. Consider consolidation.,SKIP,стиль (объединение RUN) вне требований
+202,alt/036_ldview_qt_docker.Dockerfile,alt,hadolint,DL3025,7,Use arguments JSON notation for CMD and ENTRYPOINT arguments,SKIP,JSON-форма CMD/ENTRYPOINT (стиль)
+373,debian/036_odek_docker.Dockerfile,debian,hadolint,DL3008,115,Pin versions in apt get install. Instead of `apt-get install <package>` use `apt-get install <package>=<version>`,TP,закрепление версии применимо (R13)
+918,debian/016_docker_repair_binacle_data_sources_318269097_dockerfile.Dockerfile,debian,semgrep_custom,ru-from-without-digest,1,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа,SKIP,R04 информационное срабатывает на всех вне основной оценки
+292,debian/024_wasmstore.Dockerfile,debian,hadolint,DL3059,20,Multiple consecutive `RUN` instructions. Consider consolidation.,SKIP,стиль (объединение RUN) вне требований
+725,debian/023_ows_hackathlon.Dockerfile,debian,trivy,DS-0026,,No HEALTHCHECK defined,TP,нет HEALTHCHECK (R14)
+831,alt/007_daas_utils_daas_project_templates.Dockerfile,alt,semgrep_custom,ru-from-without-digest,2,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа,SKIP,R04 информационное срабатывает на всех вне основной оценки
+447,alt/011_smas.Dockerfile,alt,checkov,CKV_DOCKER_3,1,Ensure that a user for the container has been created,TP,нет USER (R01)
+80,alt/019_build_kernel_altlinux.Dockerfile,alt,hadolint,DL3008,5,Pin versions in apt get install. Instead of `apt-get install <package>` use `apt-get install <package>=<version>`,FP,apt-rpm: иной формат версии (листинг 3)
+734,debian/026_imggen.Dockerfile,debian,trivy,DS-0002,,Image user should not be 'root',TP,root (R01)
+194,alt/035_testgres.Dockerfile,alt,hadolint,DL3015,65,Avoid additional packages by specifying `--no-install-recommends`,FP,флаг --no-install-recommends не поддерживается (листинг 2)
+485,debian/035_docker_debian_repository.Dockerfile,debian,checkov,CKV_DOCKER_4,43,Ensure that COPY is used instead of ADD in Dockerfiles,TP,ADD вместо COPY (R09)
+723,debian/022_musescore4_jack_docker.Dockerfile,debian,trivy,DS-0026,,No HEALTHCHECK defined,TP,нет HEALTHCHECK (R14)
+877,alt/035_testgres.Dockerfile,alt,semgrep_custom,ru-from-without-digest,44,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа,SKIP,R04 информационное срабатывает на всех вне основной оценки
+64,alt/016_docker_openuds_openuds_tunnel.Dockerfile,alt,hadolint,DL3009,7,Delete the apt lists (/var/lib/apt/lists) after installing something,TP,удалить apt lists применимо (листинг 5)
+44,alt/014_alt_buildovich.Dockerfile,alt,hadolint,DL3008,7,Pin versions in apt get install. Instead of `apt-get install <package>` use `apt-get install <package>=<version>`,FP,apt-rpm: иной формат версии (листинг 3)
+305,debian/026_imggen.Dockerfile,debian,hadolint,DL3008,14,Pin versions in apt get install. Instead of `apt-get install <package>` use `apt-get install <package>=<version>`,TP,закрепление версии применимо (R13)
+816,debian/024_wasmstore.Dockerfile,debian,semgrep_std,no-sudo-in-dockerfile,13,Avoid using sudo in Dockerfiles. Running processes as a non-root user can help  reduce the potential impact of configuration errors and security vulnerabilities.,TP,sudo (R10)
+85,alt/019_build_kernel_altlinux.Dockerfile,alt,hadolint,DL3015,11,Avoid additional packages by specifying `--no-install-recommends`,FP,флаг --no-install-recommends не поддерживается (листинг 2)
+887,debian/002_espy.Dockerfile,debian,semgrep_custom,ru-from-without-digest,2,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа,SKIP,R04 информационное срабатывает на всех вне основной оценки
+495,debian/032_docker_repair_binacle_data_sources_252766867_dockerfile.Dockerfile,debian,checkov,CKV_DOCKER_2,1,Ensure that HEALTHCHECK instructions have been added to container images,TP,нет HEALTHCHECK (R14)
+693,debian/012_yozefu.Dockerfile,debian,trivy,DS-0026,,No HEALTHCHECK defined,TP,нет HEALTHCHECK (R14)
+153,alt/029_runawfe_free_installer_docker.Dockerfile,alt,hadolint,DL3015,3,Avoid additional packages by specifying `--no-install-recommends`,FP,флаг --no-install-recommends не поддерживается (листинг 2)
+160,alt/031_testgres_os_ops.Dockerfile,alt,hadolint,DL3009,6,Delete the apt lists (/var/lib/apt/lists) after installing something,TP,удалить apt lists применимо (листинг 5)
+922,debian/019_mosquitto_go_auth_oauth2.Dockerfile,debian,semgrep_custom,ru-from-without-digest,8,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа,SKIP,R04 информационное срабатывает на всех вне основной оценки
+358,debian/035_docker_debian_repository.Dockerfile,debian,hadolint,DL3020,25,Use COPY instead of ADD for files and folders,TP,ADD вместо COPY (R09)
+82,alt/019_build_kernel_altlinux.Dockerfile,alt,hadolint,DL3008,9,Pin versions in apt get install. Instead of `apt-get install <package>` use `apt-get install <package>=<version>`,FP,apt-rpm: иной формат версии (листинг 3)
+189,alt/035_testgres.Dockerfile,alt,hadolint,DL3059,51,Multiple consecutive `RUN` instructions. Consider consolidation.,SKIP,стиль (объединение RUN) вне требований
+811,debian/022_musescore4_jack_docker.Dockerfile,debian,semgrep_std,missing-user,100,"By not specifying a USER, a program in the container may run as 'root'. This is a security hazard. If an attacker can control a process running as root, they may have control over the container. Ensure that the last USER in a Dockerfile is a USER other than 'root'.",TP,нет USER (R01)
+616,alt/021_unsafeopenssl_docker_alt_sisyphus.Dockerfile,alt,trivy,DS-0013,35,'RUN cd ...' to change directory,SKIP,RUN cd вместо WORKDIR (стиль)
+793,alt/036_ldview_qt_docker.Dockerfile,alt,semgrep_std,missing-user,7,"By not specifying a USER, a program in the container may run as 'root'. This is a security hazard. If an attacker can control a process running as root, they may have control over the container. Ensure that the last USER in a Dockerfile is a USER other than 'root'.",TP,нет USER (R01)
+876,alt/035_testgres.Dockerfile,alt,semgrep_custom,ru-from-without-digest,26,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа,SKIP,R04 информационное срабатывает на всех вне основной оценки
+837,alt/012_squidfw_docker.Dockerfile,alt,semgrep_custom,ru-from-without-digest,1,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа,SKIP,R04 информационное срабатывает на всех вне основной оценки
+475,debian/014_lua_ci.Dockerfile,debian,checkov,CKV_DOCKER_3,1,Ensure that a user for the container has been created,TP,нет USER (R01)
+141,alt/026_python_altinstall_alt1.Dockerfile,alt,hadolint,SC2086,14,Double quote to prevent globbing and word splitting.,SKIP,ShellCheck кавычки (стиль)
+335,debian/033_vaquero.Dockerfile,debian,hadolint,DL3009,4,Delete the apt lists (/var/lib/apt/lists) after installing something,TP,удалить apt lists применимо (листинг 5)
+313,debian/028_kids_prep.Dockerfile,debian,hadolint,DL3008,36,Pin versions in apt get install. Instead of `apt-get install <package>` use `apt-get install <package>=<version>`,TP,закрепление версии применимо (R13)
+287,debian/024_wasmstore.Dockerfile,debian,hadolint,DL3059,13,Multiple consecutive `RUN` instructions. Consider consolidation.,SKIP,стиль (объединение RUN) вне требований
+909,debian/013_scrobblr.Dockerfile,debian,semgrep_custom,ru-from-without-digest,27,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа,SKIP,R04 информационное срабатывает на всех вне основной оценки
+212,debian/004_sandopolis.Dockerfile,debian,hadolint,DL3025,86,Use arguments JSON notation for CMD and ENTRYPOINT arguments,SKIP,JSON-форма CMD/ENTRYPOINT (стиль)
+840,alt/015_salt_ci_containers_mirrors_altlinux_10_dockerfile.Dockerfile,alt,semgrep_custom,ru-from-without-digest,1,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа,SKIP,R04 информационное срабатывает на всех вне основной оценки
+854,alt/022_energy_rms_rms_web.Dockerfile,alt,semgrep_custom,ru-from-without-digest,2,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа,SKIP,R04 информационное срабатывает на всех вне основной оценки
+890,debian/003_denondj_eaas_server.Dockerfile,debian,semgrep_custom,ru-from-without-digest,11,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа,SKIP,R04 информационное срабатывает на всех вне основной оценки
+379,alt/024_parent_bundles_linux_altlinux.Dockerfile,alt,checkov,CKV_DOCKER_3,1,Ensure that a user for the container has been created,TP,нет USER (R01)
+254,debian/018_openmrs_contrib_omop_etl_core.Dockerfile,debian,hadolint,DL3042,19,Avoid use of cache directory with pip. Use `pip install --no-cache-dir <package>`,TP,кэш pip не очищен (R13)
+886,debian/001_chamsae.Dockerfile,debian,semgrep_custom,ru-from-without-digest,28,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа,SKIP,R04 информационное срабатывает на всех вне основной оценки
+123,alt/023_flexberry.Dockerfile,alt,hadolint,DL3008,7,Pin versions in apt get install. Instead of `apt-get install <package>` use `apt-get install <package>=<version>`,FP,apt-rpm: иной формат версии (листинг 3)
+116,alt/021_unsafeopenssl_docker_alt_sisyphus.Dockerfile,alt,hadolint,DL3003,35,Use WORKDIR to switch to a directory,SKIP,WORKDIR вместо cd (стиль)
+375,debian/036_odek_docker.Dockerfile,debian,hadolint,DL4006,153,"Set the SHELL option -o pipefail before RUN with a pipe in it. If you are using /bin/sh in an alpine image or if your shell is symlinked to busybox then consider explicitly setting your SHELL to /bin/ash, or disable this check",SKIP,стиль (pipefail) вне требований
+547,alt/031_testgres_os_ops.Dockerfile,alt,checkov,CKV2_DOCKER_1,6,Ensure that sudo isn't used,TP,sudo (R10)
+740,debian/028_kids_prep.Dockerfile,debian,trivy,DS-0026,,No HEALTHCHECK defined,TP,нет HEALTHCHECK (R14)
+419,alt/020_testgres.Dockerfile,alt,checkov,CKV_DOCKER_7,62,Ensure the base image uses a non latest version tag,TP,latest/без тега (R03)
+333,debian/032_docker_repair_binacle_data_sources_252766867_dockerfile.Dockerfile,debian,hadolint,DL3059,27,Multiple consecutive `RUN` instructions. Consider consolidation.,SKIP,стиль (объединение RUN) вне требований
+477,debian/026_imggen.Dockerfile,debian,checkov,CKV_DOCKER_3,1,Ensure that a user for the container has been created,TP,нет USER (R01)
+563,alt/005_flexberry.Dockerfile,alt,trivy,DS-0029,7,'apt-get' missing '--no-install-recommends',FP,--no-install-recommends неприменим на apt-rpm (листинг 2)
+271,debian/019_mosquitto_go_auth_oauth2.Dockerfile,debian,hadolint,DL3009,92,Delete the apt lists (/var/lib/apt/lists) after installing something,TP,удалить apt lists применимо (листинг 5)
+91,alt/020_testgres.Dockerfile,alt,hadolint,DL3008,7,Pin versions in apt get install. Instead of `apt-get install <package>` use `apt-get install <package>=<version>`,FP,apt-rpm: иной формат версии (листинг 3)
+4,alt/001_actions_alt_linux.Dockerfile,alt,hadolint,DL3015,4,Avoid additional packages by specifying `--no-install-recommends`,FP,флаг --no-install-recommends не поддерживается (листинг 2)
+411,alt/035_testgres.Dockerfile,alt,checkov,CKV_DOCKER_3,1,Ensure that a user for the container has been created,TP,нет USER (R01)
+120,alt/023_flexberry.Dockerfile,alt,hadolint,DL3009,7,Delete the apt lists (/var/lib/apt/lists) after installing something,TP,удалить apt lists применимо (листинг 5)
+46,alt/014_alt_buildovich.Dockerfile,alt,hadolint,DL3009,7,Delete the apt lists (/var/lib/apt/lists) after installing something,TP,удалить apt lists применимо (листинг 5)
+914,debian/015_openrowingmonitor_esp32s3_zephyros.Dockerfile,debian,semgrep_custom,ru-secret-in-env-arg,20,Секрет в инструкции ENV/ARG попадает в метаданные образа,TP,секрет в ENV/ARG (R02)
+776,alt/012_squidfw_docker.Dockerfile,alt,semgrep_std,missing-user,5,"By not specifying a USER, a program in the container may run as 'root'. This is a security hazard. If an attacker can control a process running as root, they may have control over the container. Ensure that the last USER in a Dockerfile is a USER other than 'root'.",TP,нет USER (R01)
+498,debian/022_musescore4_jack_docker.Dockerfile,debian,checkov,CKV_DOCKER_3,1,Ensure that a user for the container has been created,TP,нет USER (R01)
+898,debian/008_ntpd_rs.Dockerfile,debian,semgrep_custom,ru-from-without-digest,34,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа,SKIP,R04 информационное срабатывает на всех вне основной оценки
+705,debian/016_docker_repair_binacle_data_sources_318269097_dockerfile.Dockerfile,debian,trivy,DS-0026,,No HEALTHCHECK defined,TP,нет HEALTHCHECK (R14)
+142,alt/027_virtualization_images_virt_handler_debug_dlv_dockerfile.Dockerfile,alt,hadolint,DL3062,4,Pin versions in go. Instead of `go install <package>` use `go install <package>@<version>`,TP,закрепление версий go (R13/целостность)
+494,debian/032_docker_repair_binacle_data_sources_252766867_dockerfile.Dockerfile,debian,checkov,CKV_DOCKER_6,2,Ensure that LABEL maintainer is used instead of MAINTAINER (deprecated),SKIP,деприкация MAINTAINER (стиль)
+904,debian/011_umaxica_apps_cdk.Dockerfile,debian,semgrep_custom,ru-from-without-digest,31,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа,SKIP,R04 информационное срабатывает на всех вне основной оценки
+455,alt/004_daas_utils_daas_project_templates.Dockerfile,alt,checkov,CKV_DOCKER_6,3,Ensure that LABEL maintainer is used instead of MAINTAINER (deprecated),SKIP,деприкация MAINTAINER (стиль)
+654,alt/032_runawfe_free_installer_docker.Dockerfile,alt,trivy,DS-0029,3,'apt-get' missing '--no-install-recommends',FP,--no-install-recommends неприменим на apt-rpm (листинг 2)
+71,alt/017_docker_openuds_openuds_server.Dockerfile,alt,hadolint,DL3008,30,Pin versions in apt get install. Instead of `apt-get install <package>` use `apt-get install <package>=<version>`,FP,apt-rpm: иной формат версии (листинг 3)
+507,debian/015_openrowingmonitor_esp32s3_zephyros.Dockerfile,debian,checkov,CKV_DOCKER_1,102,Ensure port 22 is not exposed,TP,порт 22 (R12)
+771,debian/035_docker_debian_repository.Dockerfile,debian,trivy,DS-0029,10,'apt-get' missing '--no-install-recommends',TP,--no-install-recommends применимо (R13)
+905,debian/011_umaxica_apps_cdk.Dockerfile,debian,semgrep_custom,ru-from-without-digest,44,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа,SKIP,R04 информационное срабатывает на всех вне основной оценки
+700,debian/015_openrowingmonitor_esp32s3_zephyros.Dockerfile,debian,trivy,DS-0013,121,'RUN cd ...' to change directory,SKIP,RUN cd вместо WORKDIR (стиль)
+937,debian/026_imggen.Dockerfile,debian,semgrep_custom,ru-from-without-digest,1,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа,SKIP,R04 информационное срабатывает на всех вне основной оценки
+293,debian/024_wasmstore.Dockerfile,debian,hadolint,SC2046,21,Quote this to prevent word splitting.,SKIP,ShellCheck кавычки (стиль)
+214,debian/006_geniuz.Dockerfile,debian,hadolint,DL3008,36,Pin versions in apt get install. Instead of `apt-get install <package>` use `apt-get install <package>=<version>`,TP,закрепление версии применимо (R13)
+331,debian/032_docker_repair_binacle_data_sources_252766867_dockerfile.Dockerfile,debian,hadolint,DL3059,25,Multiple consecutive `RUN` instructions. Consider consolidation.,SKIP,стиль (объединение RUN) вне требований
+716,debian/019_mosquitto_go_auth_oauth2.Dockerfile,debian,trivy,DS-0029,13,'apt-get' missing '--no-install-recommends',TP,--no-install-recommends применимо (R13)
+642,alt/029_runawfe_free_installer_docker.Dockerfile,alt,trivy,DS-0002,,Image user should not be 'root',TP,root (R01)
+861,alt/027_virtualization_images_virt_handler_debug_dlv_dockerfile.Dockerfile,alt,semgrep_custom,ru-from-without-digest,59,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа,SKIP,R04 информационное срабатывает на всех вне основной оценки
+800,debian/009_base16_builder_go.Dockerfile,debian,semgrep_std,missing-user-entrypoint,5,"By not specifying a USER, a program in the container may run as 'root'. This is a security hazard. If an attacker can control a process running as root, they may have control over the container. Ensure that the last USER in a Dockerfile is a USER other than 'root'.",TP,нет USER перед ENTRYPOINT (R01)
+88,alt/019_build_kernel_altlinux.Dockerfile,alt,hadolint,DL3015,14,Avoid additional packages by specifying `--no-install-recommends`,FP,флаг --no-install-recommends не поддерживается (листинг 2)
+806,debian/017_askgod.Dockerfile,debian,semgrep_std,missing-user-entrypoint,11,"By not specifying a USER, a program in the container may run as 'root'. This is a security hazard. If an attacker can control a process running as root, they may have control over the container. Ensure that the last USER in a Dockerfile is a USER other than 'root'.",TP,нет USER перед ENTRYPOINT (R01)
+203,debian/001_chamsae.Dockerfile,debian,hadolint,DL3059,32,Multiple consecutive `RUN` instructions. Consider consolidation.,SKIP,стиль (объединение RUN) вне требований
+488,debian/035_docker_debian_repository.Dockerfile,debian,checkov,CKV_DOCKER_2,1,Ensure that HEALTHCHECK instructions have been added to container images,TP,нет HEALTHCHECK (R14)
+875,alt/035_testgres.Dockerfile,alt,semgrep_custom,ru-ssh-in-image,11,В образе открыт или установлен SSH (EXPOSE 22 / openssh-server),TP,SSH в образе (R12)
+435,debian/004_sandopolis.Dockerfile,debian,checkov,CKV_DOCKER_3,1,Ensure that a user for the container has been created,TP,нет USER (R01)
+897,debian/008_ntpd_rs.Dockerfile,debian,semgrep_custom,ru-from-without-digest,2,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа,SKIP,R04 информационное срабатывает на всех вне основной оценки
+278,debian/020_odict.Dockerfile,debian,hadolint,DL3008,18,Pin versions in apt get install. Instead of `apt-get install <package>` use `apt-get install <package>=<version>`,TP,закрепление версии применимо (R13)
+598,alt/018_bulkconftool.Dockerfile,alt,trivy,DS-0002,,Image user should not be 'root',TP,root (R01)
+282,debian/023_ows_hackathlon.Dockerfile,debian,hadolint,DL3015,5,Avoid additional packages by specifying `--no-install-recommends`,TP,--no-install-recommends применимо (R13)
+536,debian/007_nipe.Dockerfile,debian,checkov,CKV_DOCKER_3,1,Ensure that a user for the container has been created,TP,нет USER (R01)
+939,debian/026_imggen.Dockerfile,debian,semgrep_custom,ru-from-without-digest,22,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа,SKIP,R04 информационное срабатывает на всех вне основной оценки
+912,debian/015_openrowingmonitor_esp32s3_zephyros.Dockerfile,debian,semgrep_custom,ru-secret-in-env-arg,6,Секрет в инструкции ENV/ARG попадает в метаданные образа,TP,секрет в ENV/ARG (R02)
+597,alt/017_docker_openuds_openuds_server.Dockerfile,alt,trivy,DS-0029,30,'apt-get' missing '--no-install-recommends',FP,--no-install-recommends неприменим на apt-rpm (листинг 2)
+33,alt/011_smas.Dockerfile,alt,hadolint,DL3008,2,Pin versions in apt get install. Instead of `apt-get install <package>` use `apt-get install <package>=<version>`,FP,apt-rpm: иной формат версии (листинг 3)
+476,debian/026_imggen.Dockerfile,debian,checkov,CKV_DOCKER_2,1,Ensure that HEALTHCHECK instructions have been added to container images,TP,нет HEALTHCHECK (R14)
+130,alt/025_technostrelka_pobeda_backend_gateway_service.Dockerfile,alt,hadolint,DL3059,9,Multiple consecutive `RUN` instructions. Consider consolidation.,SKIP,стиль (объединение RUN) вне требований
+127,alt/025_technostrelka_pobeda_backend_gateway_service.Dockerfile,alt,hadolint,DL3015,8,Avoid additional packages by specifying `--no-install-recommends`,FP,флаг --no-install-recommends не поддерживается (листинг 2)
+342,debian/034_aligned_layer_docker_foundry_dockerfile.Dockerfile,debian,hadolint,DL3009,5,Delete the apt lists (/var/lib/apt/lists) after installing something,TP,удалить apt lists применимо (листинг 5)
+785,alt/022_energy_rms_rms_web.Dockerfile,alt,semgrep_std,missing-user,39,"By not specifying a USER, a program in the container may run as 'root'. This is a security hazard. If an attacker can control a process running as root, they may have control over the container. Ensure that the last USER in a Dockerfile is a USER other than 'root'.",TP,нет USER (R01)
+732,debian/025_pd_agent.Dockerfile,debian,trivy,DS-0026,,No HEALTHCHECK defined,TP,нет HEALTHCHECK (R14)
+81,alt/019_build_kernel_altlinux.Dockerfile,alt,hadolint,DL3015,5,Avoid additional packages by specifying `--no-install-recommends`,FP,флаг --no-install-recommends не поддерживается (листинг 2)
+755,debian/034_aligned_layer_docker_foundry_dockerfile.Dockerfile,debian,trivy,DS-0002,,Image user should not be 'root',TP,root (R01)
+911,debian/014_lua_ci.Dockerfile,debian,semgrep_custom,ru-from-without-digest,116,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа,SKIP,R04 информационное срабатывает на всех вне основной оценки
+154,alt/030_admx_lint.Dockerfile,alt,hadolint,DL3008,4,Pin versions in apt get install. Instead of `apt-get install <package>` use `apt-get install <package>=<version>`,FP,apt-rpm: иной формат версии (листинг 3)
+582,alt/014_alt_buildovich.Dockerfile,alt,trivy,DS-0026,,No HEALTHCHECK defined,TP,нет HEALTHCHECK (R14)
+454,alt/007_daas_utils_daas_project_templates.Dockerfile,alt,checkov,CKV_DOCKER_3,1,Ensure that a user for the container has been created,TP,нет USER (R01)
+900,debian/010_gtfsort.Dockerfile,debian,semgrep_custom,ru-from-without-digest,5,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа,SKIP,R04 информационное срабатывает на всех вне основной оценки
+383,alt/021_unsafeopenssl_docker_alt_sisyphus.Dockerfile,alt,checkov,CKV_DOCKER_2,1,Ensure that HEALTHCHECK instructions have been added to container images,TP,нет HEALTHCHECK (R14)
+431,debian/008_ntpd_rs.Dockerfile,debian,checkov,CKV_DOCKER_2,1,Ensure that HEALTHCHECK instructions have been added to container images,TP,нет HEALTHCHECK (R14)
+581,alt/014_alt_buildovich.Dockerfile,alt,trivy,DS-0002,30,Image user should not be 'root',TP,root (R01)
+345,debian/034_aligned_layer_docker_foundry_dockerfile.Dockerfile,debian,hadolint,DL3027,6,"Do not use apt as it is meant to be an end-user tool, use apt-get or apt-cache instead",SKIP,apt вместо apt-get (стиль)
+648,alt/031_testgres_os_ops.Dockerfile,alt,trivy,DS-0004,35,Port 22 exposed,TP,порт 22 (R12)
+731,debian/024_wasmstore.Dockerfile,debian,trivy,DS-0029,7,'apt-get' missing '--no-install-recommends',TP,--no-install-recommends применимо (R13)
+465,alt/002_daas_utils_daas_project_templates.Dockerfile,alt,checkov,CKV_DOCKER_2,1,Ensure that HEALTHCHECK instructions have been added to container images,TP,нет HEALTHCHECK (R14)
+162,alt/031_testgres_os_ops.Dockerfile,alt,hadolint,DL3008,25,Pin versions in apt get install. Instead of `apt-get install <package>` use `apt-get install <package>=<version>`,FP,apt-rpm: иной формат версии (листинг 3)
+617,alt/021_unsafeopenssl_docker_alt_sisyphus.Dockerfile,alt,trivy,DS-0026,,No HEALTHCHECK defined,TP,нет HEALTHCHECK (R14)
+17,alt/006_flexemu_docker_cmake_altlinux.Dockerfile,alt,hadolint,DL3009,6,Delete the apt lists (/var/lib/apt/lists) after installing something,TP,удалить apt lists применимо (листинг 5)
+814,debian/024_wasmstore.Dockerfile,debian,semgrep_std,no-sudo-in-dockerfile,7,Avoid using sudo in Dockerfiles. Running processes as a non-root user can help  reduce the potential impact of configuration errors and security vulnerabilities.,TP,sudo (R10)
+885,debian/001_chamsae.Dockerfile,debian,semgrep_custom,ru-from-without-digest,19,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа,SKIP,R04 информационное срабатывает на всех вне основной оценки
+738,debian/026_imggen.Dockerfile,debian,trivy,DS-0029,25,'apt-get' missing '--no-install-recommends',TP,--no-install-recommends применимо (R13)
+807,debian/018_openmrs_contrib_omop_etl_core.Dockerfile,debian,semgrep_std,missing-user-entrypoint,36,"By not specifying a USER, a program in the container may run as 'root'. This is a security hazard. If an attacker can control a process running as root, they may have control over the container. Ensure that the last USER in a Dockerfile is a USER other than 'root'.",TP,нет USER перед ENTRYPOINT (R01)
+542,alt/016_docker_openuds_openuds_tunnel.Dockerfile,alt,checkov,CKV_DOCKER_3,1,Ensure that a user for the container has been created,TP,нет USER (R01)
+769,debian/035_docker_debian_repository.Dockerfile,debian,trivy,DS-0017,6,'RUN <package-manager> update' instruction alone,TP,apt update отдельно (R15)
+309,debian/027_web_frameworks_zig.Dockerfile,debian,hadolint,DL1000,26,"unexpected '{'
+expecting '#', '\', ADD, ARG, CMD, COPY, ENTRYPOINT, ENV, EXPOSE, FROM, HEALTHCHECK, LABEL, MAINTAINER, ONBUILD, RUN, SHELL, STOPSIGNAL, USER, VOLUME, WORKDIR, a pragma, at least one space, or end of input",SKIP,ошибка парсинга шаблона (не Dockerfile-дефект)
+428,alt/028_daas_utils_daas_project_templates.Dockerfile,alt,checkov,CKV_DOCKER_2,1,Ensure that HEALTHCHECK instructions have been added to container images,TP,нет HEALTHCHECK (R14)
+264,debian/019_mosquitto_go_auth_oauth2.Dockerfile,debian,hadolint,DL3047,18,Avoid use of wget without progress bar. Use `wget --progress=dot:giga <url>`. Or consider using `-q` or `-nv` (shorthands for `--quiet` or `--no-verbose`).,SKIP,стиль (wget progress) вне требований
+364,debian/035_docker_debian_repository.Dockerfile,debian,hadolint,DL3001,39,"For some bash commands it makes no sense running them in a Docker container like `ssh`, `vim`, `shutdown`, `service`, `ps`, `free`, `top`, `kill`, `mount`, `ifconfig`",SKIP,команды ssh/vim в контейнере (эксплуатационное)
+55,alt/014_alt_buildovich.Dockerfile,alt,hadolint,DL3059,27,Multiple consecutive `RUN` instructions. Consider consolidation.,SKIP,стиль (объединение RUN) вне требований
+157,alt/030_admx_lint.Dockerfile,alt,hadolint,DL3066,11,Non-numeric user-id may not be resolvable by host system,SKIP,стиль (числовой UID) вне требований
+805,debian/015_openrowingmonitor_esp32s3_zephyros.Dockerfile,debian,semgrep_std,missing-user-entrypoint,178,"By not specifying a USER, a program in the container may run as 'root'. This is a security hazard. If an attacker can control a process running as root, they may have control over the container. Ensure that the last USER in a Dockerfile is a USER other than 'root'.",TP,нет USER перед ENTRYPOINT (R01)
+660,alt/034_management_errata.Dockerfile,alt,trivy,DS-0026,,No HEALTHCHECK defined,TP,нет HEALTHCHECK (R14)
+421,alt/020_testgres.Dockerfile,alt,checkov,CKV_DOCKER_2,1,Ensure that HEALTHCHECK instructions have been added to container images,TP,нет HEALTHCHECK (R14)
+686,debian/008_ntpd_rs.Dockerfile,debian,trivy,DS-0026,,No HEALTHCHECK defined,TP,нет HEALTHCHECK (R14)
+77,alt/018_bulkconftool.Dockerfile,alt,hadolint,DL3059,14,Multiple consecutive `RUN` instructions. Consider consolidation.,SKIP,стиль (объединение RUN) вне требований
+398,alt/032_runawfe_free_installer_docker.Dockerfile,alt,checkov,CKV_DOCKER_2,1,Ensure that HEALTHCHECK instructions have been added to container images,TP,нет HEALTHCHECK (R14)
+524,debian/019_mosquitto_go_auth_oauth2.Dockerfile,debian,checkov,CKV_DOCKER_3,1,Ensure that a user for the container has been created,TP,нет USER (R01)
+847,alt/020_testgres.Dockerfile,alt,semgrep_custom,ru-from-without-digest,25,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа,SKIP,R04 информационное срабатывает на всех вне основной оценки
+619,alt/021_unsafeopenssl_docker_alt_sisyphus.Dockerfile,alt,trivy,DS-0029,33,'apt-get' missing '--no-install-recommends',FP,--no-install-recommends неприменим на apt-rpm (листинг 2)
+261,debian/019_mosquitto_go_auth_oauth2.Dockerfile,debian,hadolint,DL3008,13,Pin versions in apt get install. Instead of `apt-get install <package>` use `apt-get install <package>=<version>`,TP,закрепление версии применимо (R13)
+40,alt/011_smas.Dockerfile,alt,hadolint,SC2164,5,Use 'cd ... || exit' or 'cd ... || return' in case cd fails.,SKIP,ShellCheck cd||exit (стиль)
+841,alt/016_docker_openuds_openuds_tunnel.Dockerfile,alt,semgrep_custom,ru-from-without-digest,1,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа,SKIP,R04 информационное срабатывает на всех вне основной оценки
+408,alt/035_testgres.Dockerfile,alt,checkov,CKV_DOCKER_7,63,Ensure the base image uses a non latest version tag,TP,latest/без тега (R03)
+399,alt/032_runawfe_free_installer_docker.Dockerfile,alt,checkov,CKV_DOCKER_3,1,Ensure that a user for the container has been created,TP,нет USER (R01)
+702,debian/015_openrowingmonitor_esp32s3_zephyros.Dockerfile,debian,trivy,DS-0026,,No HEALTHCHECK defined,TP,нет HEALTHCHECK (R14)
+510,debian/005_cnspec_content_validation_scans_fixtures_iac_variants_mondoo_dockerfile_security_mondoo_docker_security_no_sensitive_bind_mount_sources_fail_etc_source.Dockerfile,debian,checkov,CKV_DOCKER_2,1,Ensure that HEALTHCHECK instructions have been added to container images,TP,нет HEALTHCHECK (R14)
+607,alt/019_build_kernel_altlinux.Dockerfile,alt,trivy,DS-0029,14,'apt-get' missing '--no-install-recommends',FP,--no-install-recommends неприменим на apt-rpm (листинг 2)
+779,alt/017_docker_openuds_openuds_server.Dockerfile,alt,semgrep_std,missing-user-entrypoint,33,"By not specifying a USER, a program in the container may run as 'root'. This is a security hazard. If an attacker can control a process running as root, they may have control over the container. Ensure that the last USER in a Dockerfile is a USER other than 'root'.",TP,нет USER перед ENTRYPOINT (R01)
+442,alt/008_daas_utils_daas_project_templates.Dockerfile,alt,checkov,CKV_DOCKER_3,1,Ensure that a user for the container has been created,TP,нет USER (R01)
+610,alt/020_testgres.Dockerfile,alt,trivy,DS-0026,,No HEALTHCHECK defined,TP,нет HEALTHCHECK (R14)
+528,alt/036_ldview_qt_docker.Dockerfile,alt,checkov,CKV_DOCKER_3,1,Ensure that a user for the container has been created,TP,нет USER (R01)
+184,alt/035_testgres.Dockerfile,alt,hadolint,DL3009,7,Delete the apt lists (/var/lib/apt/lists) after installing something,TP,удалить apt lists применимо (листинг 5)
+406,alt/030_admx_lint.Dockerfile,alt,checkov,CKV_DOCKER_2,1,Ensure that HEALTHCHECK instructions have been added to container images,TP,нет HEALTHCHECK (R14)
+385,alt/023_flexberry.Dockerfile,alt,checkov,CKV_DOCKER_6,5,Ensure that LABEL maintainer is used instead of MAINTAINER (deprecated),SKIP,деприкация MAINTAINER (стиль)
+149,alt/027_virtualization_images_virt_handler_debug_dlv_dockerfile.Dockerfile,alt,hadolint,DL3015,62,Avoid additional packages by specifying `--no-install-recommends`,FP,флаг --no-install-recommends не поддерживается (листинг 2)
+804,debian/014_lua_ci.Dockerfile,debian,semgrep_std,missing-user,162,"By not specifying a USER, a program in the container may run as 'root'. This is a security hazard. If an attacker can control a process running as root, they may have control over the container. Ensure that the last USER in a Dockerfile is a USER other than 'root'.",TP,нет USER (R01)
+622,alt/022_energy_rms_rms_web.Dockerfile,alt,trivy,DS-0029,5,'apt-get' missing '--no-install-recommends',FP,--no-install-recommends неприменим на apt-rpm (листинг 2)
+12,alt/005_flexberry.Dockerfile,alt,hadolint,SC3037,7,"In POSIX sh, echo flags are undefined.",SKIP,ShellCheck echo флаги (стиль)
+667,alt/035_testgres.Dockerfile,alt,trivy,DS-0029,65,'apt-get' missing '--no-install-recommends',FP,--no-install-recommends неприменим на apt-rpm (листинг 2)
+587,alt/016_docker_openuds_openuds_tunnel.Dockerfile,alt,trivy,DS-0001,1,':latest' tag used,TP,latest (R03)
+714,debian/019_mosquitto_go_auth_oauth2.Dockerfile,debian,trivy,DS-0002,,Image user should not be 'root',TP,root (R01)
+445,alt/011_smas.Dockerfile,alt,checkov,CKV_DOCKER_9,2,Ensure that APT isn't used,SKIP,apt вместо apt-get (стиль)
+283,debian/024_wasmstore.Dockerfile,debian,hadolint,DL3007,1,Using latest is prone to errors if the image will ever update. Pin the version explicitly to a release tag,TP,тег latest (R03)
+956,debian/036_odek_docker.Dockerfile,debian,semgrep_custom,ru-from-without-digest,102,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа,SKIP,R04 информационное срабатывает на всех вне основной оценки
+38,alt/011_smas.Dockerfile,alt,hadolint,DL3059,4,Multiple consecutive `RUN` instructions. Consider consolidation.,SKIP,стиль (объединение RUN) вне требований
+644,alt/029_runawfe_free_installer_docker.Dockerfile,alt,trivy,DS-0029,3,'apt-get' missing '--no-install-recommends',FP,--no-install-recommends неприменим на apt-rpm (листинг 2)
+125,alt/025_technostrelka_pobeda_backend_gateway_service.Dockerfile,alt,hadolint,DL3009,7,Delete the apt lists (/var/lib/apt/lists) after installing something,TP,удалить apt lists применимо (листинг 5)
+506,debian/020_odict.Dockerfile,debian,checkov,CKV_DOCKER_3,1,Ensure that a user for the container has been created,TP,нет USER (R01)
+549,debian/024_wasmstore.Dockerfile,debian,checkov,CKV2_DOCKER_1,12,Ensure that sudo isn't used,TP,sudo (R10)
+754,debian/033_vaquero.Dockerfile,debian,trivy,DS-0029,6,'apt-get' missing '--no-install-recommends',TP,--no-install-recommends применимо (R13)
+126,alt/025_technostrelka_pobeda_backend_gateway_service.Dockerfile,alt,hadolint,DL3008,8,Pin versions in apt get install. Instead of `apt-get install <package>` use `apt-get install <package>=<version>`,FP,apt-rpm: иной формат версии (листинг 3)
+48,alt/014_alt_buildovich.Dockerfile,alt,hadolint,DL3059,13,Multiple consecutive `RUN` instructions. Consider consolidation.,SKIP,стиль (объединение RUN) вне требований
+683,debian/006_geniuz.Dockerfile,debian,trivy,DS-0026,,No HEALTHCHECK defined,TP,нет HEALTHCHECK (R14)
+891,debian/004_sandopolis.Dockerfile,debian,semgrep_custom,ru-from-without-digest,1,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа,SKIP,R04 информационное срабатывает на всех вне основной оценки
+894,debian/006_geniuz.Dockerfile,debian,semgrep_custom,ru-from-without-digest,15,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа,SKIP,R04 информационное срабатывает на всех вне основной оценки
+873,alt/034_management_errata.Dockerfile,alt,semgrep_custom,ru-from-without-digest,47,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа,SKIP,R04 информационное срабатывает на всех вне основной оценки
+279,debian/022_musescore4_jack_docker.Dockerfile,debian,hadolint,DL3008,27,Pin versions in apt get install. Instead of `apt-get install <package>` use `apt-get install <package>=<version>`,TP,закрепление версии применимо (R13)
+52,alt/014_alt_buildovich.Dockerfile,alt,hadolint,DL3059,18,Multiple consecutive `RUN` instructions. Consider consolidation.,SKIP,стиль (объединение RUN) вне требований
+659,alt/034_management_errata.Dockerfile,alt,trivy,DS-0021,50,'apt-get' missing '-y' to avoid manual input,SKIP,apt-get -y (стиль)
+252,debian/018_openmrs_contrib_omop_etl_core.Dockerfile,debian,hadolint,DL3013,19,Pin versions in pip. Instead of `pip install <package>` use `pip install <package>==<version>` or `pip install --requirement <requirements file>`,TP,закрепление версий pip (R13/целостность)
+871,alt/033_runawfe_free_installer_docker.Dockerfile,alt,semgrep_custom,ru-from-without-digest,1,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа,SKIP,R04 информационное срабатывает на всех вне основной оценки
+540,alt/016_docker_openuds_openuds_tunnel.Dockerfile,alt,checkov,CKV_DOCKER_6,2,Ensure that LABEL maintainer is used instead of MAINTAINER (deprecated),SKIP,деприкация MAINTAINER (стиль)
+192,alt/035_testgres.Dockerfile,alt,hadolint,DL3059,60,Multiple consecutive `RUN` instructions. Consider consolidation.,SKIP,стиль (объединение RUN) вне требований
+643,alt/029_runawfe_free_installer_docker.Dockerfile,alt,trivy,DS-0026,,No HEALTHCHECK defined,TP,нет HEALTHCHECK (R14)
+43,alt/013_daas_utils_daas_project_templates.Dockerfile,alt,hadolint,DL1000,8,"unexpected '{'
+expecting '#', '\', ADD, ARG, CMD, COPY, ENTRYPOINT, ENV, EXPOSE, FROM, HEALTHCHECK, LABEL, MAINTAINER, ONBUILD, RUN, SHELL, STOPSIGNAL, USER, VOLUME, WORKDIR, a pragma, at least one space, or end of input",SKIP,ошибка парсинга шаблона (не Dockerfile-дефект)
+530,alt/022_energy_rms_rms_web.Dockerfile,alt,checkov,CKV_DOCKER_3,1,Ensure that a user for the container has been created,TP,нет USER (R01)
+655,alt/033_runawfe_free_installer_docker.Dockerfile,alt,trivy,DS-0002,,Image user should not be 'root',TP,root (R01)
+925,debian/020_odict.Dockerfile,debian,semgrep_custom,ru-from-without-digest,1,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа,SKIP,R04 информационное срабатывает на всех вне основной оценки
+753,debian/033_vaquero.Dockerfile,debian,trivy,DS-0026,,No HEALTHCHECK defined,TP,нет HEALTHCHECK (R14)
+93,alt/020_testgres.Dockerfile,alt,hadolint,DL3015,7,Avoid additional packages by specifying `--no-install-recommends`,FP,флаг --no-install-recommends не поддерживается (листинг 2)
+459,alt/009_cmake_template_docker_alt_dockerfile.Dockerfile,alt,checkov,CKV_DOCKER_3,1,Ensure that a user for the container has been created,TP,нет USER (R01)
+92,alt/020_testgres.Dockerfile,alt,hadolint,DL3009,7,Delete the apt lists (/var/lib/apt/lists) after installing something,TP,удалить apt lists применимо (листинг 5)
+757,debian/034_aligned_layer_docker_foundry_dockerfile.Dockerfile,debian,trivy,DS-0026,,No HEALTHCHECK defined,TP,нет HEALTHCHECK (R14)
+589,alt/016_docker_openuds_openuds_tunnel.Dockerfile,alt,trivy,DS-0022,2,Deprecated MAINTAINER used,SKIP,MAINTAINER устарел (стиль)
+370,debian/036_odek_docker.Dockerfile,debian,hadolint,DL3008,34,Pin versions in apt get install. Instead of `apt-get install <package>` use `apt-get install <package>=<version>`,TP,закрепление версии применимо (R13)
+253,debian/018_openmrs_contrib_omop_etl_core.Dockerfile,debian,hadolint,DL3059,19,Multiple consecutive `RUN` instructions. Consider consolidation.,SKIP,стиль (объединение RUN) вне требований
+204,debian/001_chamsae.Dockerfile,debian,hadolint,DL3066,33,Non-numeric user-id may not be resolvable by host system,SKIP,стиль (числовой UID) вне требований
+315,debian/029_idsvr_docker_11_5_2_debian_slim.Dockerfile,debian,hadolint,DL3008,23,Pin versions in apt get install. Instead of `apt-get install <package>` use `apt-get install <package>=<version>`,TP,закрепление версии применимо (R13)
+818,debian/026_imggen.Dockerfile,debian,semgrep_std,missing-user,40,"By not specifying a USER, a program in the container may run as 'root'. This is a security hazard. If an attacker can control a process running as root, they may have control over the container. Ensure that the last USER in a Dockerfile is a USER other than 'root'.",TP,нет USER (R01)
+188,alt/035_testgres.Dockerfile,alt,hadolint,DL3009,28,Delete the apt lists (/var/lib/apt/lists) after installing something,TP,удалить apt lists применимо (листинг 5)
+266,debian/019_mosquitto_go_auth_oauth2.Dockerfile,debian,hadolint,DL3047,44,Avoid use of wget without progress bar. Use `wget --progress=dot:giga <url>`. Or consider using `-q` or `-nv` (shorthands for `--quiet` or `--no-verbose`).,SKIP,стиль (wget progress) вне требований
+365,debian/035_docker_debian_repository.Dockerfile,debian,hadolint,DL3020,40,Use COPY instead of ADD for files and folders,TP,ADD вместо COPY (R09)
+834,alt/009_cmake_template_docker_alt_dockerfile.Dockerfile,alt,semgrep_custom,ru-from-without-digest,5,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа,SKIP,R04 информационное срабатывает на всех вне основной оценки
+221,debian/011_umaxica_apps_cdk.Dockerfile,debian,hadolint,DL3008,6,Pin versions in apt get install. Instead of `apt-get install <package>` use `apt-get install <package>=<version>`,TP,закрепление версии применимо (R13)
+257,debian/018_openmrs_contrib_omop_etl_core.Dockerfile,debian,hadolint,DL3059,20,Multiple consecutive `RUN` instructions. Consider consolidation.,SKIP,стиль (объединение RUN) вне требований
+115,alt/021_unsafeopenssl_docker_alt_sisyphus.Dockerfile,alt,hadolint,DL3008,33,Pin versions in apt get install. Instead of `apt-get install <package>` use `apt-get install <package>=<version>`,FP,apt-rpm: иной формат версии (листинг 3)
+467,alt/012_squidfw_docker.Dockerfile,alt,checkov,CKV_DOCKER_2,1,Ensure that HEALTHCHECK instructions have been added to container images,TP,нет HEALTHCHECK (R14)
+325,debian/032_docker_repair_binacle_data_sources_252766867_dockerfile.Dockerfile,debian,hadolint,DL4006,11,"Set the SHELL option -o pipefail before RUN with a pipe in it. If you are using /bin/sh in an alpine image or if your shell is symlinked to busybox then consider explicitly setting your SHELL to /bin/ash, or disable this check",SKIP,стиль (pipefail) вне требований
+66,alt/017_docker_openuds_openuds_server.Dockerfile,alt,hadolint,DL4000,2,MAINTAINER is deprecated,SKIP,MAINTAINER устарел (стиль)
+951,debian/035_docker_debian_repository.Dockerfile,debian,semgrep_custom,ru-ssh-in-image,10,В образе открыт или установлен SSH (EXPOSE 22 / openssh-server),TP,SSH в образе (R12)
+409,alt/035_testgres.Dockerfile,alt,checkov,CKV_DOCKER_1,76,Ensure port 22 is not exposed,TP,порт 22 (R12)
+321,debian/032_docker_repair_binacle_data_sources_252766867_dockerfile.Dockerfile,debian,hadolint,DL4000,2,MAINTAINER is deprecated,SKIP,MAINTAINER устарел (стиль)
+401,alt/019_build_kernel_altlinux.Dockerfile,alt,checkov,CKV_DOCKER_3,1,Ensure that a user for the container has been created,TP,нет USER (R01)
+946,debian/031_arma3server.Dockerfile,debian,semgrep_custom,ru-from-without-digest,1,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа,SKIP,R04 информационное срабатывает на всех вне основной оценки
+328,debian/032_docker_repair_binacle_data_sources_252766867_dockerfile.Dockerfile,debian,hadolint,DL3059,21,Multiple consecutive `RUN` instructions. Consider consolidation.,SKIP,стиль (объединение RUN) вне требований
+828,alt/004_daas_utils_daas_project_templates.Dockerfile,alt,semgrep_custom,ru-from-without-digest,2,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа,SKIP,R04 информационное срабатывает на всех вне основной оценки
+11,alt/005_flexberry.Dockerfile,alt,hadolint,DL3009,7,Delete the apt lists (/var/lib/apt/lists) after installing something,TP,удалить apt lists применимо (листинг 5)
+28,alt/010_quakelive_local_ratings_tests.Dockerfile,alt,hadolint,DL3003,21,Use WORKDIR to switch to a directory,SKIP,WORKDIR вместо cd (стиль)
+572,alt/010_quakelive_local_ratings_tests.Dockerfile,alt,trivy,DS-0029,3,'apt-get' missing '--no-install-recommends',FP,--no-install-recommends неприменим на apt-rpm (листинг 2)
+921,debian/018_openmrs_contrib_omop_etl_core.Dockerfile,debian,semgrep_custom,ru-from-without-digest,1,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа,SKIP,R04 информационное срабатывает на всех вне основной оценки
+213,debian/006_geniuz.Dockerfile,debian,hadolint,DL3008,16,Pin versions in apt get install. Instead of `apt-get install <package>` use `apt-get install <package>=<version>`,TP,закрепление версии применимо (R13)
+888,debian/002_espy.Dockerfile,debian,semgrep_custom,ru-from-without-digest,22,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа,SKIP,R04 информационное срабатывает на всех вне основной оценки
+323,debian/032_docker_repair_binacle_data_sources_252766867_dockerfile.Dockerfile,debian,hadolint,DL3008,4,Pin versions in apt get install. Instead of `apt-get install <package>` use `apt-get install <package>=<version>`,TP,закрепление версии применимо (R13)
+489,debian/035_docker_debian_repository.Dockerfile,debian,checkov,CKV_DOCKER_3,1,Ensure that a user for the container has been created,TP,нет USER (R01)
+724,debian/023_ows_hackathlon.Dockerfile,debian,trivy,DS-0002,,Image user should not be 'root',TP,root (R01)
+879,alt/035_testgres.Dockerfile,alt,semgrep_custom,ru-from-without-digest,74,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа,SKIP,R04 информационное срабатывает на всех вне основной оценки
+556,alt/001_actions_alt_linux.Dockerfile,alt,trivy,DS-0029,4,'apt-get' missing '--no-install-recommends',FP,--no-install-recommends неприменим на apt-rpm (листинг 2)
+595,alt/017_docker_openuds_openuds_server.Dockerfile,alt,trivy,DS-0026,,No HEALTHCHECK defined,TP,нет HEALTHCHECK (R14)
+446,alt/011_smas.Dockerfile,alt,checkov,CKV_DOCKER_2,1,Ensure that HEALTHCHECK instructions have been added to container images,TP,нет HEALTHCHECK (R14)
+106,alt/020_testgres.Dockerfile,alt,hadolint,DL3059,81,Multiple consecutive `RUN` instructions. Consider consolidation.,SKIP,стиль (объединение RUN) вне требований
+682,debian/006_geniuz.Dockerfile,debian,trivy,DS-0002,,Image user should not be 'root',TP,root (R01)
+248,debian/017_askgod.Dockerfile,debian,hadolint,DL3015,5,Avoid additional packages by specifying `--no-install-recommends`,TP,--no-install-recommends применимо (R13)
+748,debian/032_docker_repair_binacle_data_sources_252766867_dockerfile.Dockerfile,debian,trivy,DS-0022,2,Deprecated MAINTAINER used,SKIP,MAINTAINER устарел (стиль)
+704,debian/016_docker_repair_binacle_data_sources_318269097_dockerfile.Dockerfile,debian,trivy,DS-0005,10,ADD instead of COPY,TP,ADD вместо COPY (R09)
+119,alt/023_flexberry.Dockerfile,alt,hadolint,DL4000,5,MAINTAINER is deprecated,SKIP,MAINTAINER устарел (стиль)
+166,alt/032_runawfe_free_installer_docker.Dockerfile,alt,hadolint,DL3008,3,Pin versions in apt get install. Instead of `apt-get install <package>` use `apt-get install <package>=<version>`,FP,apt-rpm: иной формат версии (листинг 3)
+728,debian/024_wasmstore.Dockerfile,debian,trivy,DS-0010,12,RUN using 'sudo',TP,sudo (R10)
+246,debian/017_askgod.Dockerfile,debian,hadolint,DL3007,1,Using latest is prone to errors if the image will ever update. Pin the version explicitly to a release tag,TP,тег latest (R03)
+727,debian/024_wasmstore.Dockerfile,debian,trivy,DS-0010,7,RUN using 'sudo',TP,sudo (R10)
+603,alt/019_build_kernel_altlinux.Dockerfile,alt,trivy,DS-0026,,No HEALTHCHECK defined,TP,нет HEALTHCHECK (R14)
+955,debian/036_odek_docker.Dockerfile,debian,semgrep_custom,ru-from-without-digest,72,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа,SKIP,R04 информационное срабатывает на всех вне основной оценки
+787,alt/026_python_altinstall_alt1.Dockerfile,alt,semgrep_std,missing-user-entrypoint,16,"By not specifying a USER, a program in the container may run as 'root'. This is a security hazard. If an attacker can control a process running as root, they may have control over the container. Ensure that the last USER in a Dockerfile is a USER other than 'root'.",TP,нет USER перед ENTRYPOINT (R01)
+767,debian/035_docker_debian_repository.Dockerfile,debian,trivy,DS-0005,25,ADD instead of COPY,TP,ADD вместо COPY (R09)
+758,debian/035_docker_debian_repository.Dockerfile,debian,trivy,DS-0001,1,':latest' tag used,TP,latest (R03)
+821,debian/033_vaquero.Dockerfile,debian,semgrep_std,missing-user,13,"By not specifying a USER, a program in the container may run as 'root'. This is a security hazard. If an attacker can control a process running as root, they may have control over the container. Ensure that the last USER in a Dockerfile is a USER other than 'root'.",TP,нет USER (R01)
+586,alt/015_salt_ci_containers_mirrors_altlinux_10_dockerfile.Dockerfile,alt,trivy,DS-0026,,No HEALTHCHECK defined,TP,нет HEALTHCHECK (R14)
+47,alt/014_alt_buildovich.Dockerfile,alt,hadolint,DL3059,12,Multiple consecutive `RUN` instructions. Consider consolidation.,SKIP,стиль (объединение RUN) вне требований
+843,alt/018_bulkconftool.Dockerfile,alt,semgrep_custom,ru-from-without-digest,1,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа,SKIP,R04 информационное срабатывает на всех вне основной оценки
+284,debian/024_wasmstore.Dockerfile,debian,hadolint,DL3004,7,Do not use sudo as it leads to unpredictable behavior. Use a tool like gosu to enforce root,TP,sudo (R10)
+469,debian/010_gtfsort.Dockerfile,debian,checkov,CKV_DOCKER_2,1,Ensure that HEALTHCHECK instructions have been added to container images,TP,нет HEALTHCHECK (R14)
+596,alt/017_docker_openuds_openuds_server.Dockerfile,alt,trivy,DS-0029,7,'apt-get' missing '--no-install-recommends',FP,--no-install-recommends неприменим на apt-rpm (листинг 2)
+632,alt/026_python_altinstall_alt1.Dockerfile,alt,trivy,DS-0002,,Image user should not be 'root',TP,root (R01)
+578,alt/011_smas.Dockerfile,alt,trivy,DS-0029,2,'apt-get' missing '--no-install-recommends',FP,--no-install-recommends неприменим на apt-rpm (листинг 2)
+303,debian/026_imggen.Dockerfile,debian,hadolint,DL3047,7,Avoid use of wget without progress bar. Use `wget --progress=dot:giga <url>`. Or consider using `-q` or `-nv` (shorthands for `--quiet` or `--no-verbose`).,SKIP,стиль (wget progress) вне требований
+792,alt/035_testgres.Dockerfile,alt,semgrep_std,missing-user,123,"By not specifying a USER, a program in the container may run as 'root'. This is a security hazard. If an attacker can control a process running as root, they may have control over the container. Ensure that the last USER in a Dockerfile is a USER other than 'root'.",TP,нет USER (R01)
+274,debian/020_odict.Dockerfile,debian,hadolint,DL3008,5,Pin versions in apt get install. Instead of `apt-get install <package>` use `apt-get install <package>=<version>`,TP,закрепление версии применимо (R13)
+84,alt/019_build_kernel_altlinux.Dockerfile,alt,hadolint,DL3008,11,Pin versions in apt get install. Instead of `apt-get install <package>` use `apt-get install <package>=<version>`,FP,apt-rpm: иной формат версии (листинг 3)
+580,alt/012_squidfw_docker.Dockerfile,alt,trivy,DS-0026,,No HEALTHCHECK defined,TP,нет HEALTHCHECK (R14)
+230,debian/014_lua_ci.Dockerfile,debian,hadolint,DL4006,131,"Set the SHELL option -o pipefail before RUN with a pipe in it. If you are using /bin/sh in an alpine image or if your shell is symlinked to busybox then consider explicitly setting your SHELL to /bin/ash, or disable this check",SKIP,стиль (pipefail) вне требований
+770,debian/035_docker_debian_repository.Dockerfile,debian,trivy,DS-0026,,No HEALTHCHECK defined,TP,нет HEALTHCHECK (R14)
+585,alt/015_salt_ci_containers_mirrors_altlinux_10_dockerfile.Dockerfile,alt,trivy,DS-0017,2,'RUN <package-manager> update' instruction alone,TP,apt update отдельно (R15)
+685,debian/007_nipe.Dockerfile,debian,trivy,DS-0026,,No HEALTHCHECK defined,TP,нет HEALTHCHECK (R14)
+917,debian/015_openrowingmonitor_esp32s3_zephyros.Dockerfile,debian,semgrep_custom,ru-ssh-in-image,102,В образе открыт или установлен SSH (EXPOSE 22 / openssh-server),TP,SSH в образе (R12)
+118,alt/022_energy_rms_rms_web.Dockerfile,alt,hadolint,DL3015,5,Avoid additional packages by specifying `--no-install-recommends`,FP,флаг --no-install-recommends не поддерживается (листинг 2)
+350,debian/035_docker_debian_repository.Dockerfile,debian,hadolint,DL3009,6,Delete the apt lists (/var/lib/apt/lists) after installing something,TP,удалить apt lists применимо (листинг 5)
+763,debian/035_docker_debian_repository.Dockerfile,debian,trivy,DS-0005,41,ADD instead of COPY,TP,ADD вместо COPY (R09)
+151,alt/027_virtualization_images_virt_handler_debug_dlv_dockerfile.Dockerfile,alt,hadolint,DL3009,62,Delete the apt lists (/var/lib/apt/lists) after installing something,TP,удалить apt lists применимо (листинг 5)
+390,debian/029_idsvr_docker_11_5_2_debian_slim.Dockerfile,debian,checkov,CKV_DOCKER_2,1,Ensure that HEALTHCHECK instructions have been added to container images,TP,нет HEALTHCHECK (R14)
+75,alt/018_bulkconftool.Dockerfile,alt,hadolint,DL3013,14,Pin versions in pip. Instead of `pip install <package>` use `pip install <package>==<version>` or `pip install --requirement <requirements file>`,TP,закрепление версий pip (R13/целостность)
+417,alt/015_salt_ci_containers_mirrors_altlinux_10_dockerfile.Dockerfile,alt,checkov,CKV_DOCKER_2,1,Ensure that HEALTHCHECK instructions have been added to container images,TP,нет HEALTHCHECK (R14)
+41,alt/011_smas.Dockerfile,alt,hadolint,DL3003,6,Use WORKDIR to switch to a directory,SKIP,WORKDIR вместо cd (стиль)
+696,debian/014_lua_ci.Dockerfile,debian,trivy,DS-0026,,No HEALTHCHECK defined,TP,нет HEALTHCHECK (R14)
+656,alt/033_runawfe_free_installer_docker.Dockerfile,alt,trivy,DS-0026,,No HEALTHCHECK defined,TP,нет HEALTHCHECK (R14)
+766,debian/035_docker_debian_repository.Dockerfile,debian,trivy,DS-0005,40,ADD instead of COPY,TP,ADD вместо COPY (R09)
+594,alt/017_docker_openuds_openuds_server.Dockerfile,alt,trivy,DS-0022,2,Deprecated MAINTAINER used,SKIP,MAINTAINER устарел (стиль)
+641,alt/027_virtualization_images_virt_handler_debug_dlv_dockerfile.Dockerfile,alt,trivy,DS-0029,62,'apt-get' missing '--no-install-recommends',FP,--no-install-recommends неприменим на apt-rpm (листинг 2)
+501,debian/002_espy.Dockerfile,debian,checkov,CKV_DOCKER_3,1,Ensure that a user for the container has been created,TP,нет USER (R01)
+629,alt/025_technostrelka_pobeda_backend_gateway_service.Dockerfile,alt,trivy,DS-0017,7,'RUN <package-manager> update' instruction alone,TP,apt update отдельно (R15)
+299,debian/025_pd_agent.Dockerfile,debian,hadolint,DL3066,55,Non-numeric user-id may not be resolvable by host system,SKIP,стиль (числовой UID) вне требований
+733,debian/025_pd_agent.Dockerfile,debian,trivy,DS-0029,3,'apt-get' missing '--no-install-recommends',TP,--no-install-recommends применимо (R13)
+349,debian/035_docker_debian_repository.Dockerfile,debian,hadolint,DL3007,1,Using latest is prone to errors if the image will ever update. Pin the version explicitly to a release tag,TP,тег latest (R03)
+347,debian/034_aligned_layer_docker_foundry_dockerfile.Dockerfile,debian,hadolint,DL3027,7,"Do not use apt as it is meant to be an end-user tool, use apt-get or apt-cache instead",SKIP,apt вместо apt-get (стиль)
+377,debian/012_yozefu.Dockerfile,debian,checkov,CKV_DOCKER_2,1,Ensure that HEALTHCHECK instructions have been added to container images,TP,нет HEALTHCHECK (R14)
+746,debian/031_arma3server.Dockerfile,debian,trivy,DS-0026,,No HEALTHCHECK defined,TP,нет HEALTHCHECK (R14)
+711,debian/018_openmrs_contrib_omop_etl_core.Dockerfile,debian,trivy,DS-0002,,Image user should not be 'root',TP,root (R01)
+775,alt/011_smas.Dockerfile,alt,semgrep_std,missing-user-entrypoint,7,"By not specifying a USER, a program in the container may run as 'root'. This is a security hazard. If an attacker can control a process running as root, they may have control over the container. Ensure that the last USER in a Dockerfile is a USER other than 'root'.",TP,нет USER перед ENTRYPOINT (R01)
+880,alt/035_testgres.Dockerfile,alt,semgrep_custom,ru-ssh-in-image,75,В образе открыт или установлен SSH (EXPOSE 22 / openssh-server),TP,SSH в образе (R12)
+275,debian/020_odict.Dockerfile,debian,hadolint,DL3059,13,Multiple consecutive `RUN` instructions. Consider consolidation.,SKIP,стиль (объединение RUN) вне требований
+669,alt/036_ldview_qt_docker.Dockerfile,alt,trivy,DS-0001,1,':latest' tag used,TP,latest (R03)
+932,debian/024_wasmstore.Dockerfile,debian,semgrep_custom,ru-from-without-digest,5,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа,SKIP,R04 информационное срабатывает на всех вне основной оценки
+171,alt/034_management_errata.Dockerfile,alt,hadolint,DL3014,10,Use the `-y` switch to avoid manual input `apt-get -y install <package>`,SKIP,apt-get -y (стиль)
+174,alt/034_management_errata.Dockerfile,alt,hadolint,DL3046,10,`useradd` without flag `-l` and high UID will result in excessively large Image.,SKIP,useradd большой UID размер образа (вне R01-R16)
+137,alt/026_python_altinstall_alt1.Dockerfile,alt,hadolint,DL3036,13,`zypper clean` missing after zypper use.,TP,кэш zypper не очищен (R13)
+87,alt/019_build_kernel_altlinux.Dockerfile,alt,hadolint,DL3008,14,Pin versions in apt get install. Instead of `apt-get install <package>` use `apt-get install <package>=<version>`,FP,apt-rpm: иной формат версии (листинг 3)
+42,alt/012_squidfw_docker.Dockerfile,alt,hadolint,DL3025,5,Use arguments JSON notation for CMD and ENTRYPOINT arguments,SKIP,JSON-форма CMD/ENTRYPOINT (стиль)
+67,alt/017_docker_openuds_openuds_server.Dockerfile,alt,hadolint,DL3008,7,Pin versions in apt get install. Instead of `apt-get install <package>` use `apt-get install <package>=<version>`,FP,apt-rpm: иной формат версии (листинг 3)
+241,debian/016_docker_repair_binacle_data_sources_318269097_dockerfile.Dockerfile,debian,hadolint,DL3008,5,Pin versions in apt get install. Instead of `apt-get install <package>` use `apt-get install <package>=<version>`,TP,закрепление версии применимо (R13)
+546,alt/020_testgres.Dockerfile,alt,checkov,CKV2_DOCKER_1,7,Ensure that sudo isn't used,TP,sudo (R10)
+931,debian/024_wasmstore.Dockerfile,debian,semgrep_custom,ru-from-without-digest,1,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа,SKIP,R04 информационное срабатывает на всех вне основной оценки
+548,debian/024_wasmstore.Dockerfile,debian,checkov,CKV2_DOCKER_1,7,Ensure that sudo isn't used,TP,sudo (R10)
+836,alt/011_smas.Dockerfile,alt,semgrep_custom,ru-from-without-digest,1,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа,SKIP,R04 информационное срабатывает на всех вне основной оценки
+561,alt/005_flexberry.Dockerfile,alt,trivy,DS-0022,5,Deprecated MAINTAINER used,SKIP,MAINTAINER устарел (стиль)
+943,debian/028_kids_prep.Dockerfile,debian,semgrep_custom,ru-from-without-digest,33,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа,SKIP,R04 информационное срабатывает на всех вне основной оценки
+99,alt/020_testgres.Dockerfile,alt,hadolint,DL3059,55,Multiple consecutive `RUN` instructions. Consider consolidation.,SKIP,стиль (объединение RUN) вне требований
+927,debian/021_slu.Dockerfile,debian,semgrep_custom,ru-from-without-digest,1,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа,SKIP,R04 информационное срабатывает на всех вне основной оценки
+219,debian/009_base16_builder_go.Dockerfile,debian,hadolint,DL3008,2,Pin versions in apt get install. Instead of `apt-get install <package>` use `apt-get install <package>=<version>`,TP,закрепление версии применимо (R13)
+440,alt/008_daas_utils_daas_project_templates.Dockerfile,alt,checkov,CKV_DOCKER_6,3,Ensure that LABEL maintainer is used instead of MAINTAINER (deprecated),SKIP,деприкация MAINTAINER (стиль)
+348,debian/034_aligned_layer_docker_foundry_dockerfile.Dockerfile,debian,hadolint,DL4006,10,"Set the SHELL option -o pipefail before RUN with a pipe in it. If you are using /bin/sh in an alpine image or if your shell is symlinked to busybox then consider explicitly setting your SHELL to /bin/ash, or disable this check",SKIP,стиль (pipefail) вне требований
+139,alt/026_python_altinstall_alt1.Dockerfile,alt,hadolint,DL3037,13,Specify version with `zypper install -y <package>=<version>`.,TP,закрепление версий zypper (R13/целостность)
+577,alt/011_smas.Dockerfile,alt,trivy,DS-0029,3,'apt-get' missing '--no-install-recommends',FP,--no-install-recommends неприменим на apt-rpm (листинг 2)
+336,debian/033_vaquero.Dockerfile,debian,hadolint,DL3008,6,Pin versions in apt get install. Instead of `apt-get install <package>` use `apt-get install <package>=<version>`,TP,закрепление версии применимо (R13)
+701,debian/015_openrowingmonitor_esp32s3_zephyros.Dockerfile,debian,trivy,DS-0013,149,'RUN cd ...' to change directory,SKIP,RUN cd вместо WORKDIR (стиль)
+161,alt/031_testgres_os_ops.Dockerfile,alt,hadolint,DL3015,25,Avoid additional packages by specifying `--no-install-recommends`,FP,флаг --no-install-recommends не поддерживается (листинг 2)
+717,debian/020_odict.Dockerfile,debian,trivy,DS-0001,16,':latest' tag used,TP,latest (R03)
+289,debian/024_wasmstore.Dockerfile,debian,hadolint,DL3059,16,Multiple consecutive `RUN` instructions. Consider consolidation.,SKIP,стиль (объединение RUN) вне требований
+412,alt/027_virtualization_images_virt_handler_debug_dlv_dockerfile.Dockerfile,alt,checkov,CKV_DOCKER_2,1,Ensure that HEALTHCHECK instructions have been added to container images,TP,нет HEALTHCHECK (R14)
+627,alt/024_parent_bundles_linux_altlinux.Dockerfile,alt,trivy,DS-0002,,Image user should not be 'root',TP,root (R01)
+334,debian/032_docker_repair_binacle_data_sources_252766867_dockerfile.Dockerfile,debian,hadolint,DL3059,28,Multiple consecutive `RUN` instructions. Consider consolidation.,SKIP,стиль (объединение RUN) вне требований
+760,debian/035_docker_debian_repository.Dockerfile,debian,trivy,DS-0004,54,Port 22 exposed,TP,порт 22 (R12)
+954,debian/036_odek_docker.Dockerfile,debian,semgrep_custom,ru-from-without-digest,31,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа,SKIP,R04 информационное срабатывает на всех вне основной оценки
+788,alt/027_virtualization_images_virt_handler_debug_dlv_dockerfile.Dockerfile,alt,semgrep_std,missing-user-entrypoint,82,"By not specifying a USER, a program in the container may run as 'root'. This is a security hazard. If an attacker can control a process running as root, they may have control over the container. Ensure that the last USER in a Dockerfile is a USER other than 'root'.",TP,нет USER перед ENTRYPOINT (R01)
+883,debian/001_chamsae.Dockerfile,debian,semgrep_custom,ru-from-without-digest,5,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа,SKIP,R04 информационное срабатывает на всех вне основной оценки
+935,debian/025_pd_agent.Dockerfile,debian,semgrep_custom,ru-from-without-digest,1,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа,SKIP,R04 информационное срабатывает на всех вне основной оценки
+107,alt/020_testgres.Dockerfile,alt,hadolint,DL3059,88,Multiple consecutive `RUN` instructions. Consider consolidation.,SKIP,стиль (объединение RUN) вне требований
+505,debian/020_odict.Dockerfile,debian,checkov,CKV_DOCKER_2,1,Ensure that HEALTHCHECK instructions have been added to container images,TP,нет HEALTHCHECK (R14)
+199,alt/035_testgres.Dockerfile,alt,hadolint,DL3059,89,Multiple consecutive `RUN` instructions. Consider consolidation.,SKIP,стиль (объединение RUN) вне требований
+923,debian/019_mosquitto_go_auth_oauth2.Dockerfile,debian,semgrep_custom,ru-from-without-digest,55,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа,SKIP,R04 информационное срабатывает на всех вне основной оценки
+934,debian/024_wasmstore.Dockerfile,debian,semgrep_custom,ru-from-without-digest,22,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа,SKIP,R04 информационное срабатывает на всех вне основной оценки
+588,alt/016_docker_openuds_openuds_tunnel.Dockerfile,alt,trivy,DS-0002,,Image user should not be 'root',TP,root (R01)
+796,debian/003_denondj_eaas_server.Dockerfile,debian,semgrep_std,missing-user,23,"By not specifying a USER, a program in the container may run as 'root'. This is a security hazard. If an attacker can control a process running as root, they may have control over the container. Ensure that the last USER in a Dockerfile is a USER other than 'root'.",TP,нет USER (R01)
+102,alt/020_testgres.Dockerfile,alt,hadolint,DL3015,64,Avoid additional packages by specifying `--no-install-recommends`,FP,флаг --no-install-recommends не поддерживается (листинг 2)
+356,debian/035_docker_debian_repository.Dockerfile,debian,hadolint,DL3001,21,"For some bash commands it makes no sense running them in a Docker container like `ssh`, `vim`, `shutdown`, `service`, `ps`, `free`, `top`, `kill`, `mount`, `ifconfig`",SKIP,команды ssh/vim в контейнере (эксплуатационное)
+206,debian/002_espy.Dockerfile,debian,hadolint,DL3000,10,Use absolute WORKDIR,SKIP,абсолютный WORKDIR (стиль)
+388,debian/003_denondj_eaas_server.Dockerfile,debian,checkov,CKV_DOCKER_2,1,Ensure that HEALTHCHECK instructions have been added to container images,TP,нет HEALTHCHECK (R14)
+675,debian/002_espy.Dockerfile,debian,trivy,DS-0009,10,WORKDIR path not absolute,SKIP,абсолютный WORKDIR (стиль)
+522,debian/019_mosquitto_go_auth_oauth2.Dockerfile,debian,checkov,CKV_DOCKER_9,66,Ensure that APT isn't used,SKIP,apt вместо apt-get (стиль)
+638,alt/027_virtualization_images_virt_handler_debug_dlv_dockerfile.Dockerfile,alt,trivy,DS-0017,14,'RUN <package-manager> update' instruction alone,TP,apt update отдельно (R15)
+176,alt/034_management_errata.Dockerfile,alt,hadolint,DL3059,46,Multiple consecutive `RUN` instructions. Consider consolidation.,SKIP,стиль (объединение RUN) вне требований
+472,alt/026_python_altinstall_alt1.Dockerfile,alt,checkov,CKV_DOCKER_3,1,Ensure that a user for the container has been created,TP,нет USER (R01)
+791,alt/035_testgres.Dockerfile,alt,semgrep_std,missing-user-entrypoint,114,"By not specifying a USER, a program in the container may run as 'root'. This is a security hazard. If an attacker can control a process running as root, they may have control over the container. Ensure that the last USER in a Dockerfile is a USER other than 'root'.",TP,нет USER перед ENTRYPOINT (R01)
+223,debian/011_umaxica_apps_cdk.Dockerfile,debian,hadolint,DL3008,45,Pin versions in apt get install. Instead of `apt-get install <package>` use `apt-get install <package>=<version>`,TP,закрепление версии применимо (R13)
+605,alt/019_build_kernel_altlinux.Dockerfile,alt,trivy,DS-0029,5,'apt-get' missing '--no-install-recommends',FP,--no-install-recommends неприменим на apt-rpm (листинг 2)
+39,alt/011_smas.Dockerfile,alt,hadolint,DL3003,5,Use WORKDIR to switch to a directory,SKIP,WORKDIR вместо cd (стиль)
+842,alt/017_docker_openuds_openuds_server.Dockerfile,alt,semgrep_custom,ru-from-without-digest,1,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа,SKIP,R04 информационное срабатывает на всех вне основной оценки
+9,alt/004_daas_utils_daas_project_templates.Dockerfile,alt,hadolint,DL1000,8,"unexpected '{'
+expecting '#', '\', ADD, ARG, CMD, COPY, ENTRYPOINT, ENV, EXPOSE, FROM, HEALTHCHECK, LABEL, MAINTAINER, ONBUILD, RUN, SHELL, STOPSIGNAL, USER, VOLUME, WORKDIR, a pragma, at least one space, or end of input",SKIP,ошибка парсинга шаблона (не Dockerfile-дефект)
+134,alt/026_python_altinstall_alt1.Dockerfile,alt,hadolint,DL3036,4,`zypper clean` missing after zypper use.,TP,кэш zypper не очищен (R13)
+259,debian/018_openmrs_contrib_omop_etl_core.Dockerfile,debian,hadolint,DL3059,21,Multiple consecutive `RUN` instructions. Consider consolidation.,SKIP,стиль (объединение RUN) вне требований
+579,alt/012_squidfw_docker.Dockerfile,alt,trivy,DS-0002,,Image user should not be 'root',TP,root (R01)
+892,debian/004_sandopolis.Dockerfile,debian,semgrep_custom,ru-from-without-digest,49,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа,SKIP,R04 информационное срабатывает на всех вне основной оценки
+163,alt/031_testgres_os_ops.Dockerfile,alt,hadolint,DL3006,33,Always tag the version of an image explicitly,TP,образ без тега (R03)
+874,alt/035_testgres.Dockerfile,alt,semgrep_custom,ru-from-without-digest,5,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа,SKIP,R04 информационное срабатывает на всех вне основной оценки
+318,debian/031_arma3server.Dockerfile,debian,hadolint,DL3008,7,Pin versions in apt get install. Instead of `apt-get install <package>` use `apt-get install <package>=<version>`,TP,закрепление версии применимо (R13)
+79,alt/019_build_kernel_altlinux.Dockerfile,alt,hadolint,DL3009,4,Delete the apt lists (/var/lib/apt/lists) after installing something,TP,удалить apt lists применимо (листинг 5)
+860,alt/027_virtualization_images_virt_handler_debug_dlv_dockerfile.Dockerfile,alt,semgrep_custom,ru-from-without-digest,10,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа,SKIP,R04 информационное срабатывает на всех вне основной оценки
+314,debian/028_kids_prep.Dockerfile,debian,hadolint,DL3066,60,Non-numeric user-id may not be resolvable by host system,SKIP,стиль (числовой UID) вне требований
+49,alt/014_alt_buildovich.Dockerfile,alt,hadolint,DL3059,16,Multiple consecutive `RUN` instructions. Consider consolidation.,SKIP,стиль (объединение RUN) вне требований
+218,debian/008_ntpd_rs.Dockerfile,debian,hadolint,DL3027,37,"Do not use apt as it is meant to be an end-user tool, use apt-get or apt-cache instead",SKIP,apt вместо apt-get (стиль)
+129,alt/025_technostrelka_pobeda_backend_gateway_service.Dockerfile,alt,hadolint,DL3013,9,Pin versions in pip. Instead of `pip install <package>` use `pip install <package>==<version>` or `pip install --requirement <requirements file>`,TP,закрепление версий pip (R13/целостность)
+306,debian/026_imggen.Dockerfile,debian,hadolint,DL3015,25,Avoid additional packages by specifying `--no-install-recommends`,TP,--no-install-recommends применимо (R13)
+61,alt/016_docker_openuds_openuds_tunnel.Dockerfile,alt,hadolint,DL4000,2,MAINTAINER is deprecated,SKIP,MAINTAINER устарел (стиль)
+709,debian/017_askgod.Dockerfile,debian,trivy,DS-0026,,No HEALTHCHECK defined,TP,нет HEALTHCHECK (R14)
+647,alt/031_testgres_os_ops.Dockerfile,alt,trivy,DS-0002,,Image user should not be 'root',TP,root (R01)
+942,debian/028_kids_prep.Dockerfile,debian,semgrep_custom,ru-from-without-digest,7,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа,SKIP,R04 информационное срабатывает на всех вне основной оценки
+329,debian/032_docker_repair_binacle_data_sources_252766867_dockerfile.Dockerfile,debian,hadolint,DL3059,22,Multiple consecutive `RUN` instructions. Consider consolidation.,SKIP,стиль (объединение RUN) вне требований
+590,alt/016_docker_openuds_openuds_tunnel.Dockerfile,alt,trivy,DS-0026,,No HEALTHCHECK defined,TP,нет HEALTHCHECK (R14)
+692,debian/011_umaxica_apps_cdk.Dockerfile,debian,trivy,DS-0026,,No HEALTHCHECK defined,TP,нет HEALTHCHECK (R14)
+405,alt/029_runawfe_free_installer_docker.Dockerfile,alt,checkov,CKV_DOCKER_3,1,Ensure that a user for the container has been created,TP,нет USER (R01)
+920,debian/017_askgod.Dockerfile,debian,semgrep_custom,ru-from-without-digest,8,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа,SKIP,R04 информационное срабатывает на всех вне основной оценки
+665,alt/035_testgres.Dockerfile,alt,trivy,DS-0026,,No HEALTHCHECK defined,TP,нет HEALTHCHECK (R14)
+537,debian/016_docker_repair_binacle_data_sources_318269097_dockerfile.Dockerfile,debian,checkov,CKV_DOCKER_4,10,Ensure that COPY is used instead of ADD in Dockerfiles,TP,ADD вместо COPY (R09)
+229,debian/014_lua_ci.Dockerfile,debian,hadolint,SC3014,105,"In POSIX sh, == in place of = is undefined.",SKIP,ShellCheck == в sh (стиль)
+462,debian/006_geniuz.Dockerfile,debian,checkov,CKV_DOCKER_2,1,Ensure that HEALTHCHECK instructions have been added to container images,TP,нет HEALTHCHECK (R14)
+529,alt/022_energy_rms_rms_web.Dockerfile,alt,checkov,CKV_DOCKER_2,1,Ensure that HEALTHCHECK instructions have been added to container images,TP,нет HEALTHCHECK (R14)
+646,alt/030_admx_lint.Dockerfile,alt,trivy,DS-0029,4,'apt-get' missing '--no-install-recommends',FP,--no-install-recommends неприменим на apt-rpm (листинг 2)
+226,debian/013_scrobblr.Dockerfile,debian,hadolint,DL3008,30,Pin versions in apt get install. Instead of `apt-get install <package>` use `apt-get install <package>=<version>`,TP,закрепление версии применимо (R13)
+558,alt/003_dev_playbooks_alt_wrk_molecule_default.Dockerfile,alt,trivy,DS-0026,,No HEALTHCHECK defined,TP,нет HEALTHCHECK (R14)
+851,alt/020_testgres.Dockerfile,alt,semgrep_custom,ru-ssh-in-image,74,В образе открыт или установлен SSH (EXPOSE 22 / openssh-server),TP,SSH в образе (R12)
+695,debian/014_lua_ci.Dockerfile,debian,trivy,DS-0002,,Image user should not be 'root',TP,root (R01)
+519,alt/018_bulkconftool.Dockerfile,alt,checkov,CKV_DOCKER_3,1,Ensure that a user for the container has been created,TP,нет USER (R01)
+928,debian/021_slu.Dockerfile,debian,semgrep_custom,ru-from-without-digest,12,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа,SKIP,R04 информационное срабатывает на всех вне основной оценки
+165,alt/031_testgres_os_ops.Dockerfile,alt,hadolint,DL3059,41,Multiple consecutive `RUN` instructions. Consider consolidation.,SKIP,стиль (объединение RUN) вне требований
+37,alt/011_smas.Dockerfile,alt,hadolint,DL3015,3,Avoid additional packages by specifying `--no-install-recommends`,FP,флаг --no-install-recommends не поддерживается (листинг 2)
+150,alt/027_virtualization_images_virt_handler_debug_dlv_dockerfile.Dockerfile,alt,hadolint,DL3008,62,Pin versions in apt get install. Instead of `apt-get install <package>` use `apt-get install <package>=<version>`,FP,apt-rpm: иной формат версии (листинг 3)
+407,debian/028_kids_prep.Dockerfile,debian,checkov,CKV_DOCKER_2,1,Ensure that HEALTHCHECK instructions have been added to container images,TP,нет HEALTHCHECK (R14)
+19,alt/006_flexemu_docker_cmake_altlinux.Dockerfile,alt,hadolint,DL3066,28,Non-numeric user-id may not be resolvable by host system,SKIP,стиль (числовой UID) вне требований
+231,debian/015_openrowingmonitor_esp32s3_zephyros.Dockerfile,debian,hadolint,DL3064,6,Potentially sensitive data should not be used in the `ARG` or `ENV` commands,TP,секрет в ENV/ARG (R02)
+22,alt/010_quakelive_local_ratings_tests.Dockerfile,alt,hadolint,DL3008,3,Pin versions in apt get install. Instead of `apt-get install <package>` use `apt-get install <package>=<version>`,FP,apt-rpm: иной формат версии (листинг 3)
+443,debian/018_openmrs_contrib_omop_etl_core.Dockerfile,debian,checkov,CKV_DOCKER_2,1,Ensure that HEALTHCHECK instructions have been added to container images,TP,нет HEALTHCHECK (R14)
+621,alt/022_energy_rms_rms_web.Dockerfile,alt,trivy,DS-0026,,No HEALTHCHECK defined,TP,нет HEALTHCHECK (R14)
+941,debian/027_web_frameworks_zig.Dockerfile,debian,semgrep_custom,ru-from-without-digest,36,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа,SKIP,R04 информационное срабатывает на всех вне основной оценки
+523,debian/019_mosquitto_go_auth_oauth2.Dockerfile,debian,checkov,CKV_DOCKER_2,1,Ensure that HEALTHCHECK instructions have been added to container images,TP,нет HEALTHCHECK (R14)
+260,debian/018_openmrs_contrib_omop_etl_core.Dockerfile,debian,hadolint,DL3013,21,Pin versions in pip. Instead of `pip install <package>` use `pip install <package>==<version>` or `pip install --requirement <requirements file>`,TP,закрепление версий pip (R13/целостность)
+112,alt/021_unsafeopenssl_docker_alt_sisyphus.Dockerfile,alt,hadolint,SC1083,19,This } is literal. Check expression (missing ;/\n?) or quote it.,SKIP,ShellCheck литеральная скобка (стиль)
+265,debian/019_mosquitto_go_auth_oauth2.Dockerfile,debian,hadolint,DL3059,44,Multiple consecutive `RUN` instructions. Consider consolidation.,SKIP,стиль (объединение RUN) вне требований
+193,alt/035_testgres.Dockerfile,alt,hadolint,DL3006,63,Always tag the version of an image explicitly,TP,образ без тега (R03)
+432,alt/010_quakelive_local_ratings_tests.Dockerfile,alt,checkov,CKV_DOCKER_2,1,Ensure that HEALTHCHECK instructions have been added to container images,TP,нет HEALTHCHECK (R14)
+352,debian/035_docker_debian_repository.Dockerfile,debian,hadolint,DL3015,10,Avoid additional packages by specifying `--no-install-recommends`,TP,--no-install-recommends применимо (R13)
+396,alt/013_daas_utils_daas_project_templates.Dockerfile,alt,checkov,CKV_DOCKER_3,1,Ensure that a user for the container has been created,TP,нет USER (R01)
+320,debian/031_arma3server.Dockerfile,debian,hadolint,DL3042,32,Avoid use of cache directory with pip. Use `pip install --no-cache-dir <package>`,TP,кэш pip не очищен (R13)
+25,alt/010_quakelive_local_ratings_tests.Dockerfile,alt,hadolint,DL3015,14,Avoid additional packages by specifying `--no-install-recommends`,FP,флаг --no-install-recommends не поддерживается (листинг 2)
+117,alt/022_energy_rms_rms_web.Dockerfile,alt,hadolint,DL3008,5,Pin versions in apt get install. Instead of `apt-get install <package>` use `apt-get install <package>=<version>`,FP,apt-rpm: иной формат версии (листинг 3)
+486,debian/035_docker_debian_repository.Dockerfile,debian,checkov,CKV_DOCKER_4,48,Ensure that COPY is used instead of ADD in Dockerfiles,TP,ADD вместо COPY (R09)
+509,debian/015_openrowingmonitor_esp32s3_zephyros.Dockerfile,debian,checkov,CKV_DOCKER_3,1,Ensure that a user for the container has been created,TP,нет USER (R01)
+330,debian/032_docker_repair_binacle_data_sources_252766867_dockerfile.Dockerfile,debian,hadolint,DL3059,23,Multiple consecutive `RUN` instructions. Consider consolidation.,SKIP,стиль (объединение RUN) вне требований
+852,alt/021_unsafeopenssl_docker_alt_sisyphus.Dockerfile,alt,semgrep_custom,ru-from-without-digest,8,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа,SKIP,R04 информационное срабатывает на всех вне основной оценки
+466,alt/002_daas_utils_daas_project_templates.Dockerfile,alt,checkov,CKV_DOCKER_3,1,Ensure that a user for the container has been created,TP,нет USER (R01)
+302,debian/026_imggen.Dockerfile,debian,hadolint,DL3003,7,Use WORKDIR to switch to a directory,SKIP,WORKDIR вместо cd (стиль)
+878,alt/035_testgres.Dockerfile,alt,semgrep_custom,ru-from-without-digest,63,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа,SKIP,R04 информационное срабатывает на всех вне основной оценки
+664,alt/035_testgres.Dockerfile,alt,trivy,DS-0004,76,Port 22 exposed,TP,порт 22 (R12)
+280,debian/023_ows_hackathlon.Dockerfile,debian,hadolint,DL3008,5,Pin versions in apt get install. Instead of `apt-get install <package>` use `apt-get install <package>=<version>`,TP,закрепление версии применимо (R13)
+673,debian/001_chamsae.Dockerfile,debian,trivy,DS-0026,,No HEALTHCHECK defined,TP,нет HEALTHCHECK (R14)
+824,alt/001_actions_alt_linux.Dockerfile,alt,semgrep_custom,alt-repo-without-key,3,ALT Linux: строка репозитория apt-rpm без ключа проверки подписи в квадратных скобках (rpm <url> ... вместо rpm [p10] <url> ...),TP,ALT репозиторий без ключа (R06)
+907,debian/012_yozefu.Dockerfile,debian,semgrep_custom,ru-from-without-digest,18,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа,SKIP,R04 информационное срабатывает на всех вне основной оценки
+765,debian/035_docker_debian_repository.Dockerfile,debian,trivy,DS-0005,42,ADD instead of COPY,TP,ADD вместо COPY (R09)
+164,alt/031_testgres_os_ops.Dockerfile,alt,hadolint,DL3059,38,Multiple consecutive `RUN` instructions. Consider consolidation.,SKIP,стиль (объединение RUN) вне требований
+172,alt/034_management_errata.Dockerfile,alt,hadolint,DL4006,10,"Set the SHELL option -o pipefail before RUN with a pipe in it. If you are using /bin/sh in an alpine image or if your shell is symlinked to busybox then consider explicitly setting your SHELL to /bin/ash, or disable this check",SKIP,стиль (pipefail) вне требований
+72,alt/018_bulkconftool.Dockerfile,alt,hadolint,DL3008,9,Pin versions in apt get install. Instead of `apt-get install <package>` use `apt-get install <package>=<version>`,FP,apt-rpm: иной формат версии (листинг 3)
+298,debian/025_pd_agent.Dockerfile,debian,hadolint,DL3008,35,Pin versions in apt get install. Instead of `apt-get install <package>` use `apt-get install <package>=<version>`,TP,закрепление версии применимо (R13)
+813,debian/023_ows_hackathlon.Dockerfile,debian,semgrep_std,missing-user,23,"By not specifying a USER, a program in the container may run as 'root'. This is a security hazard. If an attacker can control a process running as root, they may have control over the container. Ensure that the last USER in a Dockerfile is a USER other than 'root'.",TP,нет USER (R01)
+190,alt/035_testgres.Dockerfile,alt,hadolint,DL3059,52,Multiple consecutive `RUN` instructions. Consider consolidation.,SKIP,стиль (объединение RUN) вне требований
+640,alt/027_virtualization_images_virt_handler_debug_dlv_dockerfile.Dockerfile,alt,trivy,DS-0029,16,'apt-get' missing '--no-install-recommends',FP,--no-install-recommends неприменим на apt-rpm (листинг 2)
+113,alt/021_unsafeopenssl_docker_alt_sisyphus.Dockerfile,alt,hadolint,DL3015,33,Avoid additional packages by specifying `--no-install-recommends`,FP,флаг --no-install-recommends не поддерживается (листинг 2)
+809,debian/020_odict.Dockerfile,debian,semgrep_std,missing-user-entrypoint,24,"By not specifying a USER, a program in the container may run as 'root'. This is a security hazard. If an attacker can control a process running as root, they may have control over the container. Ensure that the last USER in a Dockerfile is a USER other than 'root'.",TP,нет USER перед ENTRYPOINT (R01)
+256,debian/018_openmrs_contrib_omop_etl_core.Dockerfile,debian,hadolint,DL3042,20,Avoid use of cache directory with pip. Use `pip install --no-cache-dir <package>`,TP,кэш pip не очищен (R13)
+288,debian/024_wasmstore.Dockerfile,debian,hadolint,DL3004,13,Do not use sudo as it leads to unpredictable behavior. Use a tool like gosu to enforce root,TP,sudo (R10)
+15,alt/005_flexberry.Dockerfile,alt,hadolint,DL3025,14,Use arguments JSON notation for CMD and ENTRYPOINT arguments,SKIP,JSON-форма CMD/ENTRYPOINT (стиль)
+464,alt/002_daas_utils_daas_project_templates.Dockerfile,alt,checkov,CKV_DOCKER_6,3,Ensure that LABEL maintainer is used instead of MAINTAINER (deprecated),SKIP,деприкация MAINTAINER (стиль)
+18,alt/006_flexemu_docker_cmake_altlinux.Dockerfile,alt,hadolint,DL3015,6,Avoid additional packages by specifying `--no-install-recommends`,FP,флаг --no-install-recommends не поддерживается (листинг 2)
+86,alt/019_build_kernel_altlinux.Dockerfile,alt,hadolint,DL3059,11,Multiple consecutive `RUN` instructions. Consider consolidation.,SKIP,стиль (объединение RUN) вне требований
+73,alt/018_bulkconftool.Dockerfile,alt,hadolint,DL3009,9,Delete the apt lists (/var/lib/apt/lists) after installing something,TP,удалить apt lists применимо (листинг 5)
+690,debian/010_gtfsort.Dockerfile,debian,trivy,DS-0002,,Image user should not be 'root',TP,root (R01)
+34,alt/011_smas.Dockerfile,alt,hadolint,DL3009,2,Delete the apt lists (/var/lib/apt/lists) after installing something,TP,удалить apt lists применимо (листинг 5)
+950,debian/035_docker_debian_repository.Dockerfile,debian,semgrep_custom,ru-from-without-digest,1,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа,SKIP,R04 информационное срабатывает на всех вне основной оценки
+565,alt/006_flexemu_docker_cmake_altlinux.Dockerfile,alt,trivy,DS-0029,6,'apt-get' missing '--no-install-recommends',FP,--no-install-recommends неприменим на apt-rpm (листинг 2)
+94,alt/020_testgres.Dockerfile,alt,hadolint,DL3008,27,Pin versions in apt get install. Instead of `apt-get install <package>` use `apt-get install <package>=<version>`,FP,apt-rpm: иной формат версии (листинг 3)
+186,alt/035_testgres.Dockerfile,alt,hadolint,DL3008,28,Pin versions in apt get install. Instead of `apt-get install <package>` use `apt-get install <package>=<version>`,FP,apt-rpm: иной формат версии (листинг 3)
+599,alt/018_bulkconftool.Dockerfile,alt,trivy,DS-0026,,No HEALTHCHECK defined,TP,нет HEALTHCHECK (R14)
+564,alt/006_flexemu_docker_cmake_altlinux.Dockerfile,alt,trivy,DS-0026,,No HEALTHCHECK defined,TP,нет HEALTHCHECK (R14)
+182,alt/034_management_errata.Dockerfile,alt,hadolint,DL3045,55,`COPY` to a relative destination without `WORKDIR` set.,SKIP,COPY без WORKDIR (стиль)
+651,alt/031_testgres_os_ops.Dockerfile,alt,trivy,DS-0029,6,'apt-get' missing '--no-install-recommends',FP,--no-install-recommends неприменим на apt-rpm (листинг 2)
+236,debian/015_openrowingmonitor_esp32s3_zephyros.Dockerfile,debian,hadolint,DL3013,81,Pin versions in pip. Instead of `pip install <package>` use `pip install <package>==<version>` or `pip install --requirement <requirements file>`,TP,закрепление версий pip (R13/целостность)
+29,alt/010_quakelive_local_ratings_tests.Dockerfile,alt,hadolint,DL3042,35,Avoid use of cache directory with pip. Use `pip install --no-cache-dir <package>`,TP,кэш pip не очищен (R13)
+615,alt/021_unsafeopenssl_docker_alt_sisyphus.Dockerfile,alt,trivy,DS-0005,15,ADD instead of COPY,TP,ADD вместо COPY (R09)
+470,debian/010_gtfsort.Dockerfile,debian,checkov,CKV_DOCKER_3,1,Ensure that a user for the container has been created,TP,нет USER (R01)
+340,debian/033_vaquero.Dockerfile,debian,hadolint,DL3059,12,Multiple consecutive `RUN` instructions. Consider consolidation.,SKIP,стиль (объединение RUN) вне требований
+628,alt/024_parent_bundles_linux_altlinux.Dockerfile,alt,trivy,DS-0026,,No HEALTHCHECK defined,TP,нет HEALTHCHECK (R14)
+639,alt/027_virtualization_images_virt_handler_debug_dlv_dockerfile.Dockerfile,alt,trivy,DS-0026,,No HEALTHCHECK defined,TP,нет HEALTHCHECK (R14)
+554,alt/001_actions_alt_linux.Dockerfile,alt,trivy,DS-0002,,Image user should not be 'root',TP,root (R01)
+552,debian/035_docker_debian_repository.Dockerfile,debian,checkov,CKV2_DOCKER_17,36,Ensure that 'chpasswd' is not used to set or remove passwords,TP,chpasswd задаёт пароль в образе (R02)
+2,alt/001_actions_alt_linux.Dockerfile,alt,hadolint,DL3008,4,Pin versions in apt get install. Instead of `apt-get install <package>` use `apt-get install <package>=<version>`,FP,apt-rpm: иной формат версии (листинг 3)
+355,debian/035_docker_debian_repository.Dockerfile,debian,hadolint,DL3059,19,Multiple consecutive `RUN` instructions. Consider consolidation.,SKIP,стиль (объединение RUN) вне требований
+857,alt/025_technostrelka_pobeda_backend_gateway_service.Dockerfile,alt,semgrep_custom,ru-from-without-digest,1,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа,SKIP,R04 информационное срабатывает на всех вне основной оценки
+366,debian/035_docker_debian_repository.Dockerfile,debian,hadolint,DL3020,41,Use COPY instead of ADD for files and folders,TP,ADD вместо COPY (R09)
+497,debian/022_musescore4_jack_docker.Dockerfile,debian,checkov,CKV_DOCKER_2,1,Ensure that HEALTHCHECK instructions have been added to container images,TP,нет HEALTHCHECK (R14)
+424,debian/017_askgod.Dockerfile,debian,checkov,CKV_DOCKER_7,1,Ensure the base image uses a non latest version tag,TP,latest/без тега (R03)
+517,debian/013_scrobblr.Dockerfile,debian,checkov,CKV_DOCKER_2,1,Ensure that HEALTHCHECK instructions have been added to container images,TP,нет HEALTHCHECK (R14)
+819,debian/030_docker_gunicorn.Dockerfile,debian,semgrep_std,missing-user-entrypoint,32,"By not specifying a USER, a program in the container may run as 'root'. This is a security hazard. If an attacker can control a process running as root, they may have control over the container. Ensure that the last USER in a Dockerfile is a USER other than 'root'.",TP,нет USER перед ENTRYPOINT (R01)
+568,alt/009_cmake_template_docker_alt_dockerfile.Dockerfile,alt,trivy,DS-0029,22,'apt-get' missing '--no-install-recommends',FP,--no-install-recommends неприменим на apt-rpm (листинг 2)
+584,alt/015_salt_ci_containers_mirrors_altlinux_10_dockerfile.Dockerfile,alt,trivy,DS-0002,,Image user should not be 'root',TP,root (R01)
+374,debian/036_odek_docker.Dockerfile,debian,hadolint,DL3008,153,Pin versions in apt get install. Instead of `apt-get install <package>` use `apt-get install <package>=<version>`,TP,закрепление версии применимо (R13)
+493,debian/031_arma3server.Dockerfile,debian,checkov,CKV_DOCKER_3,1,Ensure that a user for the container has been created,TP,нет USER (R01)
+58,alt/014_alt_buildovich.Dockerfile,alt,hadolint,DL3002,30,Last USER should not be root,TP,последний USER root (R01)
+437,alt/031_testgres_os_ops.Dockerfile,alt,checkov,CKV_DOCKER_1,35,Ensure port 22 is not exposed,TP,порт 22 (R12)
+211,debian/004_sandopolis.Dockerfile,debian,hadolint,DL3059,76,Multiple consecutive `RUN` instructions. Consider consolidation.,SKIP,стиль (объединение RUN) вне требований
+575,alt/011_smas.Dockerfile,alt,trivy,DS-0013,6,'RUN cd ...' to change directory,SKIP,RUN cd вместо WORKDIR (стиль)
+797,debian/004_sandopolis.Dockerfile,debian,semgrep_std,missing-user,91,"By not specifying a USER, a program in the container may run as 'root'. This is a security hazard. If an attacker can control a process running as root, they may have control over the container. Ensure that the last USER in a Dockerfile is a USER other than 'root'.",TP,нет USER (R01)
+532,alt/017_docker_openuds_openuds_server.Dockerfile,alt,checkov,CKV_DOCKER_6,2,Ensure that LABEL maintainer is used instead of MAINTAINER (deprecated),SKIP,деприкация MAINTAINER (стиль)
+133,alt/025_technostrelka_pobeda_backend_gateway_service.Dockerfile,alt,hadolint,DL3066,12,Non-numeric user-id may not be resolvable by host system,SKIP,стиль (числовой UID) вне требований
+525,alt/036_ldview_qt_docker.Dockerfile,alt,checkov,CKV_DOCKER_7,1,Ensure the base image uses a non latest version tag,TP,latest/без тега (R03)
+759,debian/035_docker_debian_repository.Dockerfile,debian,trivy,DS-0002,,Image user should not be 'root',TP,root (R01)
+393,alt/005_flexberry.Dockerfile,alt,checkov,CKV_DOCKER_3,1,Ensure that a user for the container has been created,TP,нет USER (R01)
+6,alt/003_dev_playbooks_alt_wrk_molecule_default.Dockerfile,alt,hadolint,DL3008,4,Pin versions in apt get install. Instead of `apt-get install <package>` use `apt-get install <package>=<version>`,FP,apt-rpm: иной формат версии (листинг 3)
+747,debian/032_docker_repair_binacle_data_sources_252766867_dockerfile.Dockerfile,debian,trivy,DS-0002,,Image user should not be 'root',TP,root (R01)
+624,alt/023_flexberry.Dockerfile,alt,trivy,DS-0022,5,Deprecated MAINTAINER used,SKIP,MAINTAINER устарел (стиль)
+859,alt/027_virtualization_images_virt_handler_debug_dlv_dockerfile.Dockerfile,alt,semgrep_custom,ru-from-without-digest,3,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа,SKIP,R04 информационное срабатывает на всех вне основной оценки
+676,debian/002_espy.Dockerfile,debian,trivy,DS-0026,,No HEALTHCHECK defined,TP,нет HEALTHCHECK (R14)
+276,debian/020_odict.Dockerfile,debian,hadolint,DL3059,14,Multiple consecutive `RUN` instructions. Consider consolidation.,SKIP,стиль (объединение RUN) вне требований
+895,debian/006_geniuz.Dockerfile,debian,semgrep_custom,ru-from-without-digest,35,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа,SKIP,R04 информационное срабатывает на всех вне основной оценки
+362,debian/035_docker_debian_repository.Dockerfile,debian,hadolint,DL3020,33,Use COPY instead of ADD for files and folders,TP,ADD вместо COPY (R09)
+592,alt/017_docker_openuds_openuds_server.Dockerfile,alt,trivy,DS-0001,1,':latest' tag used,TP,latest (R03)
+353,debian/035_docker_debian_repository.Dockerfile,debian,hadolint,DL3008,10,Pin versions in apt get install. Instead of `apt-get install <package>` use `apt-get install <package>=<version>`,TP,закрепление версии применимо (R13)
+527,alt/036_ldview_qt_docker.Dockerfile,alt,checkov,CKV_DOCKER_2,1,Ensure that HEALTHCHECK instructions have been added to container images,TP,нет HEALTHCHECK (R14)
+415,debian/033_vaquero.Dockerfile,debian,checkov,CKV_DOCKER_3,1,Ensure that a user for the container has been created,TP,нет USER (R01)
+238,debian/015_openrowingmonitor_esp32s3_zephyros.Dockerfile,debian,hadolint,DL3042,111,Avoid use of cache directory with pip. Use `pip install --no-cache-dir <package>`,TP,кэш pip не очищен (R13)
+853,alt/021_unsafeopenssl_docker_alt_sisyphus.Dockerfile,alt,semgrep_custom,ru-from-without-digest,32,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа,SKIP,R04 информационное срабатывает на всех вне основной оценки
+553,debian/015_openrowingmonitor_esp32s3_zephyros.Dockerfile,debian,checkov,CKV2_DOCKER_17,73,Ensure that 'chpasswd' is not used to set or remove passwords,TP,chpasswd задаёт пароль в образе (R02)
+205,debian/002_espy.Dockerfile,debian,hadolint,DL3018,4,Pin versions in apk add. Instead of `apk add <package>` use `apk add <package>=<version>`,TP,закрепление версий apk (R13/целостность)
+790,alt/031_testgres_os_ops.Dockerfile,alt,semgrep_std,missing-user,75,"By not specifying a USER, a program in the container may run as 'root'. This is a security hazard. If an attacker can control a process running as root, they may have control over the container. Ensure that the last USER in a Dockerfile is a USER other than 'root'.",TP,нет USER (R01)
+13,alt/005_flexberry.Dockerfile,alt,hadolint,DL3015,7,Avoid additional packages by specifying `--no-install-recommends`,FP,флаг --no-install-recommends не поддерживается (листинг 2)
+233,debian/015_openrowingmonitor_esp32s3_zephyros.Dockerfile,debian,hadolint,DL3008,48,Pin versions in apt get install. Instead of `apt-get install <package>` use `apt-get install <package>=<version>`,TP,закрепление версии применимо (R13)
+515,debian/034_aligned_layer_docker_foundry_dockerfile.Dockerfile,debian,checkov,CKV_DOCKER_3,1,Ensure that a user for the container has been created,TP,нет USER (R01)
+173,alt/034_management_errata.Dockerfile,alt,hadolint,DL3015,10,Avoid additional packages by specifying `--no-install-recommends`,FP,флаг --no-install-recommends не поддерживается (листинг 2)
+175,alt/034_management_errata.Dockerfile,alt,hadolint,DL3066,42,Non-numeric user-id may not be resolvable by host system,SKIP,стиль (числовой UID) вне требований
+663,alt/035_testgres.Dockerfile,alt,trivy,DS-0002,,Image user should not be 'root',TP,root (R01)
+404,alt/029_runawfe_free_installer_docker.Dockerfile,alt,checkov,CKV_DOCKER_2,1,Ensure that HEALTHCHECK instructions have been added to container images,TP,нет HEALTHCHECK (R14)
+593,alt/017_docker_openuds_openuds_server.Dockerfile,alt,trivy,DS-0002,,Image user should not be 'root',TP,root (R01)
+608,alt/020_testgres.Dockerfile,alt,trivy,DS-0002,,Image user should not be 'root',TP,root (R01)
+630,alt/025_technostrelka_pobeda_backend_gateway_service.Dockerfile,alt,trivy,DS-0026,,No HEALTHCHECK defined,TP,нет HEALTHCHECK (R14)
+721,debian/021_slu.Dockerfile,debian,trivy,DS-0026,,No HEALTHCHECK defined,TP,нет HEALTHCHECK (R14)
+316,debian/029_idsvr_docker_11_5_2_debian_slim.Dockerfile,debian,hadolint,DL3015,23,Avoid additional packages by specifying `--no-install-recommends`,TP,--no-install-recommends применимо (R13)
+45,alt/014_alt_buildovich.Dockerfile,alt,hadolint,DL3015,7,Avoid additional packages by specifying `--no-install-recommends`,FP,флаг --no-install-recommends не поддерживается (листинг 2)
+481,debian/035_docker_debian_repository.Dockerfile,debian,checkov,CKV_DOCKER_4,33,Ensure that COPY is used instead of ADD in Dockerfiles,TP,ADD вместо COPY (R09)
+31,alt/010_quakelive_local_ratings_tests.Dockerfile,alt,hadolint,DL3042,36,Avoid use of cache directory with pip. Use `pip install --no-cache-dir <package>`,TP,кэш pip не очищен (R13)
+751,debian/033_vaquero.Dockerfile,debian,trivy,DS-0002,,Image user should not be 'root',TP,root (R01)
+502,alt/003_dev_playbooks_alt_wrk_molecule_default.Dockerfile,alt,checkov,CKV_DOCKER_2,1,Ensure that HEALTHCHECK instructions have been added to container images,TP,нет HEALTHCHECK (R14)
+380,debian/023_ows_hackathlon.Dockerfile,debian,checkov,CKV_DOCKER_2,1,Ensure that HEALTHCHECK instructions have been added to container images,TP,нет HEALTHCHECK (R14)
+865,alt/031_testgres_os_ops.Dockerfile,alt,semgrep_custom,ru-from-without-digest,4,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа,SKIP,R04 информационное срабатывает на всех вне основной оценки
+534,alt/017_docker_openuds_openuds_server.Dockerfile,alt,checkov,CKV_DOCKER_3,1,Ensure that a user for the container has been created,TP,нет USER (R01)
+168,alt/033_runawfe_free_installer_docker.Dockerfile,alt,hadolint,DL3008,3,Pin versions in apt get install. Instead of `apt-get install <package>` use `apt-get install <package>=<version>`,FP,apt-rpm: иной формат версии (листинг 3)
+798,debian/006_geniuz.Dockerfile,debian,semgrep_std,missing-user-entrypoint,46,"By not specifying a USER, a program in the container may run as 'root'. This is a security hazard. If an attacker can control a process running as root, they may have control over the container. Ensure that the last USER in a Dockerfile is a USER other than 'root'.",TP,нет USER перед ENTRYPOINT (R01)
+111,alt/021_unsafeopenssl_docker_alt_sisyphus.Dockerfile,alt,hadolint,DL4006,19,"Set the SHELL option -o pipefail before RUN with a pipe in it. If you are using /bin/sh in an alpine image or if your shell is symlinked to busybox then consider explicitly setting your SHELL to /bin/ash, or disable this check",SKIP,стиль (pipefail) вне требований
+521,debian/030_docker_gunicorn.Dockerfile,debian,checkov,CKV_DOCKER_3,1,Ensure that a user for the container has been created,TP,нет USER (R01)
+680,debian/005_cnspec_content_validation_scans_fixtures_iac_variants_mondoo_dockerfile_security_mondoo_docker_security_no_sensitive_bind_mount_sources_fail_etc_source.Dockerfile,debian,trivy,DS-0002,,Image user should not be 'root',TP,root (R01)
+450,debian/021_slu.Dockerfile,debian,checkov,CKV_DOCKER_2,1,Ensure that HEALTHCHECK instructions have been added to container images,TP,нет HEALTHCHECK (R14)
+89,alt/019_build_kernel_altlinux.Dockerfile,alt,hadolint,DL3059,14,Multiple consecutive `RUN` instructions. Consider consolidation.,SKIP,стиль (объединение RUN) вне требований
+384,alt/021_unsafeopenssl_docker_alt_sisyphus.Dockerfile,alt,checkov,CKV_DOCKER_3,1,Ensure that a user for the container has been created,TP,нет USER (R01)
+756,debian/034_aligned_layer_docker_foundry_dockerfile.Dockerfile,debian,trivy,DS-0017,5,'RUN <package-manager> update' instruction alone,TP,apt update отдельно (R15)
+691,debian/010_gtfsort.Dockerfile,debian,trivy,DS-0026,,No HEALTHCHECK defined,TP,нет HEALTHCHECK (R14)
+795,debian/003_denondj_eaas_server.Dockerfile,debian,semgrep_std,missing-user-entrypoint,22,"By not specifying a USER, a program in the container may run as 'root'. This is a security hazard. If an attacker can control a process running as root, they may have control over the container. Ensure that the last USER in a Dockerfile is a USER other than 'root'.",TP,нет USER перед ENTRYPOINT (R01)
+720,debian/021_slu.Dockerfile,debian,trivy,DS-0002,,Image user should not be 'root',TP,root (R01)
+562,alt/005_flexberry.Dockerfile,alt,trivy,DS-0026,,No HEALTHCHECK defined,TP,нет HEALTHCHECK (R14)
+376,debian/036_odek_docker.Dockerfile,debian,hadolint,DL3066,179,Non-numeric user-id may not be resolvable by host system,SKIP,стиль (числовой UID) вне требований
+178,alt/034_management_errata.Dockerfile,alt,hadolint,DL3015,50,Avoid additional packages by specifying `--no-install-recommends`,FP,флаг --no-install-recommends не поддерживается (листинг 2)
+681,debian/005_cnspec_content_validation_scans_fixtures_iac_variants_mondoo_dockerfile_security_mondoo_docker_security_no_sensitive_bind_mount_sources_fail_etc_source.Dockerfile,debian,trivy,DS-0026,,No HEALTHCHECK defined,TP,нет HEALTHCHECK (R14)
+425,debian/017_askgod.Dockerfile,debian,checkov,CKV_DOCKER_2,1,Ensure that HEALTHCHECK instructions have been added to container images,TP,нет HEALTHCHECK (R14)
+414,debian/033_vaquero.Dockerfile,debian,checkov,CKV_DOCKER_2,1,Ensure that HEALTHCHECK instructions have been added to container images,TP,нет HEALTHCHECK (R14)
+817,debian/026_imggen.Dockerfile,debian,semgrep_std,missing-user-entrypoint,39,"By not specifying a USER, a program in the container may run as 'root'. This is a security hazard. If an attacker can control a process running as root, they may have control over the container. Ensure that the last USER in a Dockerfile is a USER other than 'root'.",TP,нет USER перед ENTRYPOINT (R01)
+762,debian/035_docker_debian_repository.Dockerfile,debian,trivy,DS-0005,28,ADD instead of COPY,TP,ADD вместо COPY (R09)
+249,debian/018_openmrs_contrib_omop_etl_core.Dockerfile,debian,hadolint,DL3008,4,Pin versions in apt get install. Instead of `apt-get install <package>` use `apt-get install <package>=<version>`,TP,закрепление версии применимо (R13)
+492,debian/031_arma3server.Dockerfile,debian,checkov,CKV_DOCKER_2,1,Ensure that HEALTHCHECK instructions have been added to container images,TP,нет HEALTHCHECK (R14)
+36,alt/011_smas.Dockerfile,alt,hadolint,DL3008,3,Pin versions in apt get install. Instead of `apt-get install <package>` use `apt-get install <package>=<version>`,FP,apt-rpm: иной формат версии (листинг 3)
+604,alt/019_build_kernel_altlinux.Dockerfile,alt,trivy,DS-0029,11,'apt-get' missing '--no-install-recommends',FP,--no-install-recommends неприменим на apt-rpm (листинг 2)
+403,alt/001_actions_alt_linux.Dockerfile,alt,checkov,CKV_DOCKER_3,1,Ensure that a user for the container has been created,TP,нет USER (R01)
+518,alt/018_bulkconftool.Dockerfile,alt,checkov,CKV_DOCKER_2,1,Ensure that HEALTHCHECK instructions have been added to container images,TP,нет HEALTHCHECK (R14)
+867,alt/031_testgres_os_ops.Dockerfile,alt,semgrep_custom,ru-from-without-digest,23,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа,SKIP,R04 информационное срабатывает на всех вне основной оценки
+512,debian/001_chamsae.Dockerfile,debian,checkov,CKV_DOCKER_2,1,Ensure that HEALTHCHECK instructions have been added to container images,TP,нет HEALTHCHECK (R14)
+602,alt/019_build_kernel_altlinux.Dockerfile,alt,trivy,DS-0017,4,'RUN <package-manager> update' instruction alone,TP,apt update отдельно (R15)
+291,debian/024_wasmstore.Dockerfile,debian,hadolint,SC2046,18,Quote this to prevent word splitting.,SKIP,ShellCheck кавычки (стиль)
+311,debian/028_kids_prep.Dockerfile,debian,hadolint,DL3059,25,Multiple consecutive `RUN` instructions. Consider consolidation.,SKIP,стиль (объединение RUN) вне требований
+195,alt/035_testgres.Dockerfile,alt,hadolint,DL3008,65,Pin versions in apt get install. Instead of `apt-get install <package>` use `apt-get install <package>=<version>`,FP,apt-rpm: иной формат версии (листинг 3)
+687,debian/009_base16_builder_go.Dockerfile,debian,trivy,DS-0002,,Image user should not be 'root',TP,root (R01)
+850,alt/020_testgres.Dockerfile,alt,semgrep_custom,ru-from-without-digest,73,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа,SKIP,R04 информационное срабатывает на всех вне основной оценки
+520,debian/030_docker_gunicorn.Dockerfile,debian,checkov,CKV_DOCKER_2,1,Ensure that HEALTHCHECK instructions have been added to container images,TP,нет HEALTHCHECK (R14)
+910,debian/014_lua_ci.Dockerfile,debian,semgrep_custom,ru-from-without-digest,2,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа,SKIP,R04 информационное срабатывает на всех вне основной оценки
+513,debian/034_aligned_layer_docker_foundry_dockerfile.Dockerfile,debian,checkov,CKV_DOCKER_9,5,Ensure that APT isn't used,SKIP,apt вместо apt-get (стиль)
+729,debian/024_wasmstore.Dockerfile,debian,trivy,DS-0010,13,RUN using 'sudo',TP,sudo (R10)
+926,debian/020_odict.Dockerfile,debian,semgrep_custom,ru-from-without-digest,15,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа,SKIP,R04 информационное срабатывает на всех вне основной оценки
+341,debian/033_vaquero.Dockerfile,debian,hadolint,DL3025,13,Use arguments JSON notation for CMD and ENTRYPOINT arguments,SKIP,JSON-форма CMD/ENTRYPOINT (стиль)
+761,debian/035_docker_debian_repository.Dockerfile,debian,trivy,DS-0005,33,ADD instead of COPY,TP,ADD вместо COPY (R09)
+124,alt/023_flexberry.Dockerfile,alt,hadolint,DL3025,14,Use arguments JSON notation for CMD and ENTRYPOINT arguments,SKIP,JSON-форма CMD/ENTRYPOINT (стиль)
+304,debian/026_imggen.Dockerfile,debian,hadolint,DL3015,14,Avoid additional packages by specifying `--no-install-recommends`,TP,--no-install-recommends применимо (R13)
+881,alt/036_ldview_qt_docker.Dockerfile,alt,semgrep_custom,ru-from-without-digest,1,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа,SKIP,R04 информационное срабатывает на всех вне основной оценки
+742,debian/029_idsvr_docker_11_5_2_debian_slim.Dockerfile,debian,trivy,DS-0029,23,'apt-get' missing '--no-install-recommends',TP,--no-install-recommends применимо (R13)
+645,alt/030_admx_lint.Dockerfile,alt,trivy,DS-0026,,No HEALTHCHECK defined,TP,нет HEALTHCHECK (R14)
+191,alt/035_testgres.Dockerfile,alt,hadolint,DL3059,56,Multiple consecutive `RUN` instructions. Consider consolidation.,SKIP,стиль (объединение RUN) вне требований
+103,alt/020_testgres.Dockerfile,alt,hadolint,DL3008,64,Pin versions in apt get install. Instead of `apt-get install <package>` use `apt-get install <package>=<version>`,FP,apt-rpm: иной формат версии (листинг 3)
+658,alt/034_management_errata.Dockerfile,alt,trivy,DS-0021,10,'apt-get' missing '-y' to avoid manual input,SKIP,apt-get -y (стиль)
+570,alt/010_quakelive_local_ratings_tests.Dockerfile,alt,trivy,DS-0026,,No HEALTHCHECK defined,TP,нет HEALTHCHECK (R14)
+858,alt/026_python_altinstall_alt1.Dockerfile,alt,semgrep_custom,ru-from-without-digest,1,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа,SKIP,R04 информационное срабатывает на всех вне основной оценки
+427,alt/028_daas_utils_daas_project_templates.Dockerfile,alt,checkov,CKV_DOCKER_6,3,Ensure that LABEL maintainer is used instead of MAINTAINER (deprecated),SKIP,деприкация MAINTAINER (стиль)
+919,debian/017_askgod.Dockerfile,debian,semgrep_custom,ru-from-without-digest,1,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа,SKIP,R04 информационное срабатывает на всех вне основной оценки
+297,debian/025_pd_agent.Dockerfile,debian,hadolint,DL3015,3,Avoid additional packages by specifying `--no-install-recommends`,TP,--no-install-recommends применимо (R13)
+471,alt/026_python_altinstall_alt1.Dockerfile,alt,checkov,CKV_DOCKER_2,1,Ensure that HEALTHCHECK instructions have been added to container images,TP,нет HEALTHCHECK (R14)
+947,debian/033_vaquero.Dockerfile,debian,semgrep_custom,ru-from-without-digest,1,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа,SKIP,R04 информационное срабатывает на всех вне основной оценки
+225,debian/013_scrobblr.Dockerfile,debian,hadolint,DL3008,8,Pin versions in apt get install. Instead of `apt-get install <package>` use `apt-get install <package>=<version>`,TP,закрепление версии применимо (R13)
+694,debian/013_scrobblr.Dockerfile,debian,trivy,DS-0026,,No HEALTHCHECK defined,TP,нет HEALTHCHECK (R14)
+237,debian/015_openrowingmonitor_esp32s3_zephyros.Dockerfile,debian,hadolint,DL3003,111,Use WORKDIR to switch to a directory,SKIP,WORKDIR вместо cd (стиль)
+354,debian/035_docker_debian_repository.Dockerfile,debian,hadolint,DL3059,15,Multiple consecutive `RUN` instructions. Consider consolidation.,SKIP,стиль (объединение RUN) вне требований
+239,debian/015_openrowingmonitor_esp32s3_zephyros.Dockerfile,debian,hadolint,DL3003,121,Use WORKDIR to switch to a directory,SKIP,WORKDIR вместо cd (стиль)
+567,alt/009_cmake_template_docker_alt_dockerfile.Dockerfile,alt,trivy,DS-0026,,No HEALTHCHECK defined,TP,нет HEALTHCHECK (R14)
+948,debian/034_aligned_layer_docker_foundry_dockerfile.Dockerfile,debian,semgrep_custom,ru-from-without-digest,1,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа,SKIP,R04 информационное срабатывает на всех вне основной оценки
+449,alt/033_runawfe_free_installer_docker.Dockerfile,alt,checkov,CKV_DOCKER_3,1,Ensure that a user for the container has been created,TP,нет USER (R01)
+952,debian/035_docker_debian_repository.Dockerfile,debian,semgrep_custom,ru-ssh-in-image,54,В образе открыт или установлен SSH (EXPOSE 22 / openssh-server),TP,SSH в образе (R12)
+228,debian/014_lua_ci.Dockerfile,debian,hadolint,DL3008,26,Pin versions in apt get install. Instead of `apt-get install <package>` use `apt-get install <package>=<version>`,TP,закрепление версии применимо (R13)
+541,alt/016_docker_openuds_openuds_tunnel.Dockerfile,alt,checkov,CKV_DOCKER_2,1,Ensure that HEALTHCHECK instructions have been added to container images,TP,нет HEALTHCHECK (R14)
+938,debian/026_imggen.Dockerfile,debian,semgrep_custom,ru-from-without-digest,11,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа,SKIP,R04 информационное срабатывает на всех вне основной оценки
+744,debian/030_docker_gunicorn.Dockerfile,debian,trivy,DS-0026,,No HEALTHCHECK defined,TP,нет HEALTHCHECK (R14)
+433,alt/014_alt_buildovich.Dockerfile,alt,checkov,CKV_DOCKER_8,30,Ensure the last USER is not root,TP,последний USER root (R01)
+222,debian/011_umaxica_apps_cdk.Dockerfile,debian,hadolint,DL3064,13,Potentially sensitive data should not be used in the `ARG` or `ENV` commands,TP,секрет в ENV/ARG (R02)
+703,debian/015_openrowingmonitor_esp32s3_zephyros.Dockerfile,debian,trivy,DS-0031,20,Secrets passed via `build-args` or envs or copied secret files,TP,секрет (R02)
+391,alt/005_flexberry.Dockerfile,alt,checkov,CKV_DOCKER_6,5,Ensure that LABEL maintainer is used instead of MAINTAINER (deprecated),SKIP,деприкация MAINTAINER (стиль)
+903,debian/011_umaxica_apps_cdk.Dockerfile,debian,semgrep_custom,ru-from-without-digest,12,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа,SKIP,R04 информационное срабатывает на всех вне основной оценки
+10,alt/005_flexberry.Dockerfile,alt,hadolint,DL4000,5,MAINTAINER is deprecated,SKIP,MAINTAINER устарел (стиль)
+555,alt/001_actions_alt_linux.Dockerfile,alt,trivy,DS-0026,,No HEALTHCHECK defined,TP,нет HEALTHCHECK (R14)
+666,alt/035_testgres.Dockerfile,alt,trivy,DS-0029,28,'apt-get' missing '--no-install-recommends',FP,--no-install-recommends неприменим на apt-rpm (листинг 2)
+27,alt/010_quakelive_local_ratings_tests.Dockerfile,alt,hadolint,DL3009,14,Delete the apt lists (/var/lib/apt/lists) after installing something,TP,удалить apt lists применимо (листинг 5)
+23,alt/010_quakelive_local_ratings_tests.Dockerfile,alt,hadolint,DL3015,3,Avoid additional packages by specifying `--no-install-recommends`,FP,флаг --no-install-recommends не поддерживается (листинг 2)
+32,alt/010_quakelive_local_ratings_tests.Dockerfile,alt,hadolint,DL3066,38,Non-numeric user-id may not be resolvable by host system,SKIP,стиль (числовой UID) вне требований
+326,debian/032_docker_repair_binacle_data_sources_252766867_dockerfile.Dockerfile,debian,hadolint,DL3059,19,Multiple consecutive `RUN` instructions. Consider consolidation.,SKIP,стиль (объединение RUN) вне требований
+105,alt/020_testgres.Dockerfile,alt,hadolint,DL3059,78,Multiple consecutive `RUN` instructions. Consider consolidation.,SKIP,стиль (объединение RUN) вне требований
+606,alt/019_build_kernel_altlinux.Dockerfile,alt,trivy,DS-0029,9,'apt-get' missing '--no-install-recommends',FP,--no-install-recommends неприменим на apt-rpm (листинг 2)
+235,debian/015_openrowingmonitor_esp32s3_zephyros.Dockerfile,debian,hadolint,DL4006,73,"Set the SHELL option -o pipefail before RUN with a pipe in it. If you are using /bin/sh in an alpine image or if your shell is symlinked to busybox then consider explicitly setting your SHELL to /bin/ash, or disable this check",SKIP,стиль (pipefail) вне требований
+953,debian/036_odek_docker.Dockerfile,debian,semgrep_custom,ru-from-without-digest,9,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа,SKIP,R04 информационное срабатывает на всех вне основной оценки
+739,debian/026_imggen.Dockerfile,debian,trivy,DS-0029,3,'apt-get' missing '--no-install-recommends',TP,--no-install-recommends применимо (R13)
+273,debian/019_mosquitto_go_auth_oauth2.Dockerfile,debian,hadolint,DL3059,96,Multiple consecutive `RUN` instructions. Consider consolidation.,SKIP,стиль (объединение RUN) вне требований
+457,alt/004_daas_utils_daas_project_templates.Dockerfile,alt,checkov,CKV_DOCKER_3,1,Ensure that a user for the container has been created,TP,нет USER (R01)
+713,debian/018_openmrs_contrib_omop_etl_core.Dockerfile,debian,trivy,DS-0029,4,'apt-get' missing '--no-install-recommends',TP,--no-install-recommends применимо (R13)
+3,alt/001_actions_alt_linux.Dockerfile,alt,hadolint,DL3009,4,Delete the apt lists (/var/lib/apt/lists) after installing something,TP,удалить apt lists применимо (листинг 5)
+786,alt/023_flexberry.Dockerfile,alt,semgrep_std,missing-user,14,"By not specifying a USER, a program in the container may run as 'root'. This is a security hazard. If an attacker can control a process running as root, they may have control over the container. Ensure that the last USER in a Dockerfile is a USER other than 'root'.",TP,нет USER (R01)
+781,alt/019_build_kernel_altlinux.Dockerfile,alt,semgrep_std,missing-user-entrypoint,20,"By not specifying a USER, a program in the container may run as 'root'. This is a security hazard. If an attacker can control a process running as root, they may have control over the container. Ensure that the last USER in a Dockerfile is a USER other than 'root'.",TP,нет USER перед ENTRYPOINT (R01)
+623,alt/023_flexberry.Dockerfile,alt,trivy,DS-0002,,Image user should not be 'root',TP,root (R01)
+444,debian/018_openmrs_contrib_omop_etl_core.Dockerfile,debian,checkov,CKV_DOCKER_3,1,Ensure that a user for the container has been created,TP,нет USER (R01)
+400,alt/019_build_kernel_altlinux.Dockerfile,alt,checkov,CKV_DOCKER_2,1,Ensure that HEALTHCHECK instructions have been added to container images,TP,нет HEALTHCHECK (R14)
+856,alt/024_parent_bundles_linux_altlinux.Dockerfile,alt,semgrep_custom,ru-from-without-digest,1,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа,SKIP,R04 информационное срабатывает на всех вне основной оценки
+915,debian/015_openrowingmonitor_esp32s3_zephyros.Dockerfile,debian,semgrep_custom,ru-ssh-in-image,47,В образе открыт или установлен SSH (EXPOSE 22 / openssh-server),TP,SSH в образе (R12)
+30,alt/010_quakelive_local_ratings_tests.Dockerfile,alt,hadolint,DL3059,36,Multiple consecutive `RUN` instructions. Consider consolidation.,SKIP,стиль (объединение RUN) вне требований
+500,debian/002_espy.Dockerfile,debian,checkov,CKV_DOCKER_2,1,Ensure that HEALTHCHECK instructions have been added to container images,TP,нет HEALTHCHECK (R14)
+97,alt/020_testgres.Dockerfile,alt,hadolint,DL3059,50,Multiple consecutive `RUN` instructions. Consider consolidation.,SKIP,стиль (объединение RUN) вне требований
+215,debian/007_nipe.Dockerfile,debian,hadolint,DL3008,8,Pin versions in apt get install. Instead of `apt-get install <package>` use `apt-get install <package>=<version>`,TP,закрепление версии применимо (R13)
+808,debian/019_mosquitto_go_auth_oauth2.Dockerfile,debian,semgrep_std,missing-user-entrypoint,120,"By not specifying a USER, a program in the container may run as 'root'. This is a security hazard. If an attacker can control a process running as root, they may have control over the container. Ensure that the last USER in a Dockerfile is a USER other than 'root'.",TP,нет USER перед ENTRYPOINT (R01)
+389,debian/003_denondj_eaas_server.Dockerfile,debian,checkov,CKV_DOCKER_3,1,Ensure that a user for the container has been created,TP,нет USER (R01)
+668,alt/035_testgres.Dockerfile,alt,trivy,DS-0029,7,'apt-get' missing '--no-install-recommends',FP,--no-install-recommends неприменим на apt-rpm (листинг 2)
+484,debian/035_docker_debian_repository.Dockerfile,debian,checkov,CKV_DOCKER_4,42,Ensure that COPY is used instead of ADD in Dockerfiles,TP,ADD вместо COPY (R09)
+461,debian/024_wasmstore.Dockerfile,debian,checkov,CKV_DOCKER_2,1,Ensure that HEALTHCHECK instructions have been added to container images,TP,нет HEALTHCHECK (R14)
+780,alt/018_bulkconftool.Dockerfile,alt,semgrep_std,missing-user,19,"By not specifying a USER, a program in the container may run as 'root'. This is a security hazard. If an attacker can control a process running as root, they may have control over the container. Ensure that the last USER in a Dockerfile is a USER other than 'root'.",TP,нет USER (R01)
+508,debian/015_openrowingmonitor_esp32s3_zephyros.Dockerfile,debian,checkov,CKV_DOCKER_2,1,Ensure that HEALTHCHECK instructions have been added to container images,TP,нет HEALTHCHECK (R14)
+121,alt/023_flexberry.Dockerfile,alt,hadolint,SC3037,7,"In POSIX sh, echo flags are undefined.",SKIP,ShellCheck echo флаги (стиль)
+262,debian/019_mosquitto_go_auth_oauth2.Dockerfile,debian,hadolint,DL3015,13,Avoid additional packages by specifying `--no-install-recommends`,TP,--no-install-recommends применимо (R13)
+65,alt/017_docker_openuds_openuds_server.Dockerfile,alt,hadolint,DL3007,1,Using latest is prone to errors if the image will ever update. Pin the version explicitly to a release tag,TP,тег latest (R03)
+783,alt/020_testgres.Dockerfile,alt,semgrep_std,missing-user,122,"By not specifying a USER, a program in the container may run as 'root'. This is a security hazard. If an attacker can control a process running as root, they may have control over the container. Ensure that the last USER in a Dockerfile is a USER other than 'root'.",TP,нет USER (R01)
+822,debian/035_docker_debian_repository.Dockerfile,debian,semgrep_std,missing-user,55,"By not specifying a USER, a program in the container may run as 'root'. This is a security hazard. If an attacker can control a process running as root, they may have control over the container. Ensure that the last USER in a Dockerfile is a USER other than 'root'.",TP,нет USER (R01)
+868,alt/031_testgres_os_ops.Dockerfile,alt,semgrep_custom,ru-from-without-digest,33,Базовый образ не закреплён по дайджесту (@sha256:...) — нет контроля целостности базового образа,SKIP,R04 информационное срабатывает на всех вне основной оценки
+583,alt/014_alt_buildovich.Dockerfile,alt,trivy,DS-0029,7,'apt-get' missing '--no-install-recommends',FP,--no-install-recommends неприменим на apt-rpm (листинг 2)
+138,alt/026_python_altinstall_alt1.Dockerfile,alt,hadolint,SC2086,13,Double quote to prevent globbing and word splitting.,SKIP,ShellCheck кавычки (стиль)

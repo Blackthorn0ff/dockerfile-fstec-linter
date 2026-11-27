@@ -1,0 +1,27 @@
+file,base,req,note
+multi_web.Dockerfile,debian,R03,FROM debian:latest
+multi_web.Dockerfile,debian,R02,ENV API_TOKEN
+multi_web.Dockerfile,debian,R10,sudo
+multi_web.Dockerfile,debian,R07,curl -k
+multi_web.Dockerfile,debian,R08,curl | sh
+multi_web.Dockerfile,debian,R11,chmod 777
+multi_web.Dockerfile,debian,R12,EXPOSE 22
+multi_web.Dockerfile,debian,R01,нет USER (root)
+multi_ci.Dockerfile,debian,R03,FROM debian:latest
+multi_ci.Dockerfile,debian,R02,COPY id_rsa + ARG secret
+multi_ci.Dockerfile,debian,R07,wget --no-check-certificate
+multi_ci.Dockerfile,debian,R11,chmod 777
+multi_ci.Dockerfile,debian,R12,openssh-server
+multi_ci.Dockerfile,debian,R01,нет USER (root)
+multi_app.Dockerfile,alt,R03,FROM alt без тега
+multi_app.Dockerfile,alt,R06,ALT-репозиторий без ключа
+multi_app.Dockerfile,alt,R06,--allow-unauthenticated
+multi_app.Dockerfile,alt,R02,ENV SECRET_KEY
+multi_app.Dockerfile,alt,R09,ADD по URL
+multi_app.Dockerfile,alt,R01,USER root
+multi_build.Dockerfile,alt,R03,FROM alt без тега
+multi_build.Dockerfile,alt,R06,rpm --nogpgcheck
+multi_build.Dockerfile,alt,R07,curl -k
+multi_build.Dockerfile,alt,R08,curl | bash
+multi_build.Dockerfile,alt,R02,ENV TOKEN
+multi_build.Dockerfile,alt,R01,USER root

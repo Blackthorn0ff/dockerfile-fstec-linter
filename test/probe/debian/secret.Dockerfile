@@ -1,0 +1,3 @@
+FROM debian:12
+ENV DB_PASSWORD=Qwerty123
+USER 1001
